@@ -13,6 +13,8 @@ export type ActivityKind =
   | 'turn'
   | 'skipped'
   | 'replied'
+  | 'voice_sent'
+  | 'voice_failed'
   | 'stale'
   | 'handed_off'
   | 'brain_failed'
@@ -91,7 +93,14 @@ export class Activity {
         return this.record('skipped', chat, reason);
       }
       case 'replied':
+        if (extra.voice === true) {
+          // One event (the reply), plus a count for the Voice.
+          this.counts.set('voice_sent', this.count('voice_sent') + 1);
+          return this.record('replied', chat, 'Voice note');
+        }
         return this.record('replied', chat, typeof extra.parts === 'number' ? `${extra.parts} bubble(s)` : null);
+      case 'voice failed — sent text':
+        return this.record('voice_failed', chat, 'Voice note failed; sent text instead');
       case 'stale — newer message will be answered':
         return this.record('stale', chat, 'Lead wrote again; reply dropped');
       case 'handed off':

@@ -38,6 +38,8 @@ export interface TeamStats {
   voiceNotesTranscribed30d: number
   aiMessages7d: number
   aiMessages30d: number
+  /** Voice notes the AI sent (voice replies) in the last 30 days. */
+  aiVoiceNotes30d: number
   /** Chats the AI has handed to the team (all time). */
   handedOff: number
   /** Chats where the AI is paused right now. */
@@ -171,6 +173,7 @@ export async function loadTeamStats(
     voiceNotesTranscribed30d,
     aiMessages7d,
     aiMessages30d,
+    aiVoiceNotes30d,
     handedOff,
     pausedNow,
     tags,
@@ -184,6 +187,12 @@ export async function loadTeamStats(
     ),
     countOf(messagesCount(db, accountId).eq('ai_generated', true).gte('created_at', since7)),
     countOf(messagesCount(db, accountId).eq('ai_generated', true).gte('created_at', since30)),
+    countOf(
+      messagesCount(db, accountId)
+        .eq('ai_generated', true)
+        .eq('content_type', 'audio')
+        .gte('created_at', since30),
+    ),
     countOf(
       db
         .from('conversations')
@@ -209,6 +218,7 @@ export async function loadTeamStats(
     voiceNotesTranscribed30d,
     aiMessages7d,
     aiMessages30d,
+    aiVoiceNotes30d,
     handedOff,
     pausedNow,
     tags,

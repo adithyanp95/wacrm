@@ -8,7 +8,13 @@ const MAX_COMPLETION_TOKENS = 2048;
 /** What the agent decided to do this turn. `lead` is what it learned
  *  about the lead, saved to the CRM (null when it reported nothing). */
 export type Decision = (
-  | { action: 'reply'; messages: string[] }
+  | {
+      action: 'reply';
+      messages: string[];
+      /** What to say if this reply goes out as a voice note (raw; the
+       *  turn cleans it). Null/absent when the model wrote none. */
+      voiceScript?: string | null;
+    }
   | {
       action: 'handoff';
       /** Internal note for the team (never sent to the customer). */
@@ -59,6 +65,10 @@ export function buildSystemPrompt(args: {
   knowledge: string[];
   contactName: string | null;
   lead?: LeadProfile | null;
+  /** The reply will be sent as a voice note (the lead sent one). */
+  voice?: boolean;
+  /** Longest spoken script, in characters. */
+  voiceMaxChars?: number;
 }): string {
   const parts: string[] = [
     `You are the WhatsApp sales assistant for the business described below. You are chatting with a lead. Your job: understand their business and needs, build trust, and move them one small step closer to buying, or hand them to the team when a human is needed.`,
@@ -75,7 +85,7 @@ export function buildSystemPrompt(args: {
 - Don't repeat their words back to them, and don't summarise the conversation.
 - At most one emoji per turn, and only if the lead uses emojis.
 - Use the lead's name rarely: at most once in the whole conversation.
-- Messages marked [voice note] were transcribed automatically and may contain small errors; read them for meaning.`,
+- Messages marked [voice note] were transcribed automatically and may contain small errors; read them for meaning. Messages marked [your voice note] are what you said in an earlier voice note.`,
 
     `Truthfulness:
 - Prices, offers, discounts, timelines and guarantees come ONLY from the business instructions or the knowledge excerpts below. Never invent or change them. If you don't have the information, hand off.
@@ -93,9 +103,19 @@ export function buildSystemPrompt(args: {
 - "outcome": only if the lead clearly says no or chose someone else ("lost"), or is clearly not a fit for the service ("not_a_fit"); add "outcome_reason". Otherwise leave it out.`,
 
     `Respond with ONLY a JSON object, in one of these two shapes:
-{"action":"reply","messages":["first message","optional second"],"lead":{"fields":{"business_type":"…","summary":"…"},"temperature":"warm","stage":"talking"}}
+{"action":"reply","messages":["first message","optional second"]${args.voice ? ',"voice_script":"what to say in the voice note"' : ''},"lead":{"fields":{"business_type":"…","summary":"…"},"temperature":"warm","stage":"talking"}}
 {"action":"handoff","summary":"1–2 sentences for the team: who the lead is, what they want, why you're handing off","messages":["optional short holding message"],"lead":{"fields":{"summary":"…"},"temperature":"hot","stage":"ready"}}`,
   ];
+
+  if (args.voice) {
+    const max = args.voiceMaxChars ?? 400;
+    parts.push(`Voice reply: the lead sent a voice note, so your reply goes out as ONE voice note in a natural voice. Besides "messages" (kept as a written backup), add "voice_script": exactly what to SAY.
+- Say the same thing as your messages, as one short spoken note of about 15 to 30 seconds (at most ${max} characters), the way a friendly person from the team talks on WhatsApp.
+- Language: if the lead speaks Malayalam or Manglish, write voice_script in Malayalam SCRIPT (മലയാളം), never Manglish in English letters, because the voice reads English letters as English. Keep common English business words people say in Kerala (SEO, Google, website, plan, report) as they are said. If the lead speaks English, write English.
+- Write numbers and prices as they should be spoken (for example "മൂവായിരം രൂപ" or "three thousand rupees"), never symbols like ₹, /, %, or digits with commas.
+- No links, emojis, lists or headings; nothing that only works when read. If they need a link or number to keep, offer to send it in a message.
+- Respectful forms and every rule above still apply. If asked whether you are a bot or a person, say clearly in the voice note that you are the business's AI assistant.`);
+  }
 
   const known = describeLead(args.lead ?? null);
   if (known) {
@@ -132,7 +152,12 @@ export interface ChatTurn {
 export function toChatTurns(messages: AgentContext['messages']): ChatTurn[] {
   const turns: ChatTurn[] = [];
   for (const m of messages) {
-    const content = m.content_type === 'audio' ? `[voice note] ${m.content}` : m.content;
+    const content =
+      m.content_type !== 'audio'
+        ? m.content
+        : m.role === 'assistant'
+          ? `[your voice note] ${m.content}`
+          : `[voice note] ${m.content}`;
     const last = turns[turns.length - 1];
     if (last && last.role === m.role) last.content += `\n${content}`;
     else turns.push({ role: m.role, content });
@@ -201,7 +226,9 @@ export function parseDecision(raw: string): Decision {
       return { action: 'handoff', summary, messages: messages.slice(0, 1), lead };
     }
     if (obj.action === 'reply' && messages.length > 0) {
-      return { action: 'reply', messages, lead };
+      const voiceScript =
+        typeof obj.voice_script === 'string' && obj.voice_script.trim() ? obj.voice_script.trim() : null;
+      return { action: 'reply', messages, ...(voiceScript ? { voiceScript } : {}), lead };
     }
   } catch {
     // Not JSON — handled below.

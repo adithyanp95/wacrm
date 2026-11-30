@@ -115,6 +115,15 @@ const LOOKS: Record<string, Look> = {
       `<path d="M24 42 Q26 18 50 18 Q74 18 76 42 Z" fill="#ea580c"/><path d="M60 40 H90 Q88 46 72 46 H60 Z" fill="#c2410c"/>` +
       `<path d="M8 22 L30 13 L22 33 L19 25 Z" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" stroke-linejoin="round"/>`,
   },
+  voice: {
+    skin: '#c68642',
+    shirt: '#14b8a6',
+    hair: '#1f2937',
+    hairShape: 'bun',
+    extra:
+      `<path d="M74 60 Q84 62 86 72" stroke="#1f2937" stroke-width="2.2" fill="none"/><rect x="83" y="70" width="8" height="12" rx="4" fill="#0f766e"/>` +
+      `<path d="M6 30 Q10 24 6 18 M12 34 Q19 24 12 14" stroke="#14b8a6" stroke-width="2.4" fill="none" stroke-linecap="round"/>`,
+  },
   handoff: {
     skin: '#e8b98a',
     shirt: '#ec4899',

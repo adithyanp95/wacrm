@@ -6,6 +6,7 @@ import { createAgentServer } from './server.js';
 import { Activity } from './activity.js';
 import { DashboardAuth } from './dashboard/auth.js';
 import { renderDashboard } from './dashboard/page.js';
+import { elevenLabsSpeaker } from './voice.js';
 
 /** What the dashboard shows as "since the agent started". */
 const activity = new Activity();
@@ -26,6 +27,9 @@ function main(): void {
   const config = loadConfig();
   const crm = createCrmClient(config.crmUrl, config.crmApiKey);
   const startedAt = new Date().toISOString();
+  const voice = config.voice
+    ? { mode: config.voice.mode, maxChars: config.voice.maxChars, speak: elevenLabsSpeaker(config.voice) }
+    : null;
   let turns = 0;
 
   const scheduler = new ConversationScheduler({
@@ -40,6 +44,7 @@ function main(): void {
           think: openAiThinker(config.openaiApiKey, config.llmTimeoutMs, config.openaiModel),
           defaultModel: DEFAULT_MODEL,
           log,
+          voice,
         },
         conversationId,
       );
@@ -75,6 +80,9 @@ function main(): void {
                   silentCheckMinutes: config.silentCheckMinutes,
                   modelOverride: config.openaiModel,
                   defaultModel: DEFAULT_MODEL,
+                  voice: config.voice
+                    ? { mode: config.voice.mode, voiceId: config.voice.voiceId, model: config.voice.model }
+                    : null,
                 },
                 overview,
                 activity,
@@ -88,7 +96,11 @@ function main(): void {
   });
 
   server.listen(config.port, () =>
-    log('agent listening', { port: config.port, dashboard: config.dashboard ? 'on' : 'off' }),
+    log('agent listening', {
+      port: config.port,
+      dashboard: config.dashboard ? 'on' : 'off',
+      voice: config.voice?.mode ?? 'off',
+    }),
   );
 
   // Outcome timer: tag AI leads that stopped replying as "Silent". Rule-

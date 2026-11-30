@@ -4,12 +4,14 @@ import type { AiConfig } from './types'
 const h = vi.hoisted(() => ({
   loadAiConfig: vi.fn(),
   engineSendText: vi.fn(),
+  engineSendMedia: vi.fn(),
   handOff: vi.fn(),
   state: {
     conv: null as Record<string, unknown> | null,
     /** Newest first, as the DB returns them. */
     messages: [] as Record<string, unknown>[],
     claim: true as boolean,
+    contact: { id: 'contact-1', name: 'Ada', company: null, phone: '919000000001' } as Record<string, unknown>,
     rpcCalls: [] as { name: string; args: unknown }[],
   },
 }))
@@ -22,6 +24,7 @@ vi.mock('./auto-reply', async () => ({
 }))
 vi.mock('@/lib/flows/meta-send', () => ({
   engineSendText: h.engineSendText,
+  engineSendMedia: h.engineSendMedia,
   loadAccountMetaCredentials: vi.fn(),
 }))
 vi.mock('@/lib/whatsapp/meta-api', () => ({ sendTypingIndicator: vi.fn() }))
@@ -33,6 +36,10 @@ import {
   sendAgentReply,
   agentHandoff,
   typingPauseMs,
+  parseVoiceReplyBody,
+  sendAgentVoiceReply,
+  MAX_VOICE_BYTES,
+  type VoiceStorage,
 } from './agent-bridge'
 import { ApiError } from '@/lib/api/v1/respond'
 
@@ -48,7 +55,7 @@ function fakeDb() {
     from: (table: string) => {
       if (table === 'conversations') return chain(() => h.state.conv)
       if (table === 'messages') return chain(() => h.state.messages)
-      if (table === 'contacts') return chain(() => ({ id: 'contact-1', name: 'Ada', company: null }))
+      if (table === 'contacts') return chain(() => h.state.contact)
       if (table === 'whatsapp_config') return chain(() => ({ user_id: 'owner-1' }))
       throw new Error(`unexpected table ${table}`)
     },
@@ -99,7 +106,9 @@ beforeEach(() => {
     { sender_type: 'customer', content_type: 'image', content_text: null, message_id: 'wamid.1', created_at: '2026-11-25T10:00:00Z' },
   ]
   h.state.claim = true
+  h.state.contact = { id: 'contact-1', name: 'Ada', company: null, phone: '919000000001' }
   h.state.rpcCalls = []
+  h.engineSendMedia.mockResolvedValue({ whatsapp_message_id: 'wamid.voice' })
   h.loadAiConfig.mockResolvedValue(aiConfig())
   h.engineSendText.mockImplementation(async ({ text }: { text: string }) => ({
     whatsapp_message_id: `wamid.out.${text.length}`,
@@ -108,6 +117,7 @@ beforeEach(() => {
 
 afterEach(() => {
   delete process.env.AI_AGENT_MODE
+  delete process.env.TEST_PHONE_NUMBERS
 })
 
 describe('blockedReason', () => {
@@ -166,6 +176,12 @@ describe('getAgentContext', () => {
     expect(ctx.messages).toEqual([
       expect.objectContaining({ role: 'user', content_type: 'audio', content: 'ethra aanu?' }),
     ])
+  })
+
+  it("flags the owner's test numbers so new features can be trialled on them", async () => {
+    expect((await getAgentContext(fakeDb(), 'acct-1', 'conv-1')).contact?.is_test).toBe(false)
+    process.env.TEST_PHONE_NUMBERS = '+91 90000 00001, 918000000000'
+    expect((await getAgentContext(fakeDb(), 'acct-1', 'conv-1')).contact?.is_test).toBe(true)
   })
 
   it('404s for a conversation outside the account', async () => {
@@ -239,5 +255,120 @@ describe('agentHandoff', () => {
   it('writes a default summary when none is given', async () => {
     await agentHandoff(fakeDb(), { accountId: 'acct-1', conversationId: 'conv-1' })
     expect(h.handOff.mock.calls[0][3]).toContain('ethra aanu?')
+  })
+})
+
+const OGG = Buffer.concat([Buffer.from('OggS'), Buffer.alloc(60, 1)])
+
+describe('parseVoiceReplyBody', () => {
+  const body = (over: Record<string, unknown> = {}) => ({
+    audio_base64: OGG.toString('base64'),
+    mime_type: 'audio/ogg',
+    transcript: '  നമസ്കാരം, ഞങ്ങൾ സഹായിക്കാം  ',
+    in_reply_to: 'wamid.2',
+    ...over,
+  })
+
+  it('decodes the note and trims the transcript', () => {
+    const v = parseVoiceReplyBody(body())
+    expect(v.audio.equals(OGG)).toBe(true)
+    expect(v.transcript).toBe('നമസ്കാരം, ഞങ്ങൾ സഹായിക്കാം')
+    expect(v.inReplyTo).toBe('wamid.2')
+  })
+
+  it('refuses non-OGG audio, a missing script, other MIME types and huge files', () => {
+    const mp3 = Buffer.from('ID3 not ogg').toString('base64')
+    expect(() => parseVoiceReplyBody(body({ audio_base64: mp3 }))).toThrow(/OGG/)
+    expect(() => parseVoiceReplyBody(body({ transcript: ' ' }))).toThrow(/transcript/)
+    expect(() => parseVoiceReplyBody(body({ transcript: 'x'.repeat(601) }))).toThrow(/transcript/)
+    expect(() => parseVoiceReplyBody(body({ mime_type: 'audio/mpeg' }))).toThrow(/mime_type/)
+    expect(() => parseVoiceReplyBody(body({ audio_base64: '' }))).toThrow(/audio_base64/)
+    const big = Buffer.concat([Buffer.from('OggS'), Buffer.alloc(MAX_VOICE_BYTES)]).toString('base64')
+    expect(() => parseVoiceReplyBody(body({ audio_base64: big }))).toThrow(/at most/)
+  })
+})
+
+describe('sendAgentVoiceReply', () => {
+  function fakeStorage(uploadError: string | null = null) {
+    const calls = { uploads: [] as { bucket: string; path: string; type: string }[], removed: [] as string[] }
+    const storage: VoiceStorage = {
+      from: (bucket) => ({
+        upload: async (path, _body, opts) => {
+          calls.uploads.push({ bucket, path, type: opts.contentType })
+          return { error: uploadError ? { message: uploadError } : null }
+        },
+        getPublicUrl: (path) => ({ data: { publicUrl: `https://cdn.test/${path}` } }),
+        remove: async (paths) => {
+          calls.removed.push(...paths)
+          return { error: null }
+        },
+      }),
+    }
+    return { storage, calls }
+  }
+  const voice = { audio: OGG, transcript: 'Namaskaram', inReplyTo: 'wamid.2' }
+  const args = (storage: VoiceStorage, over: Record<string, unknown> = {}) => ({
+    accountId: 'acct-1',
+    userId: 'key-owner',
+    conversationId: 'conv-1',
+    voice,
+    storage,
+    now: 1000,
+    ...over,
+  })
+
+  it('stores the note, claims ONE slot and sends it as an AI voice message', async () => {
+    const { storage, calls } = fakeStorage()
+    const res = await sendAgentVoiceReply(fakeDb(), args(storage))
+    expect(calls.uploads).toEqual([
+      { bucket: 'chat-media', path: 'account-acct-1/ai-voice/1000-voice-reply.ogg', type: 'audio/ogg' },
+    ])
+    expect(h.state.rpcCalls).toHaveLength(1)
+    expect(h.engineSendMedia).toHaveBeenCalledWith(
+      expect.objectContaining({
+        kind: 'audio',
+        voice: true,
+        link: 'https://cdn.test/account-acct-1/ai-voice/1000-voice-reply.ogg',
+        contentText: 'Namaskaram',
+        aiGenerated: true,
+        contactId: 'contact-1',
+        userId: 'key-owner',
+      }),
+    )
+    expect(res).toEqual({ whatsapp_message_ids: ['wamid.voice'] })
+    expect(calls.removed).toEqual([])
+  })
+
+  it('refuses a stale note before storing anything', async () => {
+    const { storage, calls } = fakeStorage()
+    await expect(
+      sendAgentVoiceReply(fakeDb(), args(storage, { voice: { ...voice, inReplyTo: 'wamid.1' } })),
+    ).rejects.toMatchObject({ status: 409, message: expect.stringContaining('stale') })
+    expect(calls.uploads).toHaveLength(0)
+    expect(h.state.rpcCalls).toHaveLength(0)
+  })
+
+  it('removes the stored note when the reply limit is hit', async () => {
+    h.state.claim = false
+    const { storage, calls } = fakeStorage()
+    await expect(sendAgentVoiceReply(fakeDb(), args(storage))).rejects.toMatchObject({
+      status: 409,
+      message: expect.stringContaining('reply_limit'),
+    })
+    expect(calls.removed).toHaveLength(1)
+    expect(h.engineSendMedia).not.toHaveBeenCalled()
+  })
+
+  it('does not use a slot when storage fails', async () => {
+    const { storage } = fakeStorage('bucket down')
+    await expect(sendAgentVoiceReply(fakeDb(), args(storage))).rejects.toMatchObject({ status: 500 })
+    expect(h.state.rpcCalls).toHaveLength(0)
+  })
+
+  it('reports a WhatsApp refusal as 502 and cleans up', async () => {
+    h.engineSendMedia.mockRejectedValue(new Error('Meta 400'))
+    const { storage, calls } = fakeStorage()
+    await expect(sendAgentVoiceReply(fakeDb(), args(storage))).rejects.toMatchObject({ status: 502 })
+    expect(calls.removed).toHaveLength(1)
   })
 })

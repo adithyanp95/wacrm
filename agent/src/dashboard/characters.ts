@@ -24,6 +24,8 @@ export interface DashboardView {
     /** OPENAI_MODEL on Hostinger, which overrides the CRM's model. */
     modelOverride: string | null;
     defaultModel: string;
+    /** Voice replies; null when VOICE_REPLIES is off or not set up. */
+    voice?: { mode: 'test' | 'on'; voiceId: string; model: string } | null;
   };
   /** Null when the CRM could not be reached. */
   overview: CrmOverview | null;
@@ -288,6 +290,42 @@ export const LIVE_CHARACTERS: Character[] = [
       { label: 'AI messages sent, last 30 days', value: orDash(crmStats(v)?.aiMessages30d) },
     ],
     activity: ['replied', 'stale'],
+  },
+  {
+    id: 'voice',
+    name: 'Voice',
+    role: 'Answers a voice note with a voice note',
+    status: 'live',
+    runsOn: 'both',
+    runsOnLabel: 'Code + AI voice (ElevenLabs)',
+    home: 'This agent app + CRM',
+    duties: (v) => [
+      v.config.voice
+        ? v.config.voice.mode === 'test'
+          ? 'Trial mode: speaks only to your test numbers (TEST_PHONE_NUMBERS in the CRM)'
+          : 'Speaks to every lead who sends a voice note'
+        : 'Switched off: every reply is text',
+      'Only when the lead’s latest message is a voice note; text gets text',
+      'Reads the Salesperson’s spoken script (Malayalam script for Malayalam and Manglish) aloud',
+      'Sends it as one WhatsApp voice message; if anything fails, the written reply goes instead',
+    ],
+    explain:
+      'Many leads in Kerala talk instead of typing. When they do, the Salesperson also writes what to say out loud, and the Voice turns it into a short voice note so the chat feels like talking to a person. The note’s words are saved in the chat so your team can read them. It still says it is an AI assistant when asked.',
+    settings: (v) => [
+      {
+        label: 'Voice replies',
+        value: v.config.voice ? (v.config.voice.mode === 'test' ? 'Test numbers only' : 'On') : 'Off',
+        place: 'hostinger',
+      },
+      { label: 'ElevenLabs voice', value: v.config.voice?.voiceId ?? '–', place: 'hostinger' },
+      { label: 'ElevenLabs model', value: v.config.voice?.model ?? '–', place: 'hostinger' },
+    ],
+    stats: (v) => [
+      { label: 'Voice notes sent since start', value: v.activity.count('voice_sent') },
+      { label: 'Fell back to text since start', value: v.activity.count('voice_failed') },
+      { label: 'AI voice notes, last 30 days', value: orDash(crmStats(v)?.aiVoiceNotes30d) },
+    ],
+    activity: ['voice_failed'],
   },
   {
     id: 'handoff',

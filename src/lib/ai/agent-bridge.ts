@@ -17,8 +17,16 @@ import { loadAiConfig } from './config'
 import { retrieveKnowledge } from './knowledge'
 import { handOff, isExternalAgentMode } from './auto-reply'
 import { buildHandoffSummary } from './handoff'
-import { engineSendText, loadAccountMetaCredentials } from '@/lib/flows/meta-send'
+import {
+  engineSendMedia,
+  engineSendText,
+  loadAccountMetaCredentials,
+} from '@/lib/flows/meta-send'
+import { supabaseAdmin } from '@/lib/flows/admin-client'
 import { sendTypingIndicator } from '@/lib/whatsapp/meta-api'
+import { MIRROR_BUCKET } from '@/lib/whatsapp/mirror-inbound-media'
+import { buildMediaPath } from '@/lib/storage/upload-media'
+import { configuredTestNumbers, isTestNumber } from '@/lib/inbox/test-reset'
 import type { AiConfig } from './types'
 import { getLeadProfile, type LeadProfile } from './agent-lead'
 
@@ -29,6 +37,9 @@ const CONTEXT_MESSAGE_LIMIT = 30
 export const MAX_REPLY_PARTS = 3
 export const MAX_PART_LENGTH = 1000
 const MAX_SUMMARY_LENGTH = 500
+/** A voice reply is one short note: 2 MB is minutes of Opus. */
+export const MAX_VOICE_BYTES = 2 * 1024 * 1024
+export const MAX_VOICE_TRANSCRIPT = 600
 
 export type BlockedReason =
   | 'external_mode_off'
@@ -66,7 +77,13 @@ export interface AgentContext {
     /** Null when the agent may reply; otherwise why it may not. */
     blocked_reason: BlockedReason | null
   }
-  contact: { id: string; name: string | null; company: string | null } | null
+  contact: {
+    id: string
+    name: string | null
+    company: string | null
+    /** One of the owner's TEST_PHONE_NUMBERS (used to trial new features). */
+    is_test: boolean
+  } | null
   /** Settings → AI system prompt: the business's persona/instructions. */
   business_prompt: string | null
   /** Settings → AI model, so one place controls which model runs. */
@@ -167,10 +184,11 @@ export async function getAgentContext(
 
   const { data: contact } = await db
     .from('contacts')
-    .select('id, name, company')
+    .select('id, name, company, phone')
     .eq('id', conv.contact_id)
     .eq('account_id', accountId)
     .maybeSingle()
+  const testNumbers = configuredTestNumbers()
 
   return {
     conversation: {
@@ -183,7 +201,12 @@ export async function getAgentContext(
       blocked_reason: blockedReason(config, conv),
     },
     contact: contact
-      ? { id: contact.id, name: contact.name ?? null, company: contact.company ?? null }
+      ? {
+          id: contact.id,
+          name: contact.name ?? null,
+          company: contact.company ?? null,
+          is_test: isTestNumber(contact.phone ?? null, testNumbers),
+        }
       : null,
     business_prompt: config?.systemPrompt ?? null,
     model: config?.model ?? null,
@@ -233,6 +256,49 @@ export function typingPauseMs(text: string): number {
 const realSleep = (ms: number) => new Promise<void>((r) => setTimeout(r, ms))
 
 /**
+ * Every rule an agent send must pass, short of using up a reply slot:
+ * AI switches, takeover/pause, the limit, and (with `inReplyTo`) that
+ * the customer hasn't written again since the agent read the thread.
+ */
+async function checkAgentMaySend(
+  db: SupabaseClient,
+  accountId: string,
+  conversationId: string,
+  inReplyTo: string | null | undefined,
+): Promise<{ conv: ConversationRow; config: AiConfig }> {
+  const conv = await loadConversation(db, accountId, conversationId)
+  const config = await loadAiConfig(db, accountId)
+  const reason = blockedReason(config, conv)
+  if (reason) throw blocked(reason)
+
+  if (inReplyTo) {
+    const latest = latestCustomerMessageId(await loadRecentMessages(db, conversationId))
+    if (latest && latest !== inReplyTo) {
+      throw new ApiError('conflict', 'stale: the customer sent a newer message', 409)
+    }
+  }
+  return { conv, config: config! }
+}
+
+/** Atomic cap check + increment (same RPC the built-in bot uses), so
+ *  concurrent replies can never overshoot the limit. */
+async function claimReplySlot(
+  db: SupabaseClient,
+  conversationId: string,
+  config: AiConfig,
+): Promise<void> {
+  const { data: claimed, error: claimErr } = await db.rpc('claim_ai_reply_slot', {
+    conversation_id: conversationId,
+    max_replies: config.autoReplyMaxPerConversation,
+  })
+  if (claimErr) {
+    console.error('[agent-bridge] claim_ai_reply_slot failed:', claimErr)
+    throw new ApiError('internal', 'Failed to claim a reply slot', 500)
+  }
+  if (claimed !== true) throw blocked('reply_limit')
+}
+
+/**
  * Send the agent's reply as 1–3 WhatsApp messages. The whole reply
  * costs ONE slot of the reply limit. `inReplyTo` is the customer
  * message the agent was answering; if the customer has written since,
@@ -255,29 +321,8 @@ export async function sendAgentReply(
   const { accountId, userId, conversationId, parts, inReplyTo } = args
   const sleep = args.sleep ?? realSleep
 
-  const conv = await loadConversation(db, accountId, conversationId)
-  const config = await loadAiConfig(db, accountId)
-  const reason = blockedReason(config, conv)
-  if (reason) throw blocked(reason)
-
-  if (inReplyTo) {
-    const latest = latestCustomerMessageId(await loadRecentMessages(db, conversationId))
-    if (latest && latest !== inReplyTo) {
-      throw new ApiError('conflict', 'stale: the customer sent a newer message', 409)
-    }
-  }
-
-  // Atomic cap check + increment (same RPC the built-in bot uses), so
-  // concurrent replies can never overshoot the limit.
-  const { data: claimed, error: claimErr } = await db.rpc('claim_ai_reply_slot', {
-    conversation_id: conversationId,
-    max_replies: config!.autoReplyMaxPerConversation,
-  })
-  if (claimErr) {
-    console.error('[agent-bridge] claim_ai_reply_slot failed:', claimErr)
-    throw new ApiError('internal', 'Failed to claim a reply slot', 500)
-  }
-  if (claimed !== true) throw blocked('reply_limit')
+  const { conv, config } = await checkAgentMaySend(db, accountId, conversationId, inReplyTo)
+  await claimReplySlot(db, conversationId, config)
 
   const senderId = userId ?? (await whatsappConfigOwner(db, accountId))
   const ids: string[] = []
@@ -294,6 +339,130 @@ export async function sendAgentReply(
     ids.push(sent.whatsapp_message_id)
   }
   return { whatsapp_message_ids: ids }
+}
+
+export interface VoiceReplyBody {
+  audio: Buffer
+  /** What the note says, saved as its text for the inbox and the agent. */
+  transcript: string
+  inReplyTo: string | null
+}
+
+/** Validate a voice reply: an OGG/Opus note (base64) plus its script. */
+export function parseVoiceReplyBody(body: Record<string, unknown>): VoiceReplyBody {
+  if (body.mime_type !== undefined && body.mime_type !== 'audio/ogg') {
+    throw new ApiError('bad_request', "'mime_type' must be audio/ogg (Opus)", 400)
+  }
+  if (typeof body.audio_base64 !== 'string' || !body.audio_base64.trim()) {
+    throw new ApiError('bad_request', "'audio_base64' is required", 400)
+  }
+  const audio = Buffer.from(body.audio_base64, 'base64')
+  if (audio.length === 0) {
+    throw new ApiError('bad_request', "'audio_base64' is not valid base64", 400)
+  }
+  if (audio.length > MAX_VOICE_BYTES) {
+    throw new ApiError('bad_request', `Voice note must be at most ${MAX_VOICE_BYTES} bytes`, 400)
+  }
+  // WhatsApp only plays OGG/Opus as a voice message; refuse anything else
+  // here rather than as a confusing Meta error after the slot is used.
+  if (audio.subarray(0, 4).toString('latin1') !== 'OggS') {
+    throw new ApiError('bad_request', 'Voice note must be an OGG (Opus) file', 400)
+  }
+  const transcript = typeof body.transcript === 'string' ? body.transcript.trim() : ''
+  if (!transcript) throw new ApiError('bad_request', "'transcript' is required", 400)
+  if (transcript.length > MAX_VOICE_TRANSCRIPT) {
+    throw new ApiError(
+      'bad_request',
+      `'transcript' must be at most ${MAX_VOICE_TRANSCRIPT} characters`,
+      400,
+    )
+  }
+  return {
+    audio,
+    transcript,
+    inReplyTo: typeof body.in_reply_to === 'string' ? body.in_reply_to : null,
+  }
+}
+
+/** The slice of `supabase.storage` used for voice notes (injectable). */
+export interface VoiceStorage {
+  from(bucket: string): {
+    upload(
+      path: string,
+      body: Buffer,
+      options: { contentType: string; cacheControl?: string; upsert?: boolean },
+    ): Promise<{ error: { message: string } | null }>
+    getPublicUrl(path: string): { data: { publicUrl: string } }
+    remove(paths: string[]): Promise<{ error: { message: string } | null }>
+  }
+}
+
+/**
+ * Send the agent's reply as ONE WhatsApp voice note. Same rules as
+ * `sendAgentReply` (one reply slot, refused when stale/blocked). The
+ * note is stored in `chat-media` (Meta fetches it from there, and the
+ * inbox plays it); the transcript is saved as the message text.
+ */
+export async function sendAgentVoiceReply(
+  db: SupabaseClient,
+  args: {
+    accountId: string
+    userId: string | null
+    conversationId: string
+    voice: VoiceReplyBody
+    storage?: VoiceStorage
+    now?: number
+  },
+): Promise<{ whatsapp_message_ids: string[] }> {
+  const { accountId, conversationId, voice } = args
+  const { conv, config } = await checkAgentMaySend(db, accountId, conversationId, voice.inReplyTo)
+
+  // Upload before claiming, so a storage failure doesn't use up a slot.
+  const storage = args.storage ?? (supabaseAdmin().storage as unknown as VoiceStorage)
+  const bucket = storage.from(MIRROR_BUCKET)
+  const path = buildMediaPath(accountId, 'voice-reply.ogg', args.now ?? Date.now(), 'ai-voice')
+  const { error: upErr } = await bucket.upload(path, voice.audio, {
+    contentType: 'audio/ogg',
+    cacheControl: '3600',
+    upsert: false,
+  })
+  if (upErr) {
+    console.error('[agent-bridge] voice upload failed:', upErr.message)
+    throw new ApiError('internal', 'Failed to store the voice note', 500)
+  }
+  const removeUpload = () =>
+    bucket.remove([path]).then(
+      () => {},
+      () => {},
+    )
+
+  try {
+    await claimReplySlot(db, conversationId, config)
+  } catch (err) {
+    await removeUpload()
+    throw err
+  }
+
+  const senderId = args.userId ?? (await whatsappConfigOwner(db, accountId))
+  try {
+    const sent = await engineSendMedia({
+      accountId,
+      userId: senderId,
+      conversationId,
+      contactId: conv.contact_id,
+      kind: 'audio',
+      link: bucket.getPublicUrl(path).data.publicUrl,
+      voice: true,
+      contentText: voice.transcript,
+      preview: '🎤 Voice note',
+      aiGenerated: true,
+    })
+    return { whatsapp_message_ids: [sent.whatsapp_message_id] }
+  } catch (err) {
+    await removeUpload()
+    console.error('[agent-bridge] voice send failed:', err)
+    throw new ApiError('unavailable', 'WhatsApp did not accept the voice note', 502)
+  }
 }
 
 export async function whatsappConfigOwner(db: SupabaseClient, accountId: string): Promise<string> {

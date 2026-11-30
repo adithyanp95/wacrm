@@ -16,7 +16,29 @@ export interface AgentConfig {
   silentCheckMinutes: number;
   /** Login for the /dashboard page. Null (either unset) turns it off. */
   dashboard: { user: string; password: string } | null;
+  /** Voice replies (ElevenLabs). Null when off or not set up. */
+  voice: VoiceConfig | null;
 }
+
+/** `test`: only the CRM's TEST_PHONE_NUMBERS; `on`: every lead. */
+export type VoiceMode = 'test' | 'on';
+
+export interface VoiceConfig {
+  mode: VoiceMode;
+  apiKey: string;
+  voiceId: string;
+  /** Must speak Malayalam: eleven_v3 / eleven_v4 (not multilingual_v2 or flash). */
+  model: string;
+  /** ElevenLabs output format; must give OGG/Opus for a WhatsApp voice note. */
+  outputFormat: string;
+  /** Longest spoken script, in characters (~15–30 seconds). */
+  maxChars: number;
+  /** Per ElevenLabs request. */
+  timeoutMs: number;
+}
+
+export const DEFAULT_VOICE_MODEL = 'eleven_v3';
+export const DEFAULT_VOICE_FORMAT = 'opus_48000_32';
 
 /** Shortest dashboard password accepted; shorter turns the page off. */
 export const MIN_DASHBOARD_PASSWORD = 12;
@@ -51,6 +73,7 @@ export function loadConfig(env: NodeJS.ProcessEnv = process.env): AgentConfig {
     silentAfterHours: int(env.SILENT_AFTER_HOURS, 72),
     silentCheckMinutes: int(env.SILENT_CHECK_MINUTES, 60),
     dashboard: dashboardLogin(env),
+    voice: voiceConfig(env),
   };
 }
 
@@ -66,4 +89,31 @@ function dashboardLogin(env: NodeJS.ProcessEnv): AgentConfig['dashboard'] {
     return null;
   }
   return { user, password };
+}
+
+/** Voice replies, or null when VOICE_REPLIES is off or not set up. */
+function voiceConfig(env: NodeJS.ProcessEnv): VoiceConfig | null {
+  const mode = (env.VOICE_REPLIES?.trim().toLowerCase() || 'off') as string;
+  if (mode === 'off') return null;
+  if (mode !== 'test' && mode !== 'on') {
+    console.warn(`[agent] VOICE_REPLIES must be off, test or on (got "${mode}"); voice replies stay off.`);
+    return null;
+  }
+  const apiKey = env.ELEVENLABS_API_KEY?.trim();
+  const voiceId = env.ELEVENLABS_VOICE_ID?.trim();
+  if (!apiKey || !voiceId) {
+    console.warn(
+      '[agent] VOICE_REPLIES is on but ELEVENLABS_API_KEY or ELEVENLABS_VOICE_ID is missing; voice replies stay off.',
+    );
+    return null;
+  }
+  return {
+    mode,
+    apiKey,
+    voiceId,
+    model: env.ELEVENLABS_MODEL?.trim() || DEFAULT_VOICE_MODEL,
+    outputFormat: env.ELEVENLABS_OUTPUT_FORMAT?.trim() || DEFAULT_VOICE_FORMAT,
+    maxChars: Math.min(int(env.VOICE_MAX_CHARS, 400), 1000),
+    timeoutMs: int(env.VOICE_TIMEOUT_MS, 30_000),
+  };
 }

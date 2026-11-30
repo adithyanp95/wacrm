@@ -7,6 +7,8 @@ import {
   toChatTurns,
   type Decision,
 } from './brain.js';
+import { cleanVoiceScript, wantsVoice } from './voice.js';
+import type { VoiceMode } from './config.js';
 
 export interface TurnDeps {
   crm: Crm;
@@ -14,6 +16,13 @@ export interface TurnDeps {
   think: (system: string, turns: ReturnType<typeof toChatTurns>, model: string) => Promise<string>;
   defaultModel: string;
   log: (line: string, extra?: Record<string, unknown>) => void;
+  /** Voice replies; absent or null when switched off. */
+  voice?: {
+    mode: VoiceMode;
+    maxChars: number;
+    /** Text → OGG/Opus bytes (ElevenLabs in production). */
+    speak: (text: string) => Promise<Uint8Array>;
+  } | null;
 }
 
 export type TurnOutcome =
@@ -57,11 +66,14 @@ export async function runTurn(deps: TurnDeps, conversationId: string): Promise<T
     return [] as string[];
   });
 
+  const voice = deps.voice && wantsVoice(ctx, deps.voice.mode) ? deps.voice : null;
   const system = buildSystemPrompt({
     businessPrompt: ctx.business_prompt,
     knowledge,
     contactName: ctx.contact?.name ?? null,
     lead: ctx.lead,
+    voice: !!voice,
+    voiceMaxChars: voice?.maxChars,
   });
   const model = ctx.model || deps.defaultModel;
 
@@ -91,7 +103,15 @@ export async function runTurn(deps: TurnDeps, conversationId: string): Promise<T
     return 'handed_off';
   }
 
-  const outcome = await sendReply(deps, conversationId, decision.messages, ctx.latest_customer_message_id);
+  let outcome: 'sent' | 'stale' | 'reply_limit' | 'failed' = 'failed';
+  let spoke = false;
+  if (voice) {
+    outcome = await sendVoice(deps, voice, conversationId, decision.voiceScript, ctx.latest_customer_message_id);
+    spoke = outcome === 'sent';
+  }
+  if (outcome === 'failed') {
+    outcome = await sendReply(deps, conversationId, decision.messages, ctx.latest_customer_message_id);
+  }
   if (outcome === 'reply_limit') {
     await crm.handoff(conversationId, 'Reached the AI reply limit for this conversation.');
     log('reply limit — handed off', { conversationId });
@@ -105,7 +125,7 @@ export async function runTurn(deps: TurnDeps, conversationId: string): Promise<T
     log('stale — newer message will be answered', { conversationId });
     return 'stale';
   }
-  log('replied', { conversationId, parts: decision.messages.length });
+  log('replied', spoke ? { conversationId, parts: 1, voice: true } : { conversationId, parts: decision.messages.length });
   await saveLead(deps, conversationId, decision.lead);
   return 'replied';
 }
@@ -141,6 +161,35 @@ async function sendReply(
     if (err instanceof CrmError && err.reason === 'stale') return 'stale';
     if (err instanceof CrmError && err.reason === 'reply_limit') return 'reply_limit';
     throw err;
+  }
+}
+
+/**
+ * Speak the reply as one voice note. 'failed' (no script, TTS error,
+ * WhatsApp refused) means: send the written messages instead, so the
+ * lead is never left without an answer. Stale / reply limit are final.
+ */
+async function sendVoice(
+  deps: TurnDeps,
+  voice: NonNullable<TurnDeps['voice']>,
+  conversationId: string,
+  rawScript: string | null | undefined,
+  inReplyTo: string | null,
+): Promise<'sent' | 'stale' | 'reply_limit' | 'failed'> {
+  const script = cleanVoiceScript(rawScript, voice.maxChars);
+  if (!script) {
+    deps.log('voice failed — sent text', { conversationId, error: 'no voice script' });
+    return 'failed';
+  }
+  try {
+    const audio = await voice.speak(script);
+    await deps.crm.voiceReply(conversationId, { audio, transcript: script, inReplyTo });
+    return 'sent';
+  } catch (err) {
+    if (err instanceof CrmError && err.reason === 'stale') return 'stale';
+    if (err instanceof CrmError && err.reason === 'reply_limit') return 'reply_limit';
+    deps.log('voice failed — sent text', { conversationId, error: String(err) });
+    return 'failed';
   }
 }
 

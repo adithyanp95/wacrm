@@ -53,6 +53,8 @@ const KIND_LABEL: Record<ActivityKind, string> = {
   turn: 'Started a turn',
   skipped: 'Did not reply',
   replied: 'Replied',
+  voice_sent: 'Sent a voice note',
+  voice_failed: 'Voice note failed, sent text',
   stale: 'Dropped a reply',
   handed_off: 'Handed to the team',
   brain_failed: 'AI error',

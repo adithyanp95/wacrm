@@ -103,6 +103,23 @@ The agent has a private page that shows it as a team of characters, each with a 
 
 Five wrong passwords lock that address out for 15 minutes. Leave either variable empty to switch the page off. Settings and 7/30-day numbers come from the CRM (`GET /api/v1/agent/overview`, so the CRM must be on a version that has it). "Since the agent started" numbers and the activity list are kept in memory and reset on every redeploy.
 
+## Voice replies
+
+When a lead's latest message is a voice note, the agent answers with one voice note instead of text. Text messages still get text, and handoff holding messages stay text.
+
+- The Salesperson writes a spoken script next to its written reply: Malayalam script for Malayalam and Manglish leads (a voice reads Manglish in English letters badly), English for English leads, prices as words.
+- ElevenLabs turns it into an OGG/Opus file and the CRM sends it as a WhatsApp voice message (`POST /api/v1/agent/conversations/:id/voice-reply`, same rules as `/reply`, one reply slot). The words are saved as the message text, so the team can read what it said.
+- If anything fails (no script, ElevenLabs error, WhatsApp refuses), the written reply goes instead. The lead is never left without an answer.
+
+Set it up:
+
+1. Update the CRM first (it needs the `/voice-reply` route). Put your own phone numbers in the CRM's `TEST_PHONE_NUMBERS`.
+2. In ElevenLabs, create an API key with text-to-speech access and pick a voice; copy its voice ID.
+3. On the agent's Hostinger app add `ELEVENLABS_API_KEY`, `ELEVENLABS_VOICE_ID` and `VOICE_REPLIES=test`, then redeploy. The log line `agent listening` shows `"voice":"test"`.
+4. Send a voice note from a test number and listen to the reply. When you're happy, set `VOICE_REPLIES=on` and redeploy.
+
+Use `eleven_v3` or `eleven_v4` (`ELEVENLABS_MODEL`): the cheaper `eleven_multilingual_v2` and `eleven_flash_v2_5` don't speak Malayalam. The dashboard's **Voice** character shows the mode, voice and how many notes were sent or fell back to text.
+
 ## Working with the agent day to day
 
 - **Replying by hand?** Click **Take over** first. Otherwise the agent may answer the lead's next message too.
@@ -113,7 +130,8 @@ Five wrong passwords lock that address out for 15 minutes. Leave either variable
 
 - The CRM sends each webhook once. If the agent is down at that moment, that message isn't answered until the lead writes again. A catch-up sweep is planned.
 - Pending turns live in memory, so a redeploy drops any turn that was waiting out its 10 s debounce.
-- No automatic follow-ups yet (planned once there's real campaign data), research, or voice replies.
+- No automatic follow-ups yet (planned once there's real campaign data), or research.
+- If WhatsApp refuses a voice note after it used a reply slot, the text fallback uses a second one.
 
 ## Develop
 

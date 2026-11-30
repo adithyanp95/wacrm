@@ -53,6 +53,7 @@ describe('loadTeamStats', () => {
         const transcribed = has(q, 'not', 'content_text', 'is', null)
         const ai = has(q, 'eq', 'ai_generated', true)
         const week = q.calls.some((c) => c[0] === 'gte' && c[2] === '2026-11-21T00:00:00.000Z')
+        if (ai && audio) return { count: 6 }
         if (ai) return { count: week ? 4 : 20 }
         if (transcribed) return { count: 2 }
         if (audio) return { count: 3 }
@@ -108,6 +109,7 @@ describe('loadTeamStats', () => {
       voiceNotesTranscribed30d: 2,
       aiMessages7d: 4,
       aiMessages30d: 20,
+      aiVoiceNotes30d: 6,
       handedOff: 5,
       pausedNow: 1,
       tags: { hot: 7, warm: 0, cold: 0, silent: 2, lost: 0, notAFit: 0 },

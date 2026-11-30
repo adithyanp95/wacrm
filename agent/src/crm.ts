@@ -53,7 +53,13 @@ export interface AgentContext {
     ai_reply_limit: number | null;
     blocked_reason: BlockedReason | null;
   };
-  contact: { id: string; name: string | null; company: string | null } | null;
+  contact: {
+    id: string;
+    name: string | null;
+    company: string | null;
+    /** One of the owner's test numbers (absent on older CRMs). */
+    is_test?: boolean;
+  } | null;
   business_prompt: string | null;
   model: string | null;
   latest_customer_message_id: string | null;
@@ -87,6 +93,11 @@ export class CrmError extends Error {
 export interface Crm {
   getContext(conversationId: string): Promise<AgentContext>;
   reply(conversationId: string, parts: string[], inReplyTo: string | null): Promise<void>;
+  /** Send ONE voice note (OGG/Opus) with what it says. */
+  voiceReply(
+    conversationId: string,
+    note: { audio: Uint8Array; transcript: string; inReplyTo: string | null },
+  ): Promise<void>;
   handoff(conversationId: string, summary: string | null): Promise<void>;
   typing(conversationId: string): Promise<void>;
   knowledge(query: string): Promise<string[]>;
@@ -116,6 +127,8 @@ export interface CrmOverview {
     voiceNotesTranscribed30d: number;
     aiMessages7d: number;
     aiMessages30d: number;
+    /** Absent on CRMs from before voice replies. */
+    aiVoiceNotes30d?: number;
     handedOff: number;
     pausedNow: number;
     tags: { hot: number; warm: number; cold: number; silent: number; lost: number; notAFit: number };
@@ -165,6 +178,14 @@ export function createCrmClient(
     getContext: (id) => call<AgentContext>('GET', conv(id)),
     reply: async (id, parts, inReplyTo) => {
       await call('POST', `${conv(id)}/reply`, { parts, in_reply_to: inReplyTo });
+    },
+    voiceReply: async (id, note) => {
+      await call('POST', `${conv(id)}/voice-reply`, {
+        audio_base64: Buffer.from(note.audio).toString('base64'),
+        mime_type: 'audio/ogg',
+        transcript: note.transcript,
+        in_reply_to: note.inReplyTo,
+      });
     },
     handoff: async (id, summary) => {
       await call('POST', `${conv(id)}/handoff`, summary ? { summary } : {});
