@@ -508,7 +508,9 @@ export async function getLeadProfile(
  * message more than `afterHours` ago, and no reply since, is tagged
  * "Silent" with a note saying where the lead stopped. Only leads the
  * agent has a deal for are considered, so old contacts are never touched.
- * Rule-based — no AI call.
+ * Chats a person owns (handed off / taken over: assigned or AI paused)
+ * are skipped: there the TEAM owes the next move, so a quiet lead is
+ * waiting for us, not ghosting us. Rule-based — no AI call.
  */
 export async function sweepSilentLeads(
   db: SupabaseClient,
@@ -551,12 +553,16 @@ export async function sweepSilentLeads(
     // The contact's chat (one per contact per account).
     const { data: convs } = await db
       .from('conversations')
-      .select('id')
+      .select('id, assigned_agent_id, ai_autoreply_disabled')
       .eq('account_id', accountId)
       .eq('contact_id', deal.contact_id)
       .limit(1)
-    const conversationId = convs?.[0]?.id as string | undefined
-    if (!conversationId) continue
+    const conv = convs?.[0] as
+      | { id: string; assigned_agent_id: string | null; ai_autoreply_disabled: boolean | null }
+      | undefined
+    if (!conv) continue
+    if (conv.assigned_agent_id || conv.ai_autoreply_disabled) continue
+    const conversationId = conv.id
 
     const { data: last } = await db
       .from('messages')

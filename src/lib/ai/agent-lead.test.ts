@@ -269,6 +269,31 @@ describe('sweepSilentLeads', () => {
     expect(hasTag('old-contact', 'Silent')).toBe(false)
   })
 
+  it('never marks a handed-off lead Silent: they are waiting for the team', async () => {
+    // Live test, 26 Nov: lead asked for a call, the AI handed off, nobody
+    // called, and 3 days later the lead was tagged Silent next to Hot.
+    const conv1 = tables.conversations.find((c) => c.id === 'conv-1')!
+    conv1.assigned_agent_id = 'agent-7'
+    conv1.ai_autoreply_disabled = true
+    const conv2 = tables.conversations.find((c) => c.id === 'conv-2')!
+    conv2.ai_autoreply_disabled = true // paused by the team, not assigned
+    tables.messages.push(
+      { conversation_id: 'conv-1', sender_type: 'bot', created_at: hoursAgo(200) },
+      { conversation_id: 'conv-2', sender_type: 'bot', created_at: hoursAgo(200) },
+    )
+
+    const res = await sweepSilentLeads(db, { accountId: ACCT, userId: USER, afterHours: 72, now: NOW })
+    expect(res.marked).toBe(0)
+    expect(hasTag('contact-1', 'Silent')).toBe(false)
+    expect(hasTag('contact-2', 'Silent')).toBe(false)
+
+    // After "Resume AI" the chat is the AI's again, so the timer applies.
+    conv2.ai_autoreply_disabled = false
+    const after = await sweepSilentLeads(db, { accountId: ACCT, userId: USER, afterHours: 72, now: NOW })
+    expect(after.marked).toBe(1)
+    expect(hasTag('contact-2', 'Silent')).toBe(true)
+  })
+
   it('does nothing before the agent has created its pipeline', async () => {
     tables.pipelines = []
     const res = await sweepSilentLeads(db, { accountId: ACCT, userId: USER, afterHours: 72, now: NOW })
