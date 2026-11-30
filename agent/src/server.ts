@@ -1,4 +1,6 @@
+import { randomBytes } from 'node:crypto';
 import { createServer, type IncomingMessage, type Server } from 'node:http';
+import type { DashboardAuth } from './dashboard/auth.js';
 import { verifySignature } from './signature.js';
 
 const MAX_BODY_BYTES = 64 * 1024;
@@ -10,6 +12,23 @@ export interface ServerDeps {
   onMessageReceived: (conversationId: string) => void;
   health: () => Record<string, unknown>;
   log: (line: string, extra?: Record<string, unknown>) => void;
+  /** The password-protected /dashboard page; absent = page off (404). */
+  dashboard?: {
+    auth: DashboardAuth;
+    /** Full HTML; `nonce` must be put on its <style> and <script>. */
+    render: (nonce: string) => Promise<string>;
+  };
+}
+
+/** The visitor's address: the last hop the host's proxy added, or the
+ *  socket. Used only to slow down password guessing. */
+function clientAddress(req: IncomingMessage): string {
+  const forwarded = req.headers['x-forwarded-for'];
+  const list = (Array.isArray(forwarded) ? forwarded.join(',') : forwarded ?? '')
+    .split(',')
+    .map((s) => s.trim())
+    .filter(Boolean);
+  return list[list.length - 1] ?? req.socket.remoteAddress ?? 'unknown';
 }
 
 function readBody(req: IncomingMessage): Promise<string | null> {
@@ -34,6 +53,7 @@ function readBody(req: IncomingMessage): Promise<string | null> {
  * HTTP surface:
  *   GET  /health          → liveness for Hostinger
  *   POST /webhooks/wacrm  → CRM event deliveries (HMAC-verified)
+ *   GET  /dashboard       → the team view (username + password)
  */
 export function createAgentServer(deps: ServerDeps): Server {
   // Delivery ids already handled, so a re-sent event can't trigger a
@@ -54,6 +74,33 @@ export function createAgentServer(deps: ServerDeps): Server {
     try {
       if (req.method === 'GET' && (path === '/health' || path === '/')) {
         return send(200, { ok: true, ...deps.health() });
+      }
+
+      if (req.method === 'GET' && (path === '/dashboard' || path === '/dashboard/')) {
+        if (!deps.dashboard) return send(404, { error: 'not found' });
+        const auth = deps.dashboard.auth.check(clientAddress(req), req.headers.authorization);
+        if (auth === 'locked') {
+          return send(429, { error: 'too many wrong passwords; try again in 15 minutes' });
+        }
+        if (auth === 'denied') {
+          res.writeHead(401, {
+            'WWW-Authenticate': 'Basic realm="WASenda agent", charset="UTF-8"',
+            'Content-Type': 'text/plain; charset=utf-8',
+            'Cache-Control': 'no-store',
+          });
+          return res.end('Sign in with the dashboard username and password.');
+        }
+        const nonce = randomBytes(16).toString('base64');
+        const html = await deps.dashboard.render(nonce);
+        res.writeHead(200, {
+          'Content-Type': 'text/html; charset=utf-8',
+          'Cache-Control': 'no-store',
+          'Content-Security-Policy': `default-src 'none'; style-src 'nonce-${nonce}'; script-src 'nonce-${nonce}'; img-src data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'`,
+          'X-Content-Type-Options': 'nosniff',
+          'Referrer-Policy': 'no-referrer',
+          'X-Robots-Tag': 'noindex, nofollow',
+        });
+        return res.end(html);
       }
 
       if (req.method === 'POST' && path === '/webhooks/wacrm') {

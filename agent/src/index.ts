@@ -3,11 +3,22 @@ import { createCrmClient } from './crm.js';
 import { ConversationScheduler } from './scheduler.js';
 import { runTurn, openAiThinker } from './turn.js';
 import { createAgentServer } from './server.js';
+import { Activity } from './activity.js';
+import { DashboardAuth } from './dashboard/auth.js';
+import { renderDashboard } from './dashboard/page.js';
 
-/** Structured one-line logs. Ids and outcomes only — no message text. */
+/** What the dashboard shows as "since the agent started". */
+const activity = new Activity();
+
+/** Structured one-line logs. Ids and outcomes only — no message text.
+ *  Each line also feeds the dashboard's activity list. */
 function log(line: string, extra: Record<string, unknown> = {}): void {
   console.log(JSON.stringify({ at: new Date().toISOString(), msg: line, ...extra }));
+  activity.observe(line, extra);
 }
+
+/** How long the dashboard waits for the CRM before showing without it. */
+const OVERVIEW_TIMEOUT_MS = 8000;
 
 const DEFAULT_MODEL = 'gpt-5.4-mini';
 
@@ -22,6 +33,7 @@ function main(): void {
     maxWaitMs: config.maxWaitMs,
     runTurn: async (conversationId) => {
       turns++;
+      activity.record('turn', conversationId.slice(-6));
       await runTurn(
         {
           crm,
@@ -37,12 +49,47 @@ function main(): void {
 
   const server = createAgentServer({
     webhookSecret: config.webhookSecret,
-    onMessageReceived: (conversationId) => scheduler.notify(conversationId),
+    onMessageReceived: (conversationId) => {
+      activity.record('received', conversationId.slice(-6));
+      scheduler.notify(conversationId);
+    },
     health: () => ({ startedAt, turns, pending: scheduler.pending }),
     log,
+    dashboard: config.dashboard
+      ? {
+          auth: new DashboardAuth(config.dashboard),
+          render: async (nonce) => {
+            const overview = await Promise.race([
+              crm.overview(),
+              new Promise<null>((r) => setTimeout(() => r(null), OVERVIEW_TIMEOUT_MS).unref()),
+            ]).catch((err) => {
+              log('dashboard: CRM overview failed', { error: String(err) });
+              return null;
+            });
+            return renderDashboard(
+              {
+                config: {
+                  debounceMs: config.debounceMs,
+                  maxWaitMs: config.maxWaitMs,
+                  silentAfterHours: config.silentAfterHours,
+                  silentCheckMinutes: config.silentCheckMinutes,
+                  modelOverride: config.openaiModel,
+                  defaultModel: DEFAULT_MODEL,
+                },
+                overview,
+                activity,
+                pending: scheduler.pending,
+              },
+              nonce,
+            );
+          },
+        }
+      : undefined,
   });
 
-  server.listen(config.port, () => log('agent listening', { port: config.port }));
+  server.listen(config.port, () =>
+    log('agent listening', { port: config.port, dashboard: config.dashboard ? 'on' : 'off' }),
+  );
 
   // Outcome timer: tag AI leads that stopped replying as "Silent". Rule-
   // based on the CRM side (no AI call); first run a minute after start.
@@ -50,6 +97,7 @@ function main(): void {
     try {
       const res = await crm.silentSweep(config.silentAfterHours);
       if (res.marked > 0) log('silent check', res);
+      activity.silentCheckDone(res);
     } catch (err) {
       log('silent check failed', { error: String(err) });
     }

@@ -14,7 +14,12 @@ export interface AgentConfig {
   silentAfterHours: number;
   /** How often to run the silent check. */
   silentCheckMinutes: number;
+  /** Login for the /dashboard page. Null (either unset) turns it off. */
+  dashboard: { user: string; password: string } | null;
 }
+
+/** Shortest dashboard password accepted; shorter turns the page off. */
+export const MIN_DASHBOARD_PASSWORD = 12;
 
 const REQUIRED = ['WACRM_URL', 'WACRM_API_KEY', 'WACRM_WEBHOOK_SECRET', 'OPENAI_API_KEY'] as const;
 
@@ -45,5 +50,20 @@ export function loadConfig(env: NodeJS.ProcessEnv = process.env): AgentConfig {
     llmTimeoutMs: int(env.LLM_TIMEOUT_MS, 45_000),
     silentAfterHours: int(env.SILENT_AFTER_HOURS, 72),
     silentCheckMinutes: int(env.SILENT_CHECK_MINUTES, 60),
+    dashboard: dashboardLogin(env),
   };
+}
+
+/** The dashboard login, or null when it is not (properly) set up. */
+function dashboardLogin(env: NodeJS.ProcessEnv): AgentConfig['dashboard'] {
+  const user = env.DASHBOARD_USER?.trim();
+  const password = env.DASHBOARD_PASSWORD?.trim();
+  if (!user || !password) return null;
+  if (password.length < MIN_DASHBOARD_PASSWORD) {
+    console.warn(
+      `[agent] DASHBOARD_PASSWORD is shorter than ${MIN_DASHBOARD_PASSWORD} characters; the dashboard stays off.`,
+    );
+    return null;
+  }
+  return { user, password };
 }

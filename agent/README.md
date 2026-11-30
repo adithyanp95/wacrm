@@ -94,6 +94,15 @@ On the **CRM** app in Hostinger, add `AI_AGENT_MODE=external` and redeploy. The 
 
 Send "META", then a voice note, from a phone that isn't assigned to anyone. You should see "typing…", then 1–3 short replies. Ask for a call: you should get a holding message, and the chat moves to your handoff agent with a note.
 
+## Your dashboard (`/dashboard`)
+
+The agent has a private page that shows it as a team of characters, each with a drawn head: the Listener, Patience, the Supervisor, Memory, the Librarian, the Salesperson (the only one that thinks), the Messenger, Handoff, the Secretary and the Watchman, plus the characters planned next. Click one to see what it does, whether it runs on an AI prompt or fixed code, its settings (✏️ change in the CRM, 🔒 locked) and its live numbers.
+
+1. On the agent's Hostinger app, add `DASHBOARD_USER` and `DASHBOARD_PASSWORD` (12+ characters) and redeploy.
+2. Open `https://agent.yourdomain.com/dashboard` and sign in when the browser asks.
+
+Five wrong passwords lock that address out for 15 minutes. Leave either variable empty to switch the page off. Settings and 7/30-day numbers come from the CRM (`GET /api/v1/agent/overview`, so the CRM must be on a version that has it). "Since the agent started" numbers and the activity list are kept in memory and reset on every redeploy.
+
 ## Working with the agent day to day
 
 - **Replying by hand?** Click **Take over** first. Otherwise the agent may answer the lead's next message too.

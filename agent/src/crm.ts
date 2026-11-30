@@ -92,6 +92,36 @@ export interface Crm {
   knowledge(query: string): Promise<string[]>;
   updateLead(conversationId: string, update: LeadUpdate): Promise<string[]>;
   silentSweep(afterHours: number): Promise<{ checked: number; marked: number }>;
+  overview(): Promise<CrmOverview>;
+}
+
+/** GET /overview: AI settings and CRM counts for the dashboard. */
+export interface CrmOverview {
+  settings: {
+    configured: boolean;
+    aiEnabled: boolean;
+    autoReplyEnabled: boolean;
+    replyLimit: number | null;
+    handoffAgentName: string | null;
+    provider: string | null;
+    model: string | null;
+    businessPrompt: string | null;
+    knowledgeDocs: number;
+    externalMode: boolean;
+  };
+  stats: {
+    customerMessages7d: number;
+    customerMessages30d: number;
+    voiceNotes30d: number;
+    voiceNotesTranscribed30d: number;
+    aiMessages7d: number;
+    aiMessages30d: number;
+    handedOff: number;
+    pausedNow: number;
+    tags: { hot: number; warm: number; cold: number; silent: number; lost: number; notAFit: number };
+    stages: Record<StageKey, number>;
+    deals: { open: number; won: number; lost: number };
+  } | null;
 }
 
 const REQUEST_TIMEOUT_MS = 30_000;
@@ -155,5 +185,6 @@ export function createCrmClient(
     },
     silentSweep: (afterHours) =>
       call<{ checked: number; marked: number }>('POST', '/silent-sweep', { after_hours: afterHours }),
+    overview: () => call<CrmOverview>('GET', '/overview'),
   };
 }
