@@ -10,6 +10,7 @@
 
 import type { Activity, ActivityKind } from '../activity.js';
 import { MAX_PARTS } from '../brain.js';
+import { COACH_STAGES } from '../coach.js';
 import type { CrmOverview, SeoReportRow } from '../crm.js';
 import type { ManualJob } from '../seo/service.js';
 
@@ -94,6 +95,11 @@ export const KNOWLEDGE_EXCERPTS = 5;
 export const CONTEXT_MESSAGES = 30;
 
 export const BUILT_IN_RULES = [
+  'Goal: the lead says yes to starting; every turn ends with one move forward',
+  'Plans its next step first (saved as "AI next step" in the CRM), then writes',
+  'Talks about the lead’s results, never lists our tasks or explains how SEO works',
+  'Never asks permission to sell ("Can I send our plans?"); no fake urgency; a clear no is a no',
+  'Never claims Google findings unless the SEO Researcher found them',
   'Text like a real person: 1 to 3 short messages, 1 or 2 sentences each',
   'Reply in the lead’s own language and script (Malayalam, Manglish or English), using respectful forms',
   'Plain text only: no lists, no bold, no long dashes, no chatbot phrases',
@@ -248,20 +254,41 @@ export const LIVE_CHARACTERS: Character[] = [
     activity: ['knowledge_failed'],
   },
   {
+    id: 'stage_coach',
+    name: 'Stage coach',
+    role: 'Tells the Salesperson where the lead is in the sale',
+    status: 'live',
+    runsOn: 'code',
+    runsOnLabel: 'Code (uses the AI’s notes)',
+    home: 'This agent app',
+    duties: () => [
+      `Works out the stage from what we know: ${COACH_STAGES.map((s) => s.name).join(' → ')}`,
+      'Hands over the stage’s goal, what is still missing, and the one next step',
+      'Moves on only on facts: business and area, goal, the lead agreeing there is a gap, price, doubts answered',
+      'Notices skipped stages (price asked first) and sends the talk back to building value',
+    ],
+    explain:
+      'The Stage coach is fixed code, not a second AI, so the same facts always give the same stage. It reads the details the Secretary saved, including "Gap agreed" and "Main doubt", which the Salesperson reports when the lead agrees there is a problem or accepts an answer. The AI Sales pipeline in the CRM still shows the older, shorter stages.',
+    settings: () => [{ label: 'Stages and rules', value: `${COACH_STAGES.length} stages`, place: 'code' }],
+    stats: () => [],
+    activity: [],
+  },
+  {
     id: 'salesperson',
     name: 'Salesperson',
-    role: 'The only one who thinks',
+    role: 'The only one who thinks, and its goal is the yes',
     status: 'live',
     runsOn: 'prompt',
     runsOnLabel: 'AI prompt',
     home: 'This agent app, using OpenAI',
     duties: () => [
-      'Reads everything the others handed over',
+      'Reads everything the others handed over, including the Stage coach’s next step',
+      'Decides its own next step toward the yes before writing (saved as "AI next step")',
       `Writes 1 to ${MAX_PARTS} short WhatsApp messages, or decides to hand off`,
       'Writes notes about the lead for the Secretary',
     ],
     explain:
-      'This is the only AI decision in each turn: one call to the model. It follows three layers of instructions: the built-in rules (locked, in code), your business prompt (yours to edit in the CRM), and the facts from the Librarian and Memory. To change how it sells, change your business prompt and your Knowledge base.',
+      'This is the only AI decision in each turn: one call to the model. Its goal is that the lead says yes to starting; your team then calls and takes payment. It follows the built-in selling rules and the Stage coach (locked, in code), your business prompt (persona, services, prices; yours to edit in the CRM), and the facts from the Librarian, Memory and SEO Researcher.',
     settings: (v) => [
       {
         label: 'Model',
@@ -550,16 +577,6 @@ export const PLANNED_CHARACTERS: Character[] = [
       'Stops when they reply, at most 2 to 3 nudges',
     ],
     explain: 'Today quiet leads only get a Silent tag. Following up is the upgrade most directly tied to sales.',
-  }),
-  planned({
-    id: 'stage_coach',
-    name: 'Stage coach',
-    role: 'A playbook for each sales stage',
-    runsOn: 'prompt',
-    runsOnLabel: 'AI prompt',
-    home: 'This agent app',
-    duties: ['Gives the Salesperson the goal and next best step for Talking, Price shared and Ready'],
-    explain: 'Built after the Examiner exists, so each playbook change can be tested.',
   }),
 ];
 

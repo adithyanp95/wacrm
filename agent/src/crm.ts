@@ -22,6 +22,8 @@ export const LEAD_FIELD_KEYS = [
   'main_doubt',
   'website',
   'maps_link',
+  'gap_agreed',
+  'next_step',
   'summary',
 ] as const;
 export type LeadFieldKey = (typeof LEAD_FIELD_KEYS)[number];

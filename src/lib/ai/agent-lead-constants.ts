@@ -16,6 +16,8 @@ export const LEAD_FIELDS = {
   main_doubt: 'Main doubt',
   website: 'Website',
   maps_link: 'Google Maps link',
+  gap_agreed: 'Gap agreed',
+  next_step: 'AI next step',
   summary: 'AI summary',
 } as const
 export type LeadFieldKey = keyof typeof LEAD_FIELDS
