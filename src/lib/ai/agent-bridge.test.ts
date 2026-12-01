@@ -33,6 +33,8 @@ import {
   blockedReason,
   getAgentContext,
   parseReplyParts,
+  messageText,
+  messageType,
   sendAgentReply,
   agentHandoff,
   typingPauseMs,
@@ -103,7 +105,7 @@ beforeEach(() => {
   }
   h.state.messages = [
     { sender_type: 'customer', content_type: 'audio', content_text: 'ethra aanu?', message_id: 'wamid.2', created_at: '2026-11-25T10:01:00Z' },
-    { sender_type: 'customer', content_type: 'image', content_text: null, message_id: 'wamid.1', created_at: '2026-11-25T10:00:00Z' },
+    { sender_type: 'customer', content_type: 'image', content_text: null, message_id: 'wamid.1', created_at: '2026-11-25T10:00:00Z', media_type: 'image/jpeg' },
   ]
   h.state.claim = true
   h.state.contact = { id: 'contact-1', name: 'Ada', company: null, phone: '919000000001' }
@@ -172,10 +174,29 @@ describe('getAgentContext', () => {
     expect(ctx.conversation.ai_reply_limit).toBe(20)
     expect(ctx.business_prompt).toBe('You sell Meta Ads.')
     expect(ctx.latest_customer_message_id).toBe('wamid.2')
-    // The image has no text, so only the voice-note transcript remains.
+    // A photo with no caption still shows up (as a marker), so the agent
+    // knows the lead wrote and answers instead of going quiet.
     expect(ctx.messages).toEqual([
+      expect.objectContaining({ role: 'user', content_type: 'image', content: '[photo]' }),
       expect.objectContaining({ role: 'user', content_type: 'audio', content: 'ethra aanu?' }),
     ])
+  })
+
+  it('tells stickers (WebP) apart from photos', () => {
+    const sticker = { content_type: 'image', content_text: null, media_type: 'image/webp' }
+    expect(messageType(sticker)).toBe('sticker')
+    expect(messageText(sticker)).toBe('[sticker]')
+    expect(messageType({ content_type: 'image', media_type: 'image/jpeg' })).toBe('image')
+    expect(messageType({ content_type: 'video', media_type: 'video/mp4' })).toBe('video')
+  })
+
+  it('shows media as markers with their caption and keeps failed voice notes', () => {
+    expect(messageText({ content_type: 'image', content_text: ' my profile ' })).toBe('[photo] my profile')
+    expect(messageText({ content_type: 'document', content_text: 'menu.pdf' })).toBe('[file] menu.pdf')
+    expect(messageText({ content_type: 'video', content_text: null })).toBe('[video]')
+    expect(messageText({ content_type: 'audio', content_text: null })).toBe('(could not be transcribed)')
+    expect(messageText({ content_type: 'text', content_text: '  ' })).toBeNull()
+    expect(messageText({ content_type: 'template', content_text: 'Hi' })).toBeNull()
   })
 
   it("flags the owner's test numbers so new features can be trialled on them", async () => {

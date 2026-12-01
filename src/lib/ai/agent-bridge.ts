@@ -33,6 +33,38 @@ import { getLeadProfile, type LeadProfile } from './agent-lead'
 /** Messages of these types carry text worth showing the model
  *  (voice notes carry their transcript). */
 const TEXT_TYPES = new Set(['text', 'audio', 'interactive', 'button'])
+/** Media the model can't see, shown as a marker plus any caption or
+ *  file name, so a photo-only message still counts as the lead writing.
+ *  (Dropping them made the agent think nothing new had arrived, so it
+ *  neither replied nor handed off.) */
+const MEDIA_MARKERS: Record<string, string> = {
+  image: '[photo]',
+  video: '[video]',
+  document: '[file]',
+  location: '[location]',
+}
+
+/** WhatsApp stickers are saved as images; they are WebP, photos are not. */
+function isSticker(m: Pick<MessageRow, 'content_type' | 'media_type'>): boolean {
+  return m.content_type === 'image' && (m.media_type ?? '').toLowerCase().startsWith('image/webp')
+}
+
+/** The type the agent sees: 'sticker' is split out of 'image' so a
+ *  sticker isn't mistaken for a photo the team must look at. */
+export function messageType(m: Pick<MessageRow, 'content_type' | 'media_type'>): string {
+  return isSticker(m) ? 'sticker' : m.content_type
+}
+
+/** What the model sees for one message, or null to leave it out. */
+export function messageText(m: Pick<MessageRow, 'content_type' | 'content_text' | 'media_type'>): string | null {
+  const text = m.content_text?.trim() ?? ''
+  const marker = isSticker(m) ? '[sticker]' : MEDIA_MARKERS[m.content_type]
+  if (marker) return text ? `${marker} ${text}` : marker
+  // A voice note whose transcription failed is still the lead talking.
+  if (m.content_type === 'audio') return text || '(could not be transcribed)'
+  if (TEXT_TYPES.has(m.content_type)) return text || null
+  return null
+}
 const CONTEXT_MESSAGE_LIMIT = 30
 export const MAX_REPLY_PARTS = 3
 export const MAX_PART_LENGTH = 1000
@@ -64,6 +96,7 @@ interface MessageRow {
   content_text: string | null
   message_id: string | null
   created_at: string
+  media_type?: string | null
 }
 
 export interface AgentContext {
@@ -127,7 +160,7 @@ async function loadRecentMessages(
 ): Promise<MessageRow[]> {
   const { data, error } = await db
     .from('messages')
-    .select('sender_type, content_type, content_text, message_id, created_at')
+    .select('sender_type, content_type, content_text, message_id, created_at, media_type')
     .eq('conversation_id', conversationId)
     .order('created_at', { ascending: false })
     .limit(CONTEXT_MESSAGE_LIMIT)
@@ -215,15 +248,17 @@ export async function getAgentContext(
       console.warn('[agent-bridge] lead profile unavailable:', err)
       return null
     }),
-    messages: rows
-      .filter((m) => TEXT_TYPES.has(m.content_type) && m.content_text?.trim())
-      .map((m) => ({
+    messages: rows.flatMap((m) => {
+      const content = messageText(m)
+      if (content === null) return []
+      return [{
         role: m.sender_type === 'customer' ? ('user' as const) : ('assistant' as const),
         sent_by: m.sender_type,
-        content_type: m.content_type,
-        content: m.content_text!.trim(),
+        content_type: messageType(m),
+        content,
         at: m.created_at,
-      })),
+      }]
+    }),
   }
 }
 

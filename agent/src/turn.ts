@@ -39,6 +39,22 @@ export type TurnOutcome =
 
 const FOLLOW_UP_WINDOW_MS = 23 * 3_600_000;
 
+/** Media the AI can't look at, so a person must: photos and videos. */
+const HANDOFF_MEDIA: Record<string, string> = { image: 'photo', video: 'video' };
+
+/**
+ * The kinds of media ("photo", "video") in the lead's messages since our
+ * last reply, or [] when there are none.
+ */
+export function unansweredMedia(messages: { role: string; content_type: string }[]): string[] {
+  const kinds = new Set<string>();
+  for (let i = messages.length - 1; i >= 0 && messages[i].role === 'user'; i--) {
+    const kind = HANDOFF_MEDIA[messages[i].content_type];
+    if (kind) kinds.add(kind);
+  }
+  return [...kinds].reverse();
+}
+
 /** True when the lead's last message is recent enough to message them first. */
 export function withinWindow(messages: { role: string; at: string }[], now: number): boolean {
   for (let i = messages.length - 1; i >= 0; i--) {
@@ -101,6 +117,17 @@ export async function runTurn(
   if (!leadWaiting && !followUp) {
     log('skip', { conversationId, reason: 'nothing new from the lead' });
     return 'skipped_answered';
+  }
+
+  // The lead sent a photo or video. The AI can't see it, so a person
+  // takes over rather than the AI guessing (or going quiet).
+  const media = leadWaiting ? unansweredMedia(ctx.messages) : [];
+  if (media.length > 0) {
+    const summary = `The lead sent a ${media.join(' and a ')}. Please check it and reply.`;
+    await crm.handoff(conversationId, summary);
+    log('media — handed off', { conversationId, media });
+    await saveLead(deps, conversationId, { note: `Handed to the team: ${summary}` });
+    return 'handed_off';
   }
 
   await crm.typing(conversationId).catch(() => {});

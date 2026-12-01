@@ -10,7 +10,7 @@ import {
   toChatTurns,
   knowledgeQuery,
 } from './brain.js';
-import { runTurn, type TurnDeps } from './turn.js';
+import { runTurn, unansweredMedia, type TurnDeps } from './turn.js';
 import { CrmError, type AgentContext, type Crm } from './crm.js';
 import { createAgentServer } from './server.js';
 import { loadConfig } from './config.js';
@@ -213,6 +213,33 @@ function deps(crm: Crm, output: string | Error): TurnDeps {
 }
 
 describe('runTurn', () => {
+  it('hands a photo or video straight to the team, without asking the model', async () => {
+    const crm = fakeCrm(
+      context({
+        messages: [
+          { role: 'assistant', sent_by: 'bot', content_type: 'text', content: 'Can you share your business profile?', at: '' },
+          { role: 'user', sent_by: 'customer', content_type: 'image', content: '[photo]', at: '' },
+          { role: 'user', sent_by: 'customer', content_type: 'text', content: 'ithaa', at: '' },
+        ],
+      }),
+    );
+    const d = deps(crm, '{"action":"reply","messages":["x"]}');
+    expect(await runTurn(d, 'c1')).toBe('handed_off');
+    expect(crm.handoff).toHaveBeenCalledWith('c1', 'The lead sent a photo. Please check it and reply.');
+    expect(crm.updateLead).toHaveBeenCalledWith('c1', { note: expect.stringContaining('sent a photo') });
+    expect(d.think).not.toHaveBeenCalled();
+    expect(crm.reply).not.toHaveBeenCalled();
+  });
+
+  it('only counts photos and videos the lead sent since our last reply', () => {
+    const m = (role: 'user' | 'assistant', content_type: string) => ({ role, content_type });
+    expect(unansweredMedia([m('user', 'video'), m('user', 'text'), m('user', 'image')])).toEqual(['video', 'photo']);
+    // An old photo we already answered doesn't hand off again.
+    expect(unansweredMedia([m('user', 'image'), m('assistant', 'text'), m('user', 'text')])).toEqual([]);
+    // Stickers, files and locations stay with the AI.
+    expect(unansweredMedia([m('user', 'sticker'), m('user', 'document'), m('user', 'location')])).toEqual([]);
+  });
+
   it('reads, thinks with knowledge, and replies to the latest message', async () => {
     const crm = fakeCrm(context());
     const d = deps(crm, '{"action":"reply","messages":["Hey!","What business do you run?"]}');
