@@ -1,0 +1,198 @@
+{
+  "keyword": "massage spa",
+  "zoom": 13,
+  "worker": "D:\\whatsappcrm\\scratch\\rankworker-lavish-wellness-spa-salon-urlmode.json",
+  "serper": "D:\\whatsappcrm\\scratch\\compare-serper-lavish-wellness-spa-salon.json",
+  "summary": {
+    "cells": 9,
+    "compared": 9,
+    "sameRank": 0,
+    "withinOne": 0,
+    "bothMissing": 3,
+    "foundByOneOnly": 6,
+    "meanRankGap": null,
+    "meanTop3Overlap": 0
+  },
+  "cells": [
+    {
+      "row": 0,
+      "col": 0,
+      "lat": 11.281742,
+      "lng": 75.764919,
+      "status": "ok",
+      "workerRank": null,
+      "serperRank": 7,
+      "workerTop": [
+        "ChIJPRzioVpbpjsRWZ675KrUL10",
+        "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+        "ChIJkQe7RXBdpjsRLyqsa8w82T4"
+      ],
+      "serperTop": [
+        "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+        "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+        "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo"
+      ],
+      "top3Overlap": 0
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "lat": 11.281742,
+      "lng": 75.778658,
+      "status": "ok",
+      "workerRank": null,
+      "serperRank": 9,
+      "workerTop": [
+        "ChIJPRzioVpbpjsRWZ675KrUL10",
+        "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+        "ChIJkQe7RXBdpjsRLyqsa8w82T4"
+      ],
+      "serperTop": [
+        "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+        "ChIJAbB2RgNfpjsRt_f_8ngbpco",
+        "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0"
+      ],
+      "top3Overlap": 0
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "lat": 11.281742,
+      "lng": 75.792398,
+      "status": "ok",
+      "workerRank": null,
+      "serperRank": 9,
+      "workerTop": [
+        "ChIJPRzioVpbpjsRWZ675KrUL10",
+        "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+        "ChIJkQe7RXBdpjsRLyqsa8w82T4"
+      ],
+      "serperTop": [
+        "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+        "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+        "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo"
+      ],
+      "top3Overlap": 0
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "lat": 11.268267,
+      "lng": 75.764919,
+      "status": "ok",
+      "workerRank": null,
+      "serperRank": 8,
+      "workerTop": [
+        "ChIJPRzioVpbpjsRWZ675KrUL10",
+        "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+        "ChIJkQe7RXBdpjsRLyqsa8w82T4"
+      ],
+      "serperTop": [
+        "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+        "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+        "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo"
+      ],
+      "top3Overlap": 0
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "lat": 11.268267,
+      "lng": 75.778658,
+      "status": "ok",
+      "workerRank": null,
+      "serperRank": 11,
+      "workerTop": [
+        "ChIJPRzioVpbpjsRWZ675KrUL10",
+        "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+        "ChIJkQe7RXBdpjsRLyqsa8w82T4"
+      ],
+      "serperTop": [
+        "ChIJAbB2RgNfpjsRt_f_8ngbpco",
+        "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+        "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0"
+      ],
+      "top3Overlap": 0
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "lat": 11.268267,
+      "lng": 75.792398,
+      "status": "ok",
+      "workerRank": null,
+      "serperRank": null,
+      "workerTop": [
+        "ChIJPRzioVpbpjsRWZ675KrUL10",
+        "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+        "ChIJkQe7RXBdpjsRLyqsa8w82T4"
+      ],
+      "serperTop": [
+        "ChIJAbB2RgNfpjsRt_f_8ngbpco",
+        "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+        "ChIJJ8aGtEBZpjsRho-ig6KzySo"
+      ],
+      "top3Overlap": 0
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "lat": 11.254793,
+      "lng": 75.764919,
+      "status": "ok",
+      "workerRank": null,
+      "serperRank": 13,
+      "workerTop": [
+        "ChIJPRzioVpbpjsRWZ675KrUL10",
+        "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+        "ChIJkQe7RXBdpjsRLyqsa8w82T4"
+      ],
+      "serperTop": [
+        "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+        "ChIJAbB2RgNfpjsRt_f_8ngbpco",
+        "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0"
+      ],
+      "top3Overlap": 0
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "lat": 11.254793,
+      "lng": 75.778658,
+      "status": "ok",
+      "workerRank": null,
+      "serperRank": null,
+      "workerTop": [
+        "ChIJPRzioVpbpjsRWZ675KrUL10",
+        "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+        "ChIJkQe7RXBdpjsRLyqsa8w82T4"
+      ],
+      "serperTop": [
+        "ChIJAbB2RgNfpjsRt_f_8ngbpco",
+        "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+        "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0"
+      ],
+      "top3Overlap": 0
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "lat": 11.254793,
+      "lng": 75.792398,
+      "status": "ok",
+      "workerRank": null,
+      "serperRank": null,
+      "workerTop": [
+        "ChIJPRzioVpbpjsRWZ675KrUL10",
+        "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+        "ChIJkQe7RXBdpjsRLyqsa8w82T4"
+      ],
+      "serperTop": [
+        "ChIJAbB2RgNfpjsRt_f_8ngbpco",
+        "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+        "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo"
+      ],
+      "top3Overlap": 0
+    }
+  ]
+}

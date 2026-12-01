@@ -1,0 +1,557 @@
+{
+  "input": {
+    "mapsLink": "https://share.google/wdjUVONRNin8KoE0K"
+  },
+  "resolvedMapsUrl": "https://www.google.com/search?sca_esv=bfc3c3d1560e823c&sxsrf=AKL5yDhTwL8p6aLkJR2mTDl5ZmSZZ7fsWw:1796077665258&kgmid=/g/11ltwsgz67&q=Lavish+Wellness+Spa+%26+Salon&shem=dlvs1,epsd1,esd2e,ltae,rimspwouoe,sdpie&shndl=30&source=sh/x/loc/uni/m1/1&kgs=447c6eaae2086728&utm_source=dlvs1,epsd1,esd2e,ltae,rimspwouoe,sdpie,sh/x/loc/uni/m1/1",
+  "link": {
+    "name": "Lavish Wellness Spa & Salon",
+    "lat": null,
+    "lng": null,
+    "exactPin": false,
+    "cid": null,
+    "placeId": null
+  },
+  "matchedBy": "first search result (unverified)",
+  "place": {
+    "id": "ChIJI78NfNBZpjsRFUJBhVOC2IQ",
+    "name": "Lavish Wellness Spa & Salon",
+    "category": "Massage spa",
+    "types": [
+      "massage_spa",
+      "massage",
+      "spa",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "address": "Neeloth Plaza, Holy Cross IMT Road, 2nd Floor, Wayanad Rd, opp. Malayala Manorama, East Nadakkave, Nadakkave, Kozhikode, Keralam 673006",
+    "area": "Nadakkave",
+    "lat": 11.2682673,
+    "lng": 75.7786584,
+    "rating": 4.6,
+    "reviews": 58,
+    "photos": 10,
+    "website": "http://www.lavishspacalicut.in/",
+    "phone": "080860 48300",
+    "hours": [
+      "Monday: 10:30 AM – 9:00 PM",
+      "Tuesday: 10:30 AM – 9:00 PM",
+      "Wednesday: 10:30 AM – 9:00 PM",
+      "Thursday: 10:30 AM – 9:00 PM",
+      "Friday: 10:30 AM – 9:00 PM",
+      "Saturday: 10:30 AM – 9:00 PM",
+      "Sunday: 10:30 AM – 9:00 PM"
+    ],
+    "status": "OPERATIONAL",
+    "description": null,
+    "mapsUri": "https://maps.google.com/?cid=9572544303205532181&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "latestReviews": [
+      {
+        "rating": 1,
+        "when": "a month ago",
+        "text": "Very disgusting, staff and spa only do service for  money not a professional massager Staff un peaceful my mind😡🖤😡"
+      },
+      {
+        "rating": 1,
+        "when": "3 months ago",
+        "text": "I have never had such a bad experience in my life. The behavior of one of the ladies at the ladies' was very bad."
+      },
+      {
+        "rating": 5,
+        "when": "a year ago",
+        "text": "\"I recently visited the Lavish Spa in calicut and had an incredible experience! The ambiance was serene and peaceful, with beautifully designed treatment rooms and a relaxing atmosphere. The staff were friendly, professional, and attentive, making sure I felt comfortable throughout my visit.\n\nThe pr"
+      },
+      {
+        "rating": 1,
+        "when": "a year ago",
+        "text": "Please don't fall yourself! This cannot be called as a SPA. They charge you similar to other spa which provides better services.\n\n1. No AC in the rooms\n2. The bathroom looks like a lodge washroom\n3. No proper Bath lotions or soaps\n4. No Bath towels\n5. Disastrous Spa table\n\nOverall it looks shady and"
+      },
+      {
+        "rating": 5,
+        "when": "a year ago",
+        "text": "Honestly best massage i've ever had. The place was clean, good staffs and recepation is frndly and choosing good staff. I will sure come back"
+      }
+    ]
+  },
+  "grid": {
+    "spacingKm": 1.5,
+    "size": 3,
+    "radiusM": 1000
+  },
+  "keywords": [
+    {
+      "keyword": "massage spa",
+      "cells": [
+        {
+          "row": 0,
+          "col": 0,
+          "lat": 11.281742,
+          "lng": 75.764919,
+          "rank": 6,
+          "top": [
+            {
+              "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+              "name": "Elena Wellness Spa"
+            },
+            {
+              "id": "ChIJjcTKG4BfpjsR5oM3CNE9R38",
+              "name": "The Secret Lounge"
+            },
+            {
+              "id": "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo",
+              "name": "Orange Wellness Spa & Salon Calicut"
+            }
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "lat": 11.281742,
+          "lng": 75.778658,
+          "rank": 5,
+          "top": [
+            {
+              "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+              "name": "Elena Wellness Spa"
+            },
+            {
+              "id": "ChIJjcTKG4BfpjsR5oM3CNE9R38",
+              "name": "The Secret Lounge"
+            },
+            {
+              "id": "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo",
+              "name": "Orange Wellness Spa & Salon Calicut"
+            }
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "lat": 11.281742,
+          "lng": 75.792398,
+          "rank": 8,
+          "top": [
+            {
+              "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+              "name": "Elena Wellness Spa"
+            },
+            {
+              "id": "ChIJjcTKG4BfpjsR5oM3CNE9R38",
+              "name": "The Secret Lounge"
+            },
+            {
+              "id": "ChIJ34DUGgBZpjsR8WhNXnxIr0Q",
+              "name": "Vaiga Massage SPA"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 0,
+          "lat": 11.268267,
+          "lng": 75.764919,
+          "rank": 4,
+          "top": [
+            {
+              "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+              "name": "Elena Wellness Spa"
+            },
+            {
+              "id": "ChIJjcTKG4BfpjsR5oM3CNE9R38",
+              "name": "The Secret Lounge"
+            },
+            {
+              "id": "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo",
+              "name": "Orange Wellness Spa & Salon Calicut"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "lat": 11.268267,
+          "lng": 75.778658,
+          "rank": 2,
+          "top": [
+            {
+              "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+              "name": "Elena Wellness Spa"
+            },
+            {
+              "id": "ChIJI78NfNBZpjsRFUJBhVOC2IQ",
+              "name": "Lavish Wellness Spa & Salon"
+            },
+            {
+              "id": "ChIJrckGG0xfpjsROj9lEp9bkWk",
+              "name": "Swastika wellness spa"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "lat": 11.268267,
+          "lng": 75.792398,
+          "rank": 7,
+          "top": [
+            {
+              "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+              "name": "Elena Wellness Spa"
+            },
+            {
+              "id": "ChIJ34DUGgBZpjsR8WhNXnxIr0Q",
+              "name": "Vaiga Massage SPA"
+            },
+            {
+              "id": "ChIJjcTKG4BfpjsR5oM3CNE9R38",
+              "name": "The Secret Lounge"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 0,
+          "lat": 11.254793,
+          "lng": 75.764919,
+          "rank": 4,
+          "top": [
+            {
+              "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+              "name": "Elena Wellness Spa"
+            },
+            {
+              "id": "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo",
+              "name": "Orange Wellness Spa & Salon Calicut"
+            },
+            {
+              "id": "ChIJ34DUGgBZpjsR8WhNXnxIr0Q",
+              "name": "Vaiga Massage SPA"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "lat": 11.254793,
+          "lng": 75.778658,
+          "rank": 8,
+          "top": [
+            {
+              "id": "ChIJnwUOnMpZpjsRcqH_IcpPFo0",
+              "name": "New Heaven Wellness Spa"
+            },
+            {
+              "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+              "name": "Elena Wellness Spa"
+            },
+            {
+              "id": "ChIJ4WJjw1dZpjsRffJgIUvUWxg",
+              "name": "Chocolate spa"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "lat": 11.254793,
+          "lng": 75.792398,
+          "rank": 15,
+          "top": [
+            {
+              "id": "ChIJnwUOnMpZpjsRcqH_IcpPFo0",
+              "name": "New Heaven Wellness Spa"
+            },
+            {
+              "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+              "name": "Elena Wellness Spa"
+            },
+            {
+              "id": "ChIJ4WJjw1dZpjsRffJgIUvUWxg",
+              "name": "Chocolate spa"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "found": 9,
+        "inTop3": 1,
+        "averageRank": 6.6,
+        "total": 9
+      }
+    },
+    {
+      "keyword": "massage spa in Nadakkave",
+      "cells": [
+        {
+          "row": 0,
+          "col": 0,
+          "lat": 11.281742,
+          "lng": 75.764919,
+          "rank": 3,
+          "top": [
+            {
+              "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+              "name": "Elena Wellness Spa"
+            },
+            {
+              "id": "ChIJOSufLQBfpjsRHdHovcgzqk8",
+              "name": "Elegant wellness spa"
+            },
+            {
+              "id": "ChIJI78NfNBZpjsRFUJBhVOC2IQ",
+              "name": "Lavish Wellness Spa & Salon"
+            }
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "lat": 11.281742,
+          "lng": 75.778658,
+          "rank": 3,
+          "top": [
+            {
+              "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+              "name": "Elena Wellness Spa"
+            },
+            {
+              "id": "ChIJOSufLQBfpjsRHdHovcgzqk8",
+              "name": "Elegant wellness spa"
+            },
+            {
+              "id": "ChIJI78NfNBZpjsRFUJBhVOC2IQ",
+              "name": "Lavish Wellness Spa & Salon"
+            }
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "lat": 11.281742,
+          "lng": 75.792398,
+          "rank": 3,
+          "top": [
+            {
+              "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+              "name": "Elena Wellness Spa"
+            },
+            {
+              "id": "ChIJOSufLQBfpjsRHdHovcgzqk8",
+              "name": "Elegant wellness spa"
+            },
+            {
+              "id": "ChIJI78NfNBZpjsRFUJBhVOC2IQ",
+              "name": "Lavish Wellness Spa & Salon"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 0,
+          "lat": 11.268267,
+          "lng": 75.764919,
+          "rank": 3,
+          "top": [
+            {
+              "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+              "name": "Elena Wellness Spa"
+            },
+            {
+              "id": "ChIJOSufLQBfpjsRHdHovcgzqk8",
+              "name": "Elegant wellness spa"
+            },
+            {
+              "id": "ChIJI78NfNBZpjsRFUJBhVOC2IQ",
+              "name": "Lavish Wellness Spa & Salon"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "lat": 11.268267,
+          "lng": 75.778658,
+          "rank": 3,
+          "top": [
+            {
+              "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+              "name": "Elena Wellness Spa"
+            },
+            {
+              "id": "ChIJOSufLQBfpjsRHdHovcgzqk8",
+              "name": "Elegant wellness spa"
+            },
+            {
+              "id": "ChIJI78NfNBZpjsRFUJBhVOC2IQ",
+              "name": "Lavish Wellness Spa & Salon"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "lat": 11.268267,
+          "lng": 75.792398,
+          "rank": 3,
+          "top": [
+            {
+              "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+              "name": "Elena Wellness Spa"
+            },
+            {
+              "id": "ChIJOSufLQBfpjsRHdHovcgzqk8",
+              "name": "Elegant wellness spa"
+            },
+            {
+              "id": "ChIJI78NfNBZpjsRFUJBhVOC2IQ",
+              "name": "Lavish Wellness Spa & Salon"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 0,
+          "lat": 11.254793,
+          "lng": 75.764919,
+          "rank": 3,
+          "top": [
+            {
+              "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+              "name": "Elena Wellness Spa"
+            },
+            {
+              "id": "ChIJOSufLQBfpjsRHdHovcgzqk8",
+              "name": "Elegant wellness spa"
+            },
+            {
+              "id": "ChIJI78NfNBZpjsRFUJBhVOC2IQ",
+              "name": "Lavish Wellness Spa & Salon"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "lat": 11.254793,
+          "lng": 75.778658,
+          "rank": 3,
+          "top": [
+            {
+              "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+              "name": "Elena Wellness Spa"
+            },
+            {
+              "id": "ChIJOSufLQBfpjsRHdHovcgzqk8",
+              "name": "Elegant wellness spa"
+            },
+            {
+              "id": "ChIJI78NfNBZpjsRFUJBhVOC2IQ",
+              "name": "Lavish Wellness Spa & Salon"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "lat": 11.254793,
+          "lng": 75.792398,
+          "rank": 3,
+          "top": [
+            {
+              "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+              "name": "Elena Wellness Spa"
+            },
+            {
+              "id": "ChIJOSufLQBfpjsRHdHovcgzqk8",
+              "name": "Elegant wellness spa"
+            },
+            {
+              "id": "ChIJI78NfNBZpjsRFUJBhVOC2IQ",
+              "name": "Lavish Wellness Spa & Salon"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "found": 9,
+        "inTop3": 9,
+        "averageRank": 3,
+        "total": 9
+      }
+    }
+  ],
+  "competitors": [
+    {
+      "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+      "name": "Elena Wellness Spa",
+      "category": "Massage spa",
+      "rating": 4.8,
+      "reviews": 19,
+      "photos": 10,
+      "website": "https://elenawellnessspa.com/",
+      "mapsUri": "https://maps.google.com/?cid=17093049106204639622&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "distanceKm": 0.4,
+      "keywords": [
+        "massage spa",
+        "massage spa in Nadakkave"
+      ]
+    },
+    {
+      "id": "ChIJjcTKG4BfpjsR5oM3CNE9R38",
+      "name": "The Secret Lounge",
+      "category": "Spa",
+      "rating": 4,
+      "reviews": 3,
+      "photos": 5,
+      "website": null,
+      "mapsUri": "https://maps.google.com/?cid=9171367134158619622&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "distanceKm": 2.5,
+      "keywords": [
+        "massage spa"
+      ]
+    },
+    {
+      "id": "ChIJnwUOnMpZpjsRcqH_IcpPFo0",
+      "name": "New Heaven Wellness Spa",
+      "category": "Spa",
+      "rating": 5,
+      "reviews": 4,
+      "photos": 3,
+      "website": null,
+      "mapsUri": "https://maps.google.com/?cid=10166400938407862642&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "distanceKm": 1.9,
+      "keywords": [
+        "massage spa"
+      ]
+    },
+    {
+      "id": "ChIJOSufLQBfpjsRHdHovcgzqk8",
+      "name": "Elegant wellness spa",
+      "category": "Wellness center",
+      "rating": 4.7,
+      "reviews": 66,
+      "photos": 9,
+      "website": null,
+      "mapsUri": "https://maps.google.com/?cid=5740457612309745949&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "distanceKm": 0.4,
+      "keywords": [
+        "massage spa in Nadakkave"
+      ]
+    }
+  ],
+  "cost": {
+    "calls": {
+      "search:pro": 1,
+      "details:atmosphere": 1,
+      "search:ids": 18,
+      "details:enterprise": 4,
+      "details:pro": 4
+    },
+    "estimateUsd": 0.205
+  },
+  "warnings": [
+    "The link has no location; the search was not limited to an area.",
+    "Could not confirm the place from the link; check the name and address below."
+  ],
+  "tookMs": 3180
+}

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+# Dedicated Chromium profile: never commit (cookies / consent state).
+.profile/
+# Screenshots + page HTML saved on parse errors.
+debug/
+# Daily search count + CAPTCHA cooldown.
+state.json

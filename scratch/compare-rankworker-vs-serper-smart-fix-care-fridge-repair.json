@@ -1,0 +1,198 @@
+{
+  "keyword": "fridge repair",
+  "zoom": 13,
+  "worker": "D:\\whatsappcrm\\scratch\\rankworker-smart-fix-care-fridge-repair.json",
+  "serper": "D:\\whatsappcrm\\scratch\\compare-serper-smart-fix-care-fridge-repair.json",
+  "summary": {
+    "cells": 9,
+    "compared": 9,
+    "sameRank": 0,
+    "withinOne": 0,
+    "bothMissing": 9,
+    "foundByOneOnly": 0,
+    "meanRankGap": null,
+    "meanTop3Overlap": 1.2
+  },
+  "cells": [
+    {
+      "row": 0,
+      "col": 0,
+      "lat": 10.050841,
+      "lng": 76.318956,
+      "status": "ok",
+      "workerRank": null,
+      "serperRank": null,
+      "workerTop": [
+        "ChIJ4QsLTosNCDsR5TN6vQV1pJA",
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJzSLx8dwNCDsR84bpDAMpvmw"
+      ],
+      "serperTop": [
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+        "ChIJ2Vv2UzkNCDsRfyiK27PeQwU"
+      ],
+      "top3Overlap": 1
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "lat": 10.050841,
+      "lng": 76.33264,
+      "status": "ok",
+      "workerRank": null,
+      "serperRank": null,
+      "workerTop": [
+        "ChIJ4QsLTosNCDsR5TN6vQV1pJA",
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJzSLx8dwNCDsR84bpDAMpvmw"
+      ],
+      "serperTop": [
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJzSLx8dwNCDsR84bpDAMpvmw",
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0"
+      ],
+      "top3Overlap": 2
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "lat": 10.050841,
+      "lng": 76.346324,
+      "status": "ok",
+      "workerRank": null,
+      "serperRank": null,
+      "workerTop": [
+        "ChIJ4QsLTosNCDsR5TN6vQV1pJA",
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJzSLx8dwNCDsR84bpDAMpvmw"
+      ],
+      "serperTop": [
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+        "ChIJzSLx8dwNCDsR84bpDAMpvmw",
+        "ChIJMV-PelQNCDsR3n5tAsl58aU"
+      ],
+      "top3Overlap": 2
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "lat": 10.037366,
+      "lng": 76.318956,
+      "status": "ok",
+      "workerRank": null,
+      "serperRank": null,
+      "workerTop": [
+        "ChIJ4QsLTosNCDsR5TN6vQV1pJA",
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJzSLx8dwNCDsR84bpDAMpvmw"
+      ],
+      "serperTop": [
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+        "ChIJ0_8RUZ7t-o8RtKLCFUDGyig"
+      ],
+      "top3Overlap": 1
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "lat": 10.037366,
+      "lng": 76.33264,
+      "status": "ok",
+      "workerRank": null,
+      "serperRank": null,
+      "workerTop": [
+        "ChIJ4QsLTosNCDsR5TN6vQV1pJA",
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJzSLx8dwNCDsR84bpDAMpvmw"
+      ],
+      "serperTop": [
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+        "ChIJ2Vv2UzkNCDsRfyiK27PeQwU"
+      ],
+      "top3Overlap": 1
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "lat": 10.037366,
+      "lng": 76.346324,
+      "status": "ok",
+      "workerRank": null,
+      "serperRank": null,
+      "workerTop": [
+        "ChIJ4QsLTosNCDsR5TN6vQV1pJA",
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJzSLx8dwNCDsR84bpDAMpvmw"
+      ],
+      "serperTop": [
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+        "ChIJ0_8RUZ7t-o8RtKLCFUDGyig"
+      ],
+      "top3Overlap": 1
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "lat": 10.023891,
+      "lng": 76.318956,
+      "status": "ok",
+      "workerRank": null,
+      "serperRank": null,
+      "workerTop": [
+        "ChIJ4QsLTosNCDsR5TN6vQV1pJA",
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJzSLx8dwNCDsR84bpDAMpvmw"
+      ],
+      "serperTop": [
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+        "ChIJ0_8RUZ7t-o8RtKLCFUDGyig"
+      ],
+      "top3Overlap": 1
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "lat": 10.023891,
+      "lng": 76.33264,
+      "status": "ok",
+      "workerRank": null,
+      "serperRank": null,
+      "workerTop": [
+        "ChIJ4QsLTosNCDsR5TN6vQV1pJA",
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJzSLx8dwNCDsR84bpDAMpvmw"
+      ],
+      "serperTop": [
+        "ChIJ0_8RUZ7t-o8RtKLCFUDGyig",
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0"
+      ],
+      "top3Overlap": 1
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "lat": 10.023891,
+      "lng": 76.346324,
+      "status": "ok",
+      "workerRank": null,
+      "serperRank": null,
+      "workerTop": [
+        "ChIJ4QsLTosNCDsR5TN6vQV1pJA",
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJzSLx8dwNCDsR84bpDAMpvmw"
+      ],
+      "serperTop": [
+        "ChIJ0_8RUZ7t-o8RtKLCFUDGyig",
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJoUHHXv0NCDsRRO3l4Sc42So"
+      ],
+      "top3Overlap": 1
+    }
+  ]
+}

@@ -1,0 +1,2193 @@
+{
+  "keyword": "massage spa",
+  "zoom": 13,
+  "provider": "rank-worker",
+  "device": "desktop",
+  "status": "ok",
+  "target": {
+    "cid": "9140829235987702839",
+    "name": "Meera Spa - Massage Centre Ernakulam",
+    "placeId": "ChIJhwkYgJkNCDsRN2SNi8K_2n4"
+  },
+  "grid": {
+    "lat": 10.0126028,
+    "lng": 76.303194,
+    "size": 3,
+    "spacingKm": 1.5
+  },
+  "startedAt": "2026-12-01T08:08:14.591Z",
+  "finishedAt": "2026-12-01T08:14:50.016Z",
+  "durationS": 395,
+  "searches": 9,
+  "summary": {
+    "found": 9,
+    "inTop3": 9,
+    "averageRank": 1,
+    "total": 9,
+    "parseErrors": 0,
+    "blocked": 0,
+    "skipped": 0
+  },
+  "cells": [
+    {
+      "row": 0,
+      "col": 0,
+      "lat": 10.026077,
+      "lng": 76.289511,
+      "status": "ok",
+      "mapsRank": 1,
+      "mapsTop": [
+        "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+        "ChIJKXuVg7ANCDsRsbGjdoUiM6A",
+        "ChIJsdb07VENCDsR6pj65-KMHNI"
+      ],
+      "ads": [
+        "The Epic Wellness Spa",
+        "Bali Day Spa"
+      ],
+      "listings": [
+        {
+          "name": "The Epic Wellness Spa",
+          "cid": "8994742610290052601",
+          "placeId": "ChIJBY6aM9ANCDsR-Y1odL--03w",
+          "href": "https://www.google.com/maps/place/The+Epic+Wellness+Spa/data=!4m7!3m6!1s0x3b080dd0339a8e05:0x7cd3bebf74688df9!8m2!3d9.984716!4d76.295344!16s%2Fg%2F11sd47wqw9!19sChIJBY6aM9ANCDsR-Y1odL--03w?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Bali Day Spa",
+          "cid": "704022283410714625",
+          "placeId": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+          "href": "https://www.google.com/maps/place/Bali+Day+Spa/data=!4m7!3m6!1s0x3b080d9fdc9f6b57:0x9c5308964a7b001!8m2!3d10.020921!4d76.303583!16s%2Fg%2F11ng0d74vx!19sChIJV2uf3J8NCDsRAbCnZIkwxQk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Meera Spa - Massage Centre Ernakulam",
+          "cid": "9140829235987702839",
+          "placeId": "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+          "href": "https://www.google.com/maps/place/Meera+Spa+-+Massage+Centre+Ernakulam/data=!4m7!3m6!1s0x3b080d9980180987:0x7edabfc28b8d6437!8m2!3d10.0126028!4d76.303194!16s%2Fg%2F11h7fzmvvj!19sChIJhwkYgJkNCDsRN2SNi8K_2n4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Bliss Cubicle Wellness Spa",
+          "cid": "11543608226497147313",
+          "placeId": "ChIJKXuVg7ANCDsRsbGjdoUiM6A",
+          "href": "https://www.google.com/maps/place/Bliss+Cubicle+Wellness+Spa/data=!4m7!3m6!1s0x3b080db083957b29:0xa033228576a3b1b1!8m2!3d10.0021831!4d76.3127752!16s%2Fg%2F11t6py1rst!19sChIJKXuVg7ANCDsRsbGjdoUiM6A?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "Rangeela Spa & Massage Center in Palarivattom",
+          "cid": "15140130953495222506",
+          "placeId": "ChIJsdb07VENCDsR6pj65-KMHNI",
+          "href": "https://www.google.com/maps/place/Rangeela+Spa+%26+Massage+Center+in+Palarivattom/data=!4m7!3m6!1s0x3b080d51edf4d6b1:0xd21c8ce2e7fa98ea!8m2!3d10.0004361!4d76.3131706!16s%2Fg%2F11yx48yx_g!19sChIJsdb07VENCDsR6pj65-KMHNI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "Iris Wellness Spa and Massage Center in Kochi",
+          "cid": "1602904455163525933",
+          "placeId": "ChIJ51iBN38NCDsRLbvpAhypPhY",
+          "href": "https://www.google.com/maps/place/Iris+Wellness+Spa+and+Massage+Center+in+Kochi/data=!4m7!3m6!1s0x3b080d7f378158e7:0x163ea91c02e9bb2d!8m2!3d10.0018891!4d76.3021492!16s%2Fg%2F11wv255_f0!19sChIJ51iBN38NCDsRLbvpAhypPhY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "The Epic Wellness Spa",
+          "cid": "8994742610290052601",
+          "placeId": "ChIJBY6aM9ANCDsR-Y1odL--03w",
+          "href": "https://www.google.com/maps/place/The+Epic+Wellness+Spa/data=!4m7!3m6!1s0x3b080dd0339a8e05:0x7cd3bebf74688df9!8m2!3d9.9847165!4d76.295344!16s%2Fg%2F11sd47wqw9!19sChIJBY6aM9ANCDsR-Y1odL--03w?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "Protone Day Spa, Edapally",
+          "cid": "4947726007265048954",
+          "placeId": "ChIJ7ayV6o0NCDsRern-5JbaqUQ",
+          "href": "https://www.google.com/maps/place/Protone+Day+Spa,+Edapally/data=!4m7!3m6!1s0x3b080d8dea95aced:0x44a9da96e4feb97a!8m2!3d10.0242487!4d76.3087679!16s%2Fg%2F11j032mgyv!19sChIJ7ayV6o0NCDsRern-5JbaqUQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "Bali Day Spa",
+          "cid": "704022283410714625",
+          "placeId": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+          "href": "https://www.google.com/maps/place/Bali+Day+Spa/data=!4m7!3m6!1s0x3b080d9fdc9f6b57:0x9c5308964a7b001!8m2!3d10.0209214!4d76.3035827!16s%2Fg%2F11ng0d74vx!19sChIJV2uf3J8NCDsRAbCnZIkwxQk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "Aquam The Wellness Spa",
+          "cid": "10871266368725800043",
+          "placeId": "ChIJfzJySQ0MCDsRa1SN9il_3pY",
+          "href": "https://www.google.com/maps/place/Aquam+The+Wellness+Spa/data=!4m7!3m6!1s0x3b080c0d4972327f:0x96de7f29f68d546b!8m2!3d10.0262554!4d76.3131221!16s%2Fg%2F11sbl1hw5q!19sChIJfzJySQ0MCDsRa1SN9il_3pY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": null,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Soul & Senses Wellness spa and salon",
+          "cid": "16429142890375128699",
+          "placeId": "ChIJc4ULlKMNCDsRe6bx2GkKAOQ",
+          "href": "https://www.google.com/maps/place/Soul+%26+Senses+Wellness+spa+and+salon/data=!4m7!3m6!1s0x3b080da3940b8573:0xe4000a69d8f1a67b!8m2!3d10.0067783!4d76.3154237!16s%2Fg%2F11t9ngtz_x!19sChIJc4ULlKMNCDsRe6bx2GkKAOQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "CITRONELLE WELLNESS SPA",
+          "cid": "18249353589593549668",
+          "placeId": "ChIJZ0eXmX9tCDsRZCs5iGa6Qv0",
+          "href": "https://www.google.com/maps/place/CITRONELLE+WELLNESS+SPA/data=!4m7!3m6!1s0x3b086d7f99974767:0xfd42ba6688392b64!8m2!3d10.022141!4d76.3443501!16s%2Fg%2F11f3m9msv4!19sChIJZ0eXmX9tCDsRZCs5iGa6Qv0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "Jameela Spa",
+          "cid": "13499898948197234294",
+          "placeId": "ChIJjf0xirUNCDsRdjb3XpFGWbs",
+          "href": "https://www.google.com/maps/place/Jameela+Spa/data=!4m7!3m6!1s0x3b080db58a31fd8d:0xbb5946915ef73676!8m2!3d10.0003171!4d76.313111!16s%2Fg%2F11z7n4m3s2!19sChIJjf0xirUNCDsRdjb3XpFGWbs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Vyshali Spa & Massage Center in Kakkanad Wellness Spa",
+          "cid": "2016659549672111237",
+          "placeId": "ChIJf2NvWMoNCDsRhfwa-yyd_Bs",
+          "href": "https://www.google.com/maps/place/Vyshali+Spa+%26+Massage+Center+in+Kakkanad+Wellness+Spa/data=!4m7!3m6!1s0x3b080dca586f637f:0x1bfc9d2cfb1afc85!8m2!3d10.0393842!4d76.3510481!16s%2Fg%2F11z4rmws14!19sChIJf2NvWMoNCDsRhfwa-yyd_Bs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "Lotus Wellness Spa",
+          "cid": "14100334264163295604",
+          "placeId": "ChIJ793Ohi1zCDsRdOG4dU5zrsM",
+          "href": "https://www.google.com/maps/place/Lotus+Wellness+Spa/data=!4m7!3m6!1s0x3b08732d86ceddef:0xc3ae734e75b8e174!8m2!3d9.9642867!4d76.2959914!16s%2Fg%2F11rhpsnnw4!19sChIJ793Ohi1zCDsRdOG4dU5zrsM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "Chandini Raat Spa",
+          "cid": "10583930401999702515",
+          "placeId": "ChIJ5VGq6cYNCDsR80mm4p-s4ZI",
+          "href": "https://www.google.com/maps/place/Chandini+Raat+Spa/data=!4m7!3m6!1s0x3b080dc6e9aa51e5:0x92e1ac9fe2a649f3!8m2!3d10.0308558!4d76.3364465!16s%2Fg%2F11mlxy5ptm!19sChIJ5VGq6cYNCDsR80mm4p-s4ZI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Bella Green Spa, Vyttila, Kochi",
+          "cid": "17874377672757082892",
+          "placeId": "ChIJMc5PaRcNCDsRDPvbdcqLDvg",
+          "href": "https://www.google.com/maps/place/Bella+Green+Spa,+Vyttila,+Kochi/data=!4m7!3m6!1s0x3b080d17694fce31:0xf80e8bca75dbfb0c!8m2!3d9.9754526!4d76.3180576!16s%2Fg%2F11yv_693jm!19sChIJMc5PaRcNCDsRDPvbdcqLDvg?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Lotus Wellness Spa",
+          "cid": "17716488474529012324",
+          "placeId": "ChIJs1WF4J8NCDsRZJqaz2ac3fU",
+          "href": "https://www.google.com/maps/place/Lotus+Wellness+Spa/data=!4m7!3m6!1s0x3b080d9fe08555b3:0xf5dd9c66cf9a9a64!8m2!3d10.0239188!4d76.3409803!16s%2Fg%2F11v6c5pr9_!19sChIJs1WF4J8NCDsRZJqaz2ac3fU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "Ayushveda Spa- Ayurveda Massage centre",
+          "cid": "9080845686031153797",
+          "placeId": "ChIJm5HVld5tCDsRhXoGAAqlBX4",
+          "href": "https://www.google.com/maps/place/Ayushveda+Spa-+Ayurveda+Massage+centre/data=!4m7!3m6!1s0x3b086dde95d5919b:0x7e05a50a00067a85!8m2!3d9.9622394!4d76.2425682!16s%2Fg%2F11h4gts85t!19sChIJm5HVld5tCDsRhXoGAAqlBX4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "Tattva Wellness Spa & Massage Therapy - Infopark, Kakkanad, Kochi",
+          "cid": "1417172053714454875",
+          "placeId": "ChIJt98BnrENCDsRW8lCb3nOqhM",
+          "href": "https://www.google.com/maps/place/Tattva+Wellness+Spa+%26+Massage+Therapy+-+Infopark,+Kakkanad,+Kochi/data=!4m7!3m6!1s0x3b080db19e01dfb7:0x13aace796f42c95b!8m2!3d10.0152869!4d76.3628145!16s%2Fg%2F11h10vkv03!19sChIJt98BnrENCDsRW8lCb3nOqhM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "Sree Chakra Spa and Beauty Salon",
+          "cid": "837757582260565291",
+          "placeId": "ChIJPT3jbg9zCDsRK_WHGhVQoAs",
+          "href": "https://www.google.com/maps/place/Sree+Chakra+Spa+and+Beauty+Salon/data=!4m7!3m6!1s0x3b08730f6ee33d3d:0xba050151a87f52b!8m2!3d9.9627378!4d76.2995351!16s%2Fg%2F11rf84t2sc!19sChIJPT3jbg9zCDsRK_WHGhVQoAs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "Prana Wellness Spa",
+          "cid": "17562089341361500349",
+          "placeId": "ChIJB8Frlg0NCDsRvbCGQTUTufM",
+          "href": "https://www.google.com/maps/place/Prana+Wellness+Spa/data=!4m7!3m6!1s0x3b080d0d966bc107:0xf3b913354186b0bd!8m2!3d10.0478063!4d76.3185985!16s%2Fg%2F11w8s7nk7j!19sChIJB8Frlg0NCDsRvbCGQTUTufM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T08:08:29.674Z"
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "lat": 10.026077,
+      "lng": 76.303194,
+      "status": "ok",
+      "mapsRank": 1,
+      "mapsTop": [
+        "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+        "ChIJKXuVg7ANCDsRsbGjdoUiM6A",
+        "ChIJsdb07VENCDsR6pj65-KMHNI"
+      ],
+      "ads": [
+        "The Epic Wellness Spa",
+        "Bali Day Spa"
+      ],
+      "listings": [
+        {
+          "name": "The Epic Wellness Spa",
+          "cid": "8994742610290052601",
+          "placeId": "ChIJBY6aM9ANCDsR-Y1odL--03w",
+          "href": "https://www.google.com/maps/place/The+Epic+Wellness+Spa/data=!4m7!3m6!1s0x3b080dd0339a8e05:0x7cd3bebf74688df9!8m2!3d9.984716!4d76.295344!16s%2Fg%2F11sd47wqw9!19sChIJBY6aM9ANCDsR-Y1odL--03w?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Bali Day Spa",
+          "cid": "704022283410714625",
+          "placeId": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+          "href": "https://www.google.com/maps/place/Bali+Day+Spa/data=!4m7!3m6!1s0x3b080d9fdc9f6b57:0x9c5308964a7b001!8m2!3d10.020921!4d76.303583!16s%2Fg%2F11ng0d74vx!19sChIJV2uf3J8NCDsRAbCnZIkwxQk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Meera Spa - Massage Centre Ernakulam",
+          "cid": "9140829235987702839",
+          "placeId": "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+          "href": "https://www.google.com/maps/place/Meera+Spa+-+Massage+Centre+Ernakulam/data=!4m7!3m6!1s0x3b080d9980180987:0x7edabfc28b8d6437!8m2!3d10.0126028!4d76.303194!16s%2Fg%2F11h7fzmvvj!19sChIJhwkYgJkNCDsRN2SNi8K_2n4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Bliss Cubicle Wellness Spa",
+          "cid": "11543608226497147313",
+          "placeId": "ChIJKXuVg7ANCDsRsbGjdoUiM6A",
+          "href": "https://www.google.com/maps/place/Bliss+Cubicle+Wellness+Spa/data=!4m7!3m6!1s0x3b080db083957b29:0xa033228576a3b1b1!8m2!3d10.0021831!4d76.3127752!16s%2Fg%2F11t6py1rst!19sChIJKXuVg7ANCDsRsbGjdoUiM6A?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "Rangeela Spa & Massage Center in Palarivattom",
+          "cid": "15140130953495222506",
+          "placeId": "ChIJsdb07VENCDsR6pj65-KMHNI",
+          "href": "https://www.google.com/maps/place/Rangeela+Spa+%26+Massage+Center+in+Palarivattom/data=!4m7!3m6!1s0x3b080d51edf4d6b1:0xd21c8ce2e7fa98ea!8m2!3d10.0004361!4d76.3131706!16s%2Fg%2F11yx48yx_g!19sChIJsdb07VENCDsR6pj65-KMHNI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "Iris Wellness Spa and Massage Center in Kochi",
+          "cid": "1602904455163525933",
+          "placeId": "ChIJ51iBN38NCDsRLbvpAhypPhY",
+          "href": "https://www.google.com/maps/place/Iris+Wellness+Spa+and+Massage+Center+in+Kochi/data=!4m7!3m6!1s0x3b080d7f378158e7:0x163ea91c02e9bb2d!8m2!3d10.0018891!4d76.3021492!16s%2Fg%2F11wv255_f0!19sChIJ51iBN38NCDsRLbvpAhypPhY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "The Epic Wellness Spa",
+          "cid": "8994742610290052601",
+          "placeId": "ChIJBY6aM9ANCDsR-Y1odL--03w",
+          "href": "https://www.google.com/maps/place/The+Epic+Wellness+Spa/data=!4m7!3m6!1s0x3b080dd0339a8e05:0x7cd3bebf74688df9!8m2!3d9.9847165!4d76.295344!16s%2Fg%2F11sd47wqw9!19sChIJBY6aM9ANCDsR-Y1odL--03w?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "Protone Day Spa, Edapally",
+          "cid": "4947726007265048954",
+          "placeId": "ChIJ7ayV6o0NCDsRern-5JbaqUQ",
+          "href": "https://www.google.com/maps/place/Protone+Day+Spa,+Edapally/data=!4m7!3m6!1s0x3b080d8dea95aced:0x44a9da96e4feb97a!8m2!3d10.0242487!4d76.3087679!16s%2Fg%2F11j032mgyv!19sChIJ7ayV6o0NCDsRern-5JbaqUQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "Bali Day Spa",
+          "cid": "704022283410714625",
+          "placeId": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+          "href": "https://www.google.com/maps/place/Bali+Day+Spa/data=!4m7!3m6!1s0x3b080d9fdc9f6b57:0x9c5308964a7b001!8m2!3d10.0209214!4d76.3035827!16s%2Fg%2F11ng0d74vx!19sChIJV2uf3J8NCDsRAbCnZIkwxQk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "Aquam The Wellness Spa",
+          "cid": "10871266368725800043",
+          "placeId": "ChIJfzJySQ0MCDsRa1SN9il_3pY",
+          "href": "https://www.google.com/maps/place/Aquam+The+Wellness+Spa/data=!4m7!3m6!1s0x3b080c0d4972327f:0x96de7f29f68d546b!8m2!3d10.0262554!4d76.3131221!16s%2Fg%2F11sbl1hw5q!19sChIJfzJySQ0MCDsRa1SN9il_3pY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": null,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Soul & Senses Wellness spa and salon",
+          "cid": "16429142890375128699",
+          "placeId": "ChIJc4ULlKMNCDsRe6bx2GkKAOQ",
+          "href": "https://www.google.com/maps/place/Soul+%26+Senses+Wellness+spa+and+salon/data=!4m7!3m6!1s0x3b080da3940b8573:0xe4000a69d8f1a67b!8m2!3d10.0067783!4d76.3154237!16s%2Fg%2F11t9ngtz_x!19sChIJc4ULlKMNCDsRe6bx2GkKAOQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "CITRONELLE WELLNESS SPA",
+          "cid": "18249353589593549668",
+          "placeId": "ChIJZ0eXmX9tCDsRZCs5iGa6Qv0",
+          "href": "https://www.google.com/maps/place/CITRONELLE+WELLNESS+SPA/data=!4m7!3m6!1s0x3b086d7f99974767:0xfd42ba6688392b64!8m2!3d10.022141!4d76.3443501!16s%2Fg%2F11f3m9msv4!19sChIJZ0eXmX9tCDsRZCs5iGa6Qv0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "Vyshali Spa & Massage Center in Kakkanad Wellness Spa",
+          "cid": "2016659549672111237",
+          "placeId": "ChIJf2NvWMoNCDsRhfwa-yyd_Bs",
+          "href": "https://www.google.com/maps/place/Vyshali+Spa+%26+Massage+Center+in+Kakkanad+Wellness+Spa/data=!4m7!3m6!1s0x3b080dca586f637f:0x1bfc9d2cfb1afc85!8m2!3d10.0393842!4d76.3510481!16s%2Fg%2F11z4rmws14!19sChIJf2NvWMoNCDsRhfwa-yyd_Bs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Jameela Spa",
+          "cid": "13499898948197234294",
+          "placeId": "ChIJjf0xirUNCDsRdjb3XpFGWbs",
+          "href": "https://www.google.com/maps/place/Jameela+Spa/data=!4m7!3m6!1s0x3b080db58a31fd8d:0xbb5946915ef73676!8m2!3d10.0003171!4d76.313111!16s%2Fg%2F11z7n4m3s2!19sChIJjf0xirUNCDsRdjb3XpFGWbs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "Lotus Wellness Spa",
+          "cid": "14100334264163295604",
+          "placeId": "ChIJ793Ohi1zCDsRdOG4dU5zrsM",
+          "href": "https://www.google.com/maps/place/Lotus+Wellness+Spa/data=!4m7!3m6!1s0x3b08732d86ceddef:0xc3ae734e75b8e174!8m2!3d9.9642867!4d76.2959914!16s%2Fg%2F11rhpsnnw4!19sChIJ793Ohi1zCDsRdOG4dU5zrsM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "Chandini Raat Spa",
+          "cid": "10583930401999702515",
+          "placeId": "ChIJ5VGq6cYNCDsR80mm4p-s4ZI",
+          "href": "https://www.google.com/maps/place/Chandini+Raat+Spa/data=!4m7!3m6!1s0x3b080dc6e9aa51e5:0x92e1ac9fe2a649f3!8m2!3d10.0308558!4d76.3364465!16s%2Fg%2F11mlxy5ptm!19sChIJ5VGq6cYNCDsR80mm4p-s4ZI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Bella Green Spa, Vyttila, Kochi",
+          "cid": "17874377672757082892",
+          "placeId": "ChIJMc5PaRcNCDsRDPvbdcqLDvg",
+          "href": "https://www.google.com/maps/place/Bella+Green+Spa,+Vyttila,+Kochi/data=!4m7!3m6!1s0x3b080d17694fce31:0xf80e8bca75dbfb0c!8m2!3d9.9754526!4d76.3180576!16s%2Fg%2F11yv_693jm!19sChIJMc5PaRcNCDsRDPvbdcqLDvg?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Lotus Wellness Spa",
+          "cid": "17716488474529012324",
+          "placeId": "ChIJs1WF4J8NCDsRZJqaz2ac3fU",
+          "href": "https://www.google.com/maps/place/Lotus+Wellness+Spa/data=!4m7!3m6!1s0x3b080d9fe08555b3:0xf5dd9c66cf9a9a64!8m2!3d10.0239188!4d76.3409803!16s%2Fg%2F11v6c5pr9_!19sChIJs1WF4J8NCDsRZJqaz2ac3fU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "Ayushveda Spa- Ayurveda Massage centre",
+          "cid": "9080845686031153797",
+          "placeId": "ChIJm5HVld5tCDsRhXoGAAqlBX4",
+          "href": "https://www.google.com/maps/place/Ayushveda+Spa-+Ayurveda+Massage+centre/data=!4m7!3m6!1s0x3b086dde95d5919b:0x7e05a50a00067a85!8m2!3d9.9622394!4d76.2425682!16s%2Fg%2F11h4gts85t!19sChIJm5HVld5tCDsRhXoGAAqlBX4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "Tattva Wellness Spa & Massage Therapy - Infopark, Kakkanad, Kochi",
+          "cid": "1417172053714454875",
+          "placeId": "ChIJt98BnrENCDsRW8lCb3nOqhM",
+          "href": "https://www.google.com/maps/place/Tattva+Wellness+Spa+%26+Massage+Therapy+-+Infopark,+Kakkanad,+Kochi/data=!4m7!3m6!1s0x3b080db19e01dfb7:0x13aace796f42c95b!8m2!3d10.0152869!4d76.3628145!16s%2Fg%2F11h10vkv03!19sChIJt98BnrENCDsRW8lCb3nOqhM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "Sree Chakra Spa and Beauty Salon",
+          "cid": "837757582260565291",
+          "placeId": "ChIJPT3jbg9zCDsRK_WHGhVQoAs",
+          "href": "https://www.google.com/maps/place/Sree+Chakra+Spa+and+Beauty+Salon/data=!4m7!3m6!1s0x3b08730f6ee33d3d:0xba050151a87f52b!8m2!3d9.9627378!4d76.2995351!16s%2Fg%2F11rf84t2sc!19sChIJPT3jbg9zCDsRK_WHGhVQoAs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "Prana Wellness Spa",
+          "cid": "17562089341361500349",
+          "placeId": "ChIJB8Frlg0NCDsRvbCGQTUTufM",
+          "href": "https://www.google.com/maps/place/Prana+Wellness+Spa/data=!4m7!3m6!1s0x3b080d0d966bc107:0xf3b913354186b0bd!8m2!3d10.0478063!4d76.3185985!16s%2Fg%2F11w8s7nk7j!19sChIJB8Frlg0NCDsRvbCGQTUTufM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T08:09:20.580Z"
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "lat": 10.026077,
+      "lng": 76.316877,
+      "status": "ok",
+      "mapsRank": 1,
+      "mapsTop": [
+        "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+        "ChIJKXuVg7ANCDsRsbGjdoUiM6A",
+        "ChIJsdb07VENCDsR6pj65-KMHNI"
+      ],
+      "ads": [
+        "The Epic Wellness Spa",
+        "Bali Day Spa"
+      ],
+      "listings": [
+        {
+          "name": "The Epic Wellness Spa",
+          "cid": "8994742610290052601",
+          "placeId": "ChIJBY6aM9ANCDsR-Y1odL--03w",
+          "href": "https://www.google.com/maps/place/The+Epic+Wellness+Spa/data=!4m7!3m6!1s0x3b080dd0339a8e05:0x7cd3bebf74688df9!8m2!3d9.984716!4d76.295344!16s%2Fg%2F11sd47wqw9!19sChIJBY6aM9ANCDsR-Y1odL--03w?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Bali Day Spa",
+          "cid": "704022283410714625",
+          "placeId": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+          "href": "https://www.google.com/maps/place/Bali+Day+Spa/data=!4m7!3m6!1s0x3b080d9fdc9f6b57:0x9c5308964a7b001!8m2!3d10.020921!4d76.303583!16s%2Fg%2F11ng0d74vx!19sChIJV2uf3J8NCDsRAbCnZIkwxQk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Meera Spa - Massage Centre Ernakulam",
+          "cid": "9140829235987702839",
+          "placeId": "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+          "href": "https://www.google.com/maps/place/Meera+Spa+-+Massage+Centre+Ernakulam/data=!4m7!3m6!1s0x3b080d9980180987:0x7edabfc28b8d6437!8m2!3d10.0126028!4d76.303194!16s%2Fg%2F11h7fzmvvj!19sChIJhwkYgJkNCDsRN2SNi8K_2n4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Bliss Cubicle Wellness Spa",
+          "cid": "11543608226497147313",
+          "placeId": "ChIJKXuVg7ANCDsRsbGjdoUiM6A",
+          "href": "https://www.google.com/maps/place/Bliss+Cubicle+Wellness+Spa/data=!4m7!3m6!1s0x3b080db083957b29:0xa033228576a3b1b1!8m2!3d10.0021831!4d76.3127752!16s%2Fg%2F11t6py1rst!19sChIJKXuVg7ANCDsRsbGjdoUiM6A?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "Rangeela Spa & Massage Center in Palarivattom",
+          "cid": "15140130953495222506",
+          "placeId": "ChIJsdb07VENCDsR6pj65-KMHNI",
+          "href": "https://www.google.com/maps/place/Rangeela+Spa+%26+Massage+Center+in+Palarivattom/data=!4m7!3m6!1s0x3b080d51edf4d6b1:0xd21c8ce2e7fa98ea!8m2!3d10.0004361!4d76.3131706!16s%2Fg%2F11yx48yx_g!19sChIJsdb07VENCDsR6pj65-KMHNI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "Iris Wellness Spa and Massage Center in Kochi",
+          "cid": "1602904455163525933",
+          "placeId": "ChIJ51iBN38NCDsRLbvpAhypPhY",
+          "href": "https://www.google.com/maps/place/Iris+Wellness+Spa+and+Massage+Center+in+Kochi/data=!4m7!3m6!1s0x3b080d7f378158e7:0x163ea91c02e9bb2d!8m2!3d10.0018891!4d76.3021492!16s%2Fg%2F11wv255_f0!19sChIJ51iBN38NCDsRLbvpAhypPhY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "The Epic Wellness Spa",
+          "cid": "8994742610290052601",
+          "placeId": "ChIJBY6aM9ANCDsR-Y1odL--03w",
+          "href": "https://www.google.com/maps/place/The+Epic+Wellness+Spa/data=!4m7!3m6!1s0x3b080dd0339a8e05:0x7cd3bebf74688df9!8m2!3d9.9847165!4d76.295344!16s%2Fg%2F11sd47wqw9!19sChIJBY6aM9ANCDsR-Y1odL--03w?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "Protone Day Spa, Edapally",
+          "cid": "4947726007265048954",
+          "placeId": "ChIJ7ayV6o0NCDsRern-5JbaqUQ",
+          "href": "https://www.google.com/maps/place/Protone+Day+Spa,+Edapally/data=!4m7!3m6!1s0x3b080d8dea95aced:0x44a9da96e4feb97a!8m2!3d10.0242487!4d76.3087679!16s%2Fg%2F11j032mgyv!19sChIJ7ayV6o0NCDsRern-5JbaqUQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "Bali Day Spa",
+          "cid": "704022283410714625",
+          "placeId": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+          "href": "https://www.google.com/maps/place/Bali+Day+Spa/data=!4m7!3m6!1s0x3b080d9fdc9f6b57:0x9c5308964a7b001!8m2!3d10.0209214!4d76.3035827!16s%2Fg%2F11ng0d74vx!19sChIJV2uf3J8NCDsRAbCnZIkwxQk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "Aquam The Wellness Spa",
+          "cid": "10871266368725800043",
+          "placeId": "ChIJfzJySQ0MCDsRa1SN9il_3pY",
+          "href": "https://www.google.com/maps/place/Aquam+The+Wellness+Spa/data=!4m7!3m6!1s0x3b080c0d4972327f:0x96de7f29f68d546b!8m2!3d10.0262554!4d76.3131221!16s%2Fg%2F11sbl1hw5q!19sChIJfzJySQ0MCDsRa1SN9il_3pY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": null,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Soul & Senses Wellness spa and salon",
+          "cid": "16429142890375128699",
+          "placeId": "ChIJc4ULlKMNCDsRe6bx2GkKAOQ",
+          "href": "https://www.google.com/maps/place/Soul+%26+Senses+Wellness+spa+and+salon/data=!4m7!3m6!1s0x3b080da3940b8573:0xe4000a69d8f1a67b!8m2!3d10.0067783!4d76.3154237!16s%2Fg%2F11t9ngtz_x!19sChIJc4ULlKMNCDsRe6bx2GkKAOQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "CITRONELLE WELLNESS SPA",
+          "cid": "18249353589593549668",
+          "placeId": "ChIJZ0eXmX9tCDsRZCs5iGa6Qv0",
+          "href": "https://www.google.com/maps/place/CITRONELLE+WELLNESS+SPA/data=!4m7!3m6!1s0x3b086d7f99974767:0xfd42ba6688392b64!8m2!3d10.022141!4d76.3443501!16s%2Fg%2F11f3m9msv4!19sChIJZ0eXmX9tCDsRZCs5iGa6Qv0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "Vyshali Spa & Massage Center in Kakkanad Wellness Spa",
+          "cid": "2016659549672111237",
+          "placeId": "ChIJf2NvWMoNCDsRhfwa-yyd_Bs",
+          "href": "https://www.google.com/maps/place/Vyshali+Spa+%26+Massage+Center+in+Kakkanad+Wellness+Spa/data=!4m7!3m6!1s0x3b080dca586f637f:0x1bfc9d2cfb1afc85!8m2!3d10.0393842!4d76.3510481!16s%2Fg%2F11z4rmws14!19sChIJf2NvWMoNCDsRhfwa-yyd_Bs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Jameela Spa",
+          "cid": "13499898948197234294",
+          "placeId": "ChIJjf0xirUNCDsRdjb3XpFGWbs",
+          "href": "https://www.google.com/maps/place/Jameela+Spa/data=!4m7!3m6!1s0x3b080db58a31fd8d:0xbb5946915ef73676!8m2!3d10.0003171!4d76.313111!16s%2Fg%2F11z7n4m3s2!19sChIJjf0xirUNCDsRdjb3XpFGWbs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "Lotus Wellness Spa",
+          "cid": "14100334264163295604",
+          "placeId": "ChIJ793Ohi1zCDsRdOG4dU5zrsM",
+          "href": "https://www.google.com/maps/place/Lotus+Wellness+Spa/data=!4m7!3m6!1s0x3b08732d86ceddef:0xc3ae734e75b8e174!8m2!3d9.9642867!4d76.2959914!16s%2Fg%2F11rhpsnnw4!19sChIJ793Ohi1zCDsRdOG4dU5zrsM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "Chandini Raat Spa",
+          "cid": "10583930401999702515",
+          "placeId": "ChIJ5VGq6cYNCDsR80mm4p-s4ZI",
+          "href": "https://www.google.com/maps/place/Chandini+Raat+Spa/data=!4m7!3m6!1s0x3b080dc6e9aa51e5:0x92e1ac9fe2a649f3!8m2!3d10.0308558!4d76.3364465!16s%2Fg%2F11mlxy5ptm!19sChIJ5VGq6cYNCDsR80mm4p-s4ZI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Bella Green Spa, Vyttila, Kochi",
+          "cid": "17874377672757082892",
+          "placeId": "ChIJMc5PaRcNCDsRDPvbdcqLDvg",
+          "href": "https://www.google.com/maps/place/Bella+Green+Spa,+Vyttila,+Kochi/data=!4m7!3m6!1s0x3b080d17694fce31:0xf80e8bca75dbfb0c!8m2!3d9.9754526!4d76.3180576!16s%2Fg%2F11yv_693jm!19sChIJMc5PaRcNCDsRDPvbdcqLDvg?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Lotus Wellness Spa",
+          "cid": "17716488474529012324",
+          "placeId": "ChIJs1WF4J8NCDsRZJqaz2ac3fU",
+          "href": "https://www.google.com/maps/place/Lotus+Wellness+Spa/data=!4m7!3m6!1s0x3b080d9fe08555b3:0xf5dd9c66cf9a9a64!8m2!3d10.0239188!4d76.3409803!16s%2Fg%2F11v6c5pr9_!19sChIJs1WF4J8NCDsRZJqaz2ac3fU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "Ayushveda Spa- Ayurveda Massage centre",
+          "cid": "9080845686031153797",
+          "placeId": "ChIJm5HVld5tCDsRhXoGAAqlBX4",
+          "href": "https://www.google.com/maps/place/Ayushveda+Spa-+Ayurveda+Massage+centre/data=!4m7!3m6!1s0x3b086dde95d5919b:0x7e05a50a00067a85!8m2!3d9.9622394!4d76.2425682!16s%2Fg%2F11h4gts85t!19sChIJm5HVld5tCDsRhXoGAAqlBX4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "Tattva Wellness Spa & Massage Therapy - Infopark, Kakkanad, Kochi",
+          "cid": "1417172053714454875",
+          "placeId": "ChIJt98BnrENCDsRW8lCb3nOqhM",
+          "href": "https://www.google.com/maps/place/Tattva+Wellness+Spa+%26+Massage+Therapy+-+Infopark,+Kakkanad,+Kochi/data=!4m7!3m6!1s0x3b080db19e01dfb7:0x13aace796f42c95b!8m2!3d10.0152869!4d76.3628145!16s%2Fg%2F11h10vkv03!19sChIJt98BnrENCDsRW8lCb3nOqhM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "Sree Chakra Spa and Beauty Salon",
+          "cid": "837757582260565291",
+          "placeId": "ChIJPT3jbg9zCDsRK_WHGhVQoAs",
+          "href": "https://www.google.com/maps/place/Sree+Chakra+Spa+and+Beauty+Salon/data=!4m7!3m6!1s0x3b08730f6ee33d3d:0xba050151a87f52b!8m2!3d9.9627378!4d76.2995351!16s%2Fg%2F11rf84t2sc!19sChIJPT3jbg9zCDsRK_WHGhVQoAs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "Prana Wellness Spa",
+          "cid": "17562089341361500349",
+          "placeId": "ChIJB8Frlg0NCDsRvbCGQTUTufM",
+          "href": "https://www.google.com/maps/place/Prana+Wellness+Spa/data=!4m7!3m6!1s0x3b080d0d966bc107:0xf3b913354186b0bd!8m2!3d10.0478063!4d76.3185985!16s%2Fg%2F11w8s7nk7j!19sChIJB8Frlg0NCDsRvbCGQTUTufM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T08:10:14.795Z"
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "lat": 10.012603,
+      "lng": 76.289511,
+      "status": "ok",
+      "mapsRank": 1,
+      "mapsTop": [
+        "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+        "ChIJKXuVg7ANCDsRsbGjdoUiM6A",
+        "ChIJsdb07VENCDsR6pj65-KMHNI"
+      ],
+      "ads": [
+        "The Epic Wellness Spa",
+        "Bali Day Spa"
+      ],
+      "listings": [
+        {
+          "name": "The Epic Wellness Spa",
+          "cid": "8994742610290052601",
+          "placeId": "ChIJBY6aM9ANCDsR-Y1odL--03w",
+          "href": "https://www.google.com/maps/place/The+Epic+Wellness+Spa/data=!4m7!3m6!1s0x3b080dd0339a8e05:0x7cd3bebf74688df9!8m2!3d9.984716!4d76.295344!16s%2Fg%2F11sd47wqw9!19sChIJBY6aM9ANCDsR-Y1odL--03w?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Bali Day Spa",
+          "cid": "704022283410714625",
+          "placeId": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+          "href": "https://www.google.com/maps/place/Bali+Day+Spa/data=!4m7!3m6!1s0x3b080d9fdc9f6b57:0x9c5308964a7b001!8m2!3d10.020921!4d76.303583!16s%2Fg%2F11ng0d74vx!19sChIJV2uf3J8NCDsRAbCnZIkwxQk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Meera Spa - Massage Centre Ernakulam",
+          "cid": "9140829235987702839",
+          "placeId": "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+          "href": "https://www.google.com/maps/place/Meera+Spa+-+Massage+Centre+Ernakulam/data=!4m7!3m6!1s0x3b080d9980180987:0x7edabfc28b8d6437!8m2!3d10.0126028!4d76.303194!16s%2Fg%2F11h7fzmvvj!19sChIJhwkYgJkNCDsRN2SNi8K_2n4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Bliss Cubicle Wellness Spa",
+          "cid": "11543608226497147313",
+          "placeId": "ChIJKXuVg7ANCDsRsbGjdoUiM6A",
+          "href": "https://www.google.com/maps/place/Bliss+Cubicle+Wellness+Spa/data=!4m7!3m6!1s0x3b080db083957b29:0xa033228576a3b1b1!8m2!3d10.0021831!4d76.3127752!16s%2Fg%2F11t6py1rst!19sChIJKXuVg7ANCDsRsbGjdoUiM6A?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "Rangeela Spa & Massage Center in Palarivattom",
+          "cid": "15140130953495222506",
+          "placeId": "ChIJsdb07VENCDsR6pj65-KMHNI",
+          "href": "https://www.google.com/maps/place/Rangeela+Spa+%26+Massage+Center+in+Palarivattom/data=!4m7!3m6!1s0x3b080d51edf4d6b1:0xd21c8ce2e7fa98ea!8m2!3d10.0004361!4d76.3131706!16s%2Fg%2F11yx48yx_g!19sChIJsdb07VENCDsR6pj65-KMHNI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "Iris Wellness Spa and Massage Center in Kochi",
+          "cid": "1602904455163525933",
+          "placeId": "ChIJ51iBN38NCDsRLbvpAhypPhY",
+          "href": "https://www.google.com/maps/place/Iris+Wellness+Spa+and+Massage+Center+in+Kochi/data=!4m7!3m6!1s0x3b080d7f378158e7:0x163ea91c02e9bb2d!8m2!3d10.0018891!4d76.3021492!16s%2Fg%2F11wv255_f0!19sChIJ51iBN38NCDsRLbvpAhypPhY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "The Epic Wellness Spa",
+          "cid": "8994742610290052601",
+          "placeId": "ChIJBY6aM9ANCDsR-Y1odL--03w",
+          "href": "https://www.google.com/maps/place/The+Epic+Wellness+Spa/data=!4m7!3m6!1s0x3b080dd0339a8e05:0x7cd3bebf74688df9!8m2!3d9.9847165!4d76.295344!16s%2Fg%2F11sd47wqw9!19sChIJBY6aM9ANCDsR-Y1odL--03w?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "Protone Day Spa, Edapally",
+          "cid": "4947726007265048954",
+          "placeId": "ChIJ7ayV6o0NCDsRern-5JbaqUQ",
+          "href": "https://www.google.com/maps/place/Protone+Day+Spa,+Edapally/data=!4m7!3m6!1s0x3b080d8dea95aced:0x44a9da96e4feb97a!8m2!3d10.0242487!4d76.3087679!16s%2Fg%2F11j032mgyv!19sChIJ7ayV6o0NCDsRern-5JbaqUQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "Bali Day Spa",
+          "cid": "704022283410714625",
+          "placeId": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+          "href": "https://www.google.com/maps/place/Bali+Day+Spa/data=!4m7!3m6!1s0x3b080d9fdc9f6b57:0x9c5308964a7b001!8m2!3d10.0209214!4d76.3035827!16s%2Fg%2F11ng0d74vx!19sChIJV2uf3J8NCDsRAbCnZIkwxQk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "Aquam The Wellness Spa",
+          "cid": "10871266368725800043",
+          "placeId": "ChIJfzJySQ0MCDsRa1SN9il_3pY",
+          "href": "https://www.google.com/maps/place/Aquam+The+Wellness+Spa/data=!4m7!3m6!1s0x3b080c0d4972327f:0x96de7f29f68d546b!8m2!3d10.0262554!4d76.3131221!16s%2Fg%2F11sbl1hw5q!19sChIJfzJySQ0MCDsRa1SN9il_3pY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": null,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Soul & Senses Wellness spa and salon",
+          "cid": "16429142890375128699",
+          "placeId": "ChIJc4ULlKMNCDsRe6bx2GkKAOQ",
+          "href": "https://www.google.com/maps/place/Soul+%26+Senses+Wellness+spa+and+salon/data=!4m7!3m6!1s0x3b080da3940b8573:0xe4000a69d8f1a67b!8m2!3d10.0067783!4d76.3154237!16s%2Fg%2F11t9ngtz_x!19sChIJc4ULlKMNCDsRe6bx2GkKAOQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "CITRONELLE WELLNESS SPA",
+          "cid": "18249353589593549668",
+          "placeId": "ChIJZ0eXmX9tCDsRZCs5iGa6Qv0",
+          "href": "https://www.google.com/maps/place/CITRONELLE+WELLNESS+SPA/data=!4m7!3m6!1s0x3b086d7f99974767:0xfd42ba6688392b64!8m2!3d10.022141!4d76.3443501!16s%2Fg%2F11f3m9msv4!19sChIJZ0eXmX9tCDsRZCs5iGa6Qv0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "Vyshali Spa & Massage Center in Kakkanad Wellness Spa",
+          "cid": "2016659549672111237",
+          "placeId": "ChIJf2NvWMoNCDsRhfwa-yyd_Bs",
+          "href": "https://www.google.com/maps/place/Vyshali+Spa+%26+Massage+Center+in+Kakkanad+Wellness+Spa/data=!4m7!3m6!1s0x3b080dca586f637f:0x1bfc9d2cfb1afc85!8m2!3d10.0393842!4d76.3510481!16s%2Fg%2F11z4rmws14!19sChIJf2NvWMoNCDsRhfwa-yyd_Bs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Jameela Spa",
+          "cid": "13499898948197234294",
+          "placeId": "ChIJjf0xirUNCDsRdjb3XpFGWbs",
+          "href": "https://www.google.com/maps/place/Jameela+Spa/data=!4m7!3m6!1s0x3b080db58a31fd8d:0xbb5946915ef73676!8m2!3d10.0003171!4d76.313111!16s%2Fg%2F11z7n4m3s2!19sChIJjf0xirUNCDsRdjb3XpFGWbs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "Lotus Wellness Spa",
+          "cid": "14100334264163295604",
+          "placeId": "ChIJ793Ohi1zCDsRdOG4dU5zrsM",
+          "href": "https://www.google.com/maps/place/Lotus+Wellness+Spa/data=!4m7!3m6!1s0x3b08732d86ceddef:0xc3ae734e75b8e174!8m2!3d9.9642867!4d76.2959914!16s%2Fg%2F11rhpsnnw4!19sChIJ793Ohi1zCDsRdOG4dU5zrsM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "Chandini Raat Spa",
+          "cid": "10583930401999702515",
+          "placeId": "ChIJ5VGq6cYNCDsR80mm4p-s4ZI",
+          "href": "https://www.google.com/maps/place/Chandini+Raat+Spa/data=!4m7!3m6!1s0x3b080dc6e9aa51e5:0x92e1ac9fe2a649f3!8m2!3d10.0308558!4d76.3364465!16s%2Fg%2F11mlxy5ptm!19sChIJ5VGq6cYNCDsR80mm4p-s4ZI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Bella Green Spa, Vyttila, Kochi",
+          "cid": "17874377672757082892",
+          "placeId": "ChIJMc5PaRcNCDsRDPvbdcqLDvg",
+          "href": "https://www.google.com/maps/place/Bella+Green+Spa,+Vyttila,+Kochi/data=!4m7!3m6!1s0x3b080d17694fce31:0xf80e8bca75dbfb0c!8m2!3d9.9754526!4d76.3180576!16s%2Fg%2F11yv_693jm!19sChIJMc5PaRcNCDsRDPvbdcqLDvg?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Lotus Wellness Spa",
+          "cid": "17716488474529012324",
+          "placeId": "ChIJs1WF4J8NCDsRZJqaz2ac3fU",
+          "href": "https://www.google.com/maps/place/Lotus+Wellness+Spa/data=!4m7!3m6!1s0x3b080d9fe08555b3:0xf5dd9c66cf9a9a64!8m2!3d10.0239188!4d76.3409803!16s%2Fg%2F11v6c5pr9_!19sChIJs1WF4J8NCDsRZJqaz2ac3fU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "Ayushveda Spa- Ayurveda Massage centre",
+          "cid": "9080845686031153797",
+          "placeId": "ChIJm5HVld5tCDsRhXoGAAqlBX4",
+          "href": "https://www.google.com/maps/place/Ayushveda+Spa-+Ayurveda+Massage+centre/data=!4m7!3m6!1s0x3b086dde95d5919b:0x7e05a50a00067a85!8m2!3d9.9622394!4d76.2425682!16s%2Fg%2F11h4gts85t!19sChIJm5HVld5tCDsRhXoGAAqlBX4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "Tattva Wellness Spa & Massage Therapy - Infopark, Kakkanad, Kochi",
+          "cid": "1417172053714454875",
+          "placeId": "ChIJt98BnrENCDsRW8lCb3nOqhM",
+          "href": "https://www.google.com/maps/place/Tattva+Wellness+Spa+%26+Massage+Therapy+-+Infopark,+Kakkanad,+Kochi/data=!4m7!3m6!1s0x3b080db19e01dfb7:0x13aace796f42c95b!8m2!3d10.0152869!4d76.3628145!16s%2Fg%2F11h10vkv03!19sChIJt98BnrENCDsRW8lCb3nOqhM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "Sree Chakra Spa and Beauty Salon",
+          "cid": "837757582260565291",
+          "placeId": "ChIJPT3jbg9zCDsRK_WHGhVQoAs",
+          "href": "https://www.google.com/maps/place/Sree+Chakra+Spa+and+Beauty+Salon/data=!4m7!3m6!1s0x3b08730f6ee33d3d:0xba050151a87f52b!8m2!3d9.9627378!4d76.2995351!16s%2Fg%2F11rf84t2sc!19sChIJPT3jbg9zCDsRK_WHGhVQoAs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "Prana Wellness Spa",
+          "cid": "17562089341361500349",
+          "placeId": "ChIJB8Frlg0NCDsRvbCGQTUTufM",
+          "href": "https://www.google.com/maps/place/Prana+Wellness+Spa/data=!4m7!3m6!1s0x3b080d0d966bc107:0xf3b913354186b0bd!8m2!3d10.0478063!4d76.3185985!16s%2Fg%2F11w8s7nk7j!19sChIJB8Frlg0NCDsRvbCGQTUTufM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T08:11:03.080Z"
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "lat": 10.012603,
+      "lng": 76.303194,
+      "status": "ok",
+      "mapsRank": 1,
+      "mapsTop": [
+        "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+        "ChIJKXuVg7ANCDsRsbGjdoUiM6A",
+        "ChIJsdb07VENCDsR6pj65-KMHNI"
+      ],
+      "ads": [
+        "The Epic Wellness Spa",
+        "Bali Day Spa"
+      ],
+      "listings": [
+        {
+          "name": "The Epic Wellness Spa",
+          "cid": "8994742610290052601",
+          "placeId": "ChIJBY6aM9ANCDsR-Y1odL--03w",
+          "href": "https://www.google.com/maps/place/The+Epic+Wellness+Spa/data=!4m7!3m6!1s0x3b080dd0339a8e05:0x7cd3bebf74688df9!8m2!3d9.984716!4d76.295344!16s%2Fg%2F11sd47wqw9!19sChIJBY6aM9ANCDsR-Y1odL--03w?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Bali Day Spa",
+          "cid": "704022283410714625",
+          "placeId": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+          "href": "https://www.google.com/maps/place/Bali+Day+Spa/data=!4m7!3m6!1s0x3b080d9fdc9f6b57:0x9c5308964a7b001!8m2!3d10.020921!4d76.303583!16s%2Fg%2F11ng0d74vx!19sChIJV2uf3J8NCDsRAbCnZIkwxQk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Meera Spa - Massage Centre Ernakulam",
+          "cid": "9140829235987702839",
+          "placeId": "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+          "href": "https://www.google.com/maps/place/Meera+Spa+-+Massage+Centre+Ernakulam/data=!4m7!3m6!1s0x3b080d9980180987:0x7edabfc28b8d6437!8m2!3d10.0126028!4d76.303194!16s%2Fg%2F11h7fzmvvj!19sChIJhwkYgJkNCDsRN2SNi8K_2n4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Bliss Cubicle Wellness Spa",
+          "cid": "11543608226497147313",
+          "placeId": "ChIJKXuVg7ANCDsRsbGjdoUiM6A",
+          "href": "https://www.google.com/maps/place/Bliss+Cubicle+Wellness+Spa/data=!4m7!3m6!1s0x3b080db083957b29:0xa033228576a3b1b1!8m2!3d10.0021831!4d76.3127752!16s%2Fg%2F11t6py1rst!19sChIJKXuVg7ANCDsRsbGjdoUiM6A?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "Rangeela Spa & Massage Center in Palarivattom",
+          "cid": "15140130953495222506",
+          "placeId": "ChIJsdb07VENCDsR6pj65-KMHNI",
+          "href": "https://www.google.com/maps/place/Rangeela+Spa+%26+Massage+Center+in+Palarivattom/data=!4m7!3m6!1s0x3b080d51edf4d6b1:0xd21c8ce2e7fa98ea!8m2!3d10.0004361!4d76.3131706!16s%2Fg%2F11yx48yx_g!19sChIJsdb07VENCDsR6pj65-KMHNI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "Iris Wellness Spa and Massage Center in Kochi",
+          "cid": "1602904455163525933",
+          "placeId": "ChIJ51iBN38NCDsRLbvpAhypPhY",
+          "href": "https://www.google.com/maps/place/Iris+Wellness+Spa+and+Massage+Center+in+Kochi/data=!4m7!3m6!1s0x3b080d7f378158e7:0x163ea91c02e9bb2d!8m2!3d10.0018891!4d76.3021492!16s%2Fg%2F11wv255_f0!19sChIJ51iBN38NCDsRLbvpAhypPhY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "The Epic Wellness Spa",
+          "cid": "8994742610290052601",
+          "placeId": "ChIJBY6aM9ANCDsR-Y1odL--03w",
+          "href": "https://www.google.com/maps/place/The+Epic+Wellness+Spa/data=!4m7!3m6!1s0x3b080dd0339a8e05:0x7cd3bebf74688df9!8m2!3d9.9847165!4d76.295344!16s%2Fg%2F11sd47wqw9!19sChIJBY6aM9ANCDsR-Y1odL--03w?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "Protone Day Spa, Edapally",
+          "cid": "4947726007265048954",
+          "placeId": "ChIJ7ayV6o0NCDsRern-5JbaqUQ",
+          "href": "https://www.google.com/maps/place/Protone+Day+Spa,+Edapally/data=!4m7!3m6!1s0x3b080d8dea95aced:0x44a9da96e4feb97a!8m2!3d10.0242487!4d76.3087679!16s%2Fg%2F11j032mgyv!19sChIJ7ayV6o0NCDsRern-5JbaqUQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "Bali Day Spa",
+          "cid": "704022283410714625",
+          "placeId": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+          "href": "https://www.google.com/maps/place/Bali+Day+Spa/data=!4m7!3m6!1s0x3b080d9fdc9f6b57:0x9c5308964a7b001!8m2!3d10.0209214!4d76.3035827!16s%2Fg%2F11ng0d74vx!19sChIJV2uf3J8NCDsRAbCnZIkwxQk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "Aquam The Wellness Spa",
+          "cid": "10871266368725800043",
+          "placeId": "ChIJfzJySQ0MCDsRa1SN9il_3pY",
+          "href": "https://www.google.com/maps/place/Aquam+The+Wellness+Spa/data=!4m7!3m6!1s0x3b080c0d4972327f:0x96de7f29f68d546b!8m2!3d10.0262554!4d76.3131221!16s%2Fg%2F11sbl1hw5q!19sChIJfzJySQ0MCDsRa1SN9il_3pY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": null,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Soul & Senses Wellness spa and salon",
+          "cid": "16429142890375128699",
+          "placeId": "ChIJc4ULlKMNCDsRe6bx2GkKAOQ",
+          "href": "https://www.google.com/maps/place/Soul+%26+Senses+Wellness+spa+and+salon/data=!4m7!3m6!1s0x3b080da3940b8573:0xe4000a69d8f1a67b!8m2!3d10.0067783!4d76.3154237!16s%2Fg%2F11t9ngtz_x!19sChIJc4ULlKMNCDsRe6bx2GkKAOQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "CITRONELLE WELLNESS SPA",
+          "cid": "18249353589593549668",
+          "placeId": "ChIJZ0eXmX9tCDsRZCs5iGa6Qv0",
+          "href": "https://www.google.com/maps/place/CITRONELLE+WELLNESS+SPA/data=!4m7!3m6!1s0x3b086d7f99974767:0xfd42ba6688392b64!8m2!3d10.022141!4d76.3443501!16s%2Fg%2F11f3m9msv4!19sChIJZ0eXmX9tCDsRZCs5iGa6Qv0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "Lotus Wellness Spa",
+          "cid": "14100334264163295604",
+          "placeId": "ChIJ793Ohi1zCDsRdOG4dU5zrsM",
+          "href": "https://www.google.com/maps/place/Lotus+Wellness+Spa/data=!4m7!3m6!1s0x3b08732d86ceddef:0xc3ae734e75b8e174!8m2!3d9.9642867!4d76.2959914!16s%2Fg%2F11rhpsnnw4!19sChIJ793Ohi1zCDsRdOG4dU5zrsM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Jameela Spa",
+          "cid": "13499898948197234294",
+          "placeId": "ChIJjf0xirUNCDsRdjb3XpFGWbs",
+          "href": "https://www.google.com/maps/place/Jameela+Spa/data=!4m7!3m6!1s0x3b080db58a31fd8d:0xbb5946915ef73676!8m2!3d10.0003171!4d76.313111!16s%2Fg%2F11z7n4m3s2!19sChIJjf0xirUNCDsRdjb3XpFGWbs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "Vyshali Spa & Massage Center in Kakkanad Wellness Spa",
+          "cid": "2016659549672111237",
+          "placeId": "ChIJf2NvWMoNCDsRhfwa-yyd_Bs",
+          "href": "https://www.google.com/maps/place/Vyshali+Spa+%26+Massage+Center+in+Kakkanad+Wellness+Spa/data=!4m7!3m6!1s0x3b080dca586f637f:0x1bfc9d2cfb1afc85!8m2!3d10.0393842!4d76.3510481!16s%2Fg%2F11z4rmws14!19sChIJf2NvWMoNCDsRhfwa-yyd_Bs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "Bella Green Spa, Vyttila, Kochi",
+          "cid": "17874377672757082892",
+          "placeId": "ChIJMc5PaRcNCDsRDPvbdcqLDvg",
+          "href": "https://www.google.com/maps/place/Bella+Green+Spa,+Vyttila,+Kochi/data=!4m7!3m6!1s0x3b080d17694fce31:0xf80e8bca75dbfb0c!8m2!3d9.9754526!4d76.3180576!16s%2Fg%2F11yv_693jm!19sChIJMc5PaRcNCDsRDPvbdcqLDvg?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Chandini Raat Spa",
+          "cid": "10583930401999702515",
+          "placeId": "ChIJ5VGq6cYNCDsR80mm4p-s4ZI",
+          "href": "https://www.google.com/maps/place/Chandini+Raat+Spa/data=!4m7!3m6!1s0x3b080dc6e9aa51e5:0x92e1ac9fe2a649f3!8m2!3d10.0308558!4d76.3364465!16s%2Fg%2F11mlxy5ptm!19sChIJ5VGq6cYNCDsR80mm4p-s4ZI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Ayushveda Spa- Ayurveda Massage centre",
+          "cid": "9080845686031153797",
+          "placeId": "ChIJm5HVld5tCDsRhXoGAAqlBX4",
+          "href": "https://www.google.com/maps/place/Ayushveda+Spa-+Ayurveda+Massage+centre/data=!4m7!3m6!1s0x3b086dde95d5919b:0x7e05a50a00067a85!8m2!3d9.9622394!4d76.2425682!16s%2Fg%2F11h4gts85t!19sChIJm5HVld5tCDsRhXoGAAqlBX4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "Tattva Wellness Spa & Massage Therapy - Infopark, Kakkanad, Kochi",
+          "cid": "1417172053714454875",
+          "placeId": "ChIJt98BnrENCDsRW8lCb3nOqhM",
+          "href": "https://www.google.com/maps/place/Tattva+Wellness+Spa+%26+Massage+Therapy+-+Infopark,+Kakkanad,+Kochi/data=!4m7!3m6!1s0x3b080db19e01dfb7:0x13aace796f42c95b!8m2!3d10.0152869!4d76.3628145!16s%2Fg%2F11h10vkv03!19sChIJt98BnrENCDsRW8lCb3nOqhM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "Lotus Wellness Spa",
+          "cid": "17716488474529012324",
+          "placeId": "ChIJs1WF4J8NCDsRZJqaz2ac3fU",
+          "href": "https://www.google.com/maps/place/Lotus+Wellness+Spa/data=!4m7!3m6!1s0x3b080d9fe08555b3:0xf5dd9c66cf9a9a64!8m2!3d10.0239188!4d76.3409803!16s%2Fg%2F11v6c5pr9_!19sChIJs1WF4J8NCDsRZJqaz2ac3fU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "Sree Chakra Spa and Beauty Salon",
+          "cid": "837757582260565291",
+          "placeId": "ChIJPT3jbg9zCDsRK_WHGhVQoAs",
+          "href": "https://www.google.com/maps/place/Sree+Chakra+Spa+and+Beauty+Salon/data=!4m7!3m6!1s0x3b08730f6ee33d3d:0xba050151a87f52b!8m2!3d9.9627378!4d76.2995351!16s%2Fg%2F11rf84t2sc!19sChIJPT3jbg9zCDsRK_WHGhVQoAs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "Prana Wellness Spa",
+          "cid": "17562089341361500349",
+          "placeId": "ChIJB8Frlg0NCDsRvbCGQTUTufM",
+          "href": "https://www.google.com/maps/place/Prana+Wellness+Spa/data=!4m7!3m6!1s0x3b080d0d966bc107:0xf3b913354186b0bd!8m2!3d10.0478063!4d76.3185985!16s%2Fg%2F11w8s7nk7j!19sChIJB8Frlg0NCDsRvbCGQTUTufM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T08:11:47.505Z"
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "lat": 10.012603,
+      "lng": 76.316877,
+      "status": "ok",
+      "mapsRank": 1,
+      "mapsTop": [
+        "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+        "ChIJKXuVg7ANCDsRsbGjdoUiM6A",
+        "ChIJsdb07VENCDsR6pj65-KMHNI"
+      ],
+      "ads": [
+        "The Epic Wellness Spa",
+        "Bali Day Spa"
+      ],
+      "listings": [
+        {
+          "name": "The Epic Wellness Spa",
+          "cid": "8994742610290052601",
+          "placeId": "ChIJBY6aM9ANCDsR-Y1odL--03w",
+          "href": "https://www.google.com/maps/place/The+Epic+Wellness+Spa/data=!4m7!3m6!1s0x3b080dd0339a8e05:0x7cd3bebf74688df9!8m2!3d9.984716!4d76.295344!16s%2Fg%2F11sd47wqw9!19sChIJBY6aM9ANCDsR-Y1odL--03w?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Bali Day Spa",
+          "cid": "704022283410714625",
+          "placeId": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+          "href": "https://www.google.com/maps/place/Bali+Day+Spa/data=!4m7!3m6!1s0x3b080d9fdc9f6b57:0x9c5308964a7b001!8m2!3d10.020921!4d76.303583!16s%2Fg%2F11ng0d74vx!19sChIJV2uf3J8NCDsRAbCnZIkwxQk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Meera Spa - Massage Centre Ernakulam",
+          "cid": "9140829235987702839",
+          "placeId": "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+          "href": "https://www.google.com/maps/place/Meera+Spa+-+Massage+Centre+Ernakulam/data=!4m7!3m6!1s0x3b080d9980180987:0x7edabfc28b8d6437!8m2!3d10.0126028!4d76.303194!16s%2Fg%2F11h7fzmvvj!19sChIJhwkYgJkNCDsRN2SNi8K_2n4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Bliss Cubicle Wellness Spa",
+          "cid": "11543608226497147313",
+          "placeId": "ChIJKXuVg7ANCDsRsbGjdoUiM6A",
+          "href": "https://www.google.com/maps/place/Bliss+Cubicle+Wellness+Spa/data=!4m7!3m6!1s0x3b080db083957b29:0xa033228576a3b1b1!8m2!3d10.0021831!4d76.3127752!16s%2Fg%2F11t6py1rst!19sChIJKXuVg7ANCDsRsbGjdoUiM6A?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "Rangeela Spa & Massage Center in Palarivattom",
+          "cid": "15140130953495222506",
+          "placeId": "ChIJsdb07VENCDsR6pj65-KMHNI",
+          "href": "https://www.google.com/maps/place/Rangeela+Spa+%26+Massage+Center+in+Palarivattom/data=!4m7!3m6!1s0x3b080d51edf4d6b1:0xd21c8ce2e7fa98ea!8m2!3d10.0004361!4d76.3131706!16s%2Fg%2F11yx48yx_g!19sChIJsdb07VENCDsR6pj65-KMHNI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "Iris Wellness Spa and Massage Center in Kochi",
+          "cid": "1602904455163525933",
+          "placeId": "ChIJ51iBN38NCDsRLbvpAhypPhY",
+          "href": "https://www.google.com/maps/place/Iris+Wellness+Spa+and+Massage+Center+in+Kochi/data=!4m7!3m6!1s0x3b080d7f378158e7:0x163ea91c02e9bb2d!8m2!3d10.0018891!4d76.3021492!16s%2Fg%2F11wv255_f0!19sChIJ51iBN38NCDsRLbvpAhypPhY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "The Epic Wellness Spa",
+          "cid": "8994742610290052601",
+          "placeId": "ChIJBY6aM9ANCDsR-Y1odL--03w",
+          "href": "https://www.google.com/maps/place/The+Epic+Wellness+Spa/data=!4m7!3m6!1s0x3b080dd0339a8e05:0x7cd3bebf74688df9!8m2!3d9.9847165!4d76.295344!16s%2Fg%2F11sd47wqw9!19sChIJBY6aM9ANCDsR-Y1odL--03w?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "Protone Day Spa, Edapally",
+          "cid": "4947726007265048954",
+          "placeId": "ChIJ7ayV6o0NCDsRern-5JbaqUQ",
+          "href": "https://www.google.com/maps/place/Protone+Day+Spa,+Edapally/data=!4m7!3m6!1s0x3b080d8dea95aced:0x44a9da96e4feb97a!8m2!3d10.0242487!4d76.3087679!16s%2Fg%2F11j032mgyv!19sChIJ7ayV6o0NCDsRern-5JbaqUQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "Bali Day Spa",
+          "cid": "704022283410714625",
+          "placeId": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+          "href": "https://www.google.com/maps/place/Bali+Day+Spa/data=!4m7!3m6!1s0x3b080d9fdc9f6b57:0x9c5308964a7b001!8m2!3d10.0209214!4d76.3035827!16s%2Fg%2F11ng0d74vx!19sChIJV2uf3J8NCDsRAbCnZIkwxQk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "Aquam The Wellness Spa",
+          "cid": "10871266368725800043",
+          "placeId": "ChIJfzJySQ0MCDsRa1SN9il_3pY",
+          "href": "https://www.google.com/maps/place/Aquam+The+Wellness+Spa/data=!4m7!3m6!1s0x3b080c0d4972327f:0x96de7f29f68d546b!8m2!3d10.0262554!4d76.3131221!16s%2Fg%2F11sbl1hw5q!19sChIJfzJySQ0MCDsRa1SN9il_3pY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": null,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Soul & Senses Wellness spa and salon",
+          "cid": "16429142890375128699",
+          "placeId": "ChIJc4ULlKMNCDsRe6bx2GkKAOQ",
+          "href": "https://www.google.com/maps/place/Soul+%26+Senses+Wellness+spa+and+salon/data=!4m7!3m6!1s0x3b080da3940b8573:0xe4000a69d8f1a67b!8m2!3d10.0067783!4d76.3154237!16s%2Fg%2F11t9ngtz_x!19sChIJc4ULlKMNCDsRe6bx2GkKAOQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "CITRONELLE WELLNESS SPA",
+          "cid": "18249353589593549668",
+          "placeId": "ChIJZ0eXmX9tCDsRZCs5iGa6Qv0",
+          "href": "https://www.google.com/maps/place/CITRONELLE+WELLNESS+SPA/data=!4m7!3m6!1s0x3b086d7f99974767:0xfd42ba6688392b64!8m2!3d10.022141!4d76.3443501!16s%2Fg%2F11f3m9msv4!19sChIJZ0eXmX9tCDsRZCs5iGa6Qv0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "Lotus Wellness Spa",
+          "cid": "14100334264163295604",
+          "placeId": "ChIJ793Ohi1zCDsRdOG4dU5zrsM",
+          "href": "https://www.google.com/maps/place/Lotus+Wellness+Spa/data=!4m7!3m6!1s0x3b08732d86ceddef:0xc3ae734e75b8e174!8m2!3d9.9642867!4d76.2959914!16s%2Fg%2F11rhpsnnw4!19sChIJ793Ohi1zCDsRdOG4dU5zrsM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Jameela Spa",
+          "cid": "13499898948197234294",
+          "placeId": "ChIJjf0xirUNCDsRdjb3XpFGWbs",
+          "href": "https://www.google.com/maps/place/Jameela+Spa/data=!4m7!3m6!1s0x3b080db58a31fd8d:0xbb5946915ef73676!8m2!3d10.0003171!4d76.313111!16s%2Fg%2F11z7n4m3s2!19sChIJjf0xirUNCDsRdjb3XpFGWbs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "Vyshali Spa & Massage Center in Kakkanad Wellness Spa",
+          "cid": "2016659549672111237",
+          "placeId": "ChIJf2NvWMoNCDsRhfwa-yyd_Bs",
+          "href": "https://www.google.com/maps/place/Vyshali+Spa+%26+Massage+Center+in+Kakkanad+Wellness+Spa/data=!4m7!3m6!1s0x3b080dca586f637f:0x1bfc9d2cfb1afc85!8m2!3d10.0393842!4d76.3510481!16s%2Fg%2F11z4rmws14!19sChIJf2NvWMoNCDsRhfwa-yyd_Bs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "Chandini Raat Spa",
+          "cid": "10583930401999702515",
+          "placeId": "ChIJ5VGq6cYNCDsR80mm4p-s4ZI",
+          "href": "https://www.google.com/maps/place/Chandini+Raat+Spa/data=!4m7!3m6!1s0x3b080dc6e9aa51e5:0x92e1ac9fe2a649f3!8m2!3d10.0308558!4d76.3364465!16s%2Fg%2F11mlxy5ptm!19sChIJ5VGq6cYNCDsR80mm4p-s4ZI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Bella Green Spa, Vyttila, Kochi",
+          "cid": "17874377672757082892",
+          "placeId": "ChIJMc5PaRcNCDsRDPvbdcqLDvg",
+          "href": "https://www.google.com/maps/place/Bella+Green+Spa,+Vyttila,+Kochi/data=!4m7!3m6!1s0x3b080d17694fce31:0xf80e8bca75dbfb0c!8m2!3d9.9754526!4d76.3180576!16s%2Fg%2F11yv_693jm!19sChIJMc5PaRcNCDsRDPvbdcqLDvg?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Tattva Wellness Spa & Massage Therapy - Infopark, Kakkanad, Kochi",
+          "cid": "1417172053714454875",
+          "placeId": "ChIJt98BnrENCDsRW8lCb3nOqhM",
+          "href": "https://www.google.com/maps/place/Tattva+Wellness+Spa+%26+Massage+Therapy+-+Infopark,+Kakkanad,+Kochi/data=!4m7!3m6!1s0x3b080db19e01dfb7:0x13aace796f42c95b!8m2!3d10.0152869!4d76.3628145!16s%2Fg%2F11h10vkv03!19sChIJt98BnrENCDsRW8lCb3nOqhM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "Ayushveda Spa- Ayurveda Massage centre",
+          "cid": "9080845686031153797",
+          "placeId": "ChIJm5HVld5tCDsRhXoGAAqlBX4",
+          "href": "https://www.google.com/maps/place/Ayushveda+Spa-+Ayurveda+Massage+centre/data=!4m7!3m6!1s0x3b086dde95d5919b:0x7e05a50a00067a85!8m2!3d9.9622394!4d76.2425682!16s%2Fg%2F11h4gts85t!19sChIJm5HVld5tCDsRhXoGAAqlBX4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "Lotus Wellness Spa",
+          "cid": "17716488474529012324",
+          "placeId": "ChIJs1WF4J8NCDsRZJqaz2ac3fU",
+          "href": "https://www.google.com/maps/place/Lotus+Wellness+Spa/data=!4m7!3m6!1s0x3b080d9fe08555b3:0xf5dd9c66cf9a9a64!8m2!3d10.0239188!4d76.3409803!16s%2Fg%2F11v6c5pr9_!19sChIJs1WF4J8NCDsRZJqaz2ac3fU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "Sree Chakra Spa and Beauty Salon",
+          "cid": "837757582260565291",
+          "placeId": "ChIJPT3jbg9zCDsRK_WHGhVQoAs",
+          "href": "https://www.google.com/maps/place/Sree+Chakra+Spa+and+Beauty+Salon/data=!4m7!3m6!1s0x3b08730f6ee33d3d:0xba050151a87f52b!8m2!3d9.9627378!4d76.2995351!16s%2Fg%2F11rf84t2sc!19sChIJPT3jbg9zCDsRK_WHGhVQoAs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "Prana Wellness Spa",
+          "cid": "17562089341361500349",
+          "placeId": "ChIJB8Frlg0NCDsRvbCGQTUTufM",
+          "href": "https://www.google.com/maps/place/Prana+Wellness+Spa/data=!4m7!3m6!1s0x3b080d0d966bc107:0xf3b913354186b0bd!8m2!3d10.0478063!4d76.3185985!16s%2Fg%2F11w8s7nk7j!19sChIJB8Frlg0NCDsRvbCGQTUTufM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T08:12:31.745Z"
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "lat": 9.999128,
+      "lng": 76.289511,
+      "status": "ok",
+      "mapsRank": 1,
+      "mapsTop": [
+        "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+        "ChIJKXuVg7ANCDsRsbGjdoUiM6A",
+        "ChIJsdb07VENCDsR6pj65-KMHNI"
+      ],
+      "ads": [
+        "The Epic Wellness Spa",
+        "Bali Day Spa"
+      ],
+      "listings": [
+        {
+          "name": "The Epic Wellness Spa",
+          "cid": "8994742610290052601",
+          "placeId": "ChIJBY6aM9ANCDsR-Y1odL--03w",
+          "href": "https://www.google.com/maps/place/The+Epic+Wellness+Spa/data=!4m7!3m6!1s0x3b080dd0339a8e05:0x7cd3bebf74688df9!8m2!3d9.984716!4d76.295344!16s%2Fg%2F11sd47wqw9!19sChIJBY6aM9ANCDsR-Y1odL--03w?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Bali Day Spa",
+          "cid": "704022283410714625",
+          "placeId": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+          "href": "https://www.google.com/maps/place/Bali+Day+Spa/data=!4m7!3m6!1s0x3b080d9fdc9f6b57:0x9c5308964a7b001!8m2!3d10.020921!4d76.303583!16s%2Fg%2F11ng0d74vx!19sChIJV2uf3J8NCDsRAbCnZIkwxQk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Meera Spa - Massage Centre Ernakulam",
+          "cid": "9140829235987702839",
+          "placeId": "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+          "href": "https://www.google.com/maps/place/Meera+Spa+-+Massage+Centre+Ernakulam/data=!4m7!3m6!1s0x3b080d9980180987:0x7edabfc28b8d6437!8m2!3d10.0126028!4d76.303194!16s%2Fg%2F11h7fzmvvj!19sChIJhwkYgJkNCDsRN2SNi8K_2n4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Bliss Cubicle Wellness Spa",
+          "cid": "11543608226497147313",
+          "placeId": "ChIJKXuVg7ANCDsRsbGjdoUiM6A",
+          "href": "https://www.google.com/maps/place/Bliss+Cubicle+Wellness+Spa/data=!4m7!3m6!1s0x3b080db083957b29:0xa033228576a3b1b1!8m2!3d10.0021831!4d76.3127752!16s%2Fg%2F11t6py1rst!19sChIJKXuVg7ANCDsRsbGjdoUiM6A?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "Rangeela Spa & Massage Center in Palarivattom",
+          "cid": "15140130953495222506",
+          "placeId": "ChIJsdb07VENCDsR6pj65-KMHNI",
+          "href": "https://www.google.com/maps/place/Rangeela+Spa+%26+Massage+Center+in+Palarivattom/data=!4m7!3m6!1s0x3b080d51edf4d6b1:0xd21c8ce2e7fa98ea!8m2!3d10.0004361!4d76.3131706!16s%2Fg%2F11yx48yx_g!19sChIJsdb07VENCDsR6pj65-KMHNI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "Iris Wellness Spa and Massage Center in Kochi",
+          "cid": "1602904455163525933",
+          "placeId": "ChIJ51iBN38NCDsRLbvpAhypPhY",
+          "href": "https://www.google.com/maps/place/Iris+Wellness+Spa+and+Massage+Center+in+Kochi/data=!4m7!3m6!1s0x3b080d7f378158e7:0x163ea91c02e9bb2d!8m2!3d10.0018891!4d76.3021492!16s%2Fg%2F11wv255_f0!19sChIJ51iBN38NCDsRLbvpAhypPhY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "The Epic Wellness Spa",
+          "cid": "8994742610290052601",
+          "placeId": "ChIJBY6aM9ANCDsR-Y1odL--03w",
+          "href": "https://www.google.com/maps/place/The+Epic+Wellness+Spa/data=!4m7!3m6!1s0x3b080dd0339a8e05:0x7cd3bebf74688df9!8m2!3d9.9847165!4d76.295344!16s%2Fg%2F11sd47wqw9!19sChIJBY6aM9ANCDsR-Y1odL--03w?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "Protone Day Spa, Edapally",
+          "cid": "4947726007265048954",
+          "placeId": "ChIJ7ayV6o0NCDsRern-5JbaqUQ",
+          "href": "https://www.google.com/maps/place/Protone+Day+Spa,+Edapally/data=!4m7!3m6!1s0x3b080d8dea95aced:0x44a9da96e4feb97a!8m2!3d10.0242487!4d76.3087679!16s%2Fg%2F11j032mgyv!19sChIJ7ayV6o0NCDsRern-5JbaqUQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "Bali Day Spa",
+          "cid": "704022283410714625",
+          "placeId": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+          "href": "https://www.google.com/maps/place/Bali+Day+Spa/data=!4m7!3m6!1s0x3b080d9fdc9f6b57:0x9c5308964a7b001!8m2!3d10.0209214!4d76.3035827!16s%2Fg%2F11ng0d74vx!19sChIJV2uf3J8NCDsRAbCnZIkwxQk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "Aquam The Wellness Spa",
+          "cid": "10871266368725800043",
+          "placeId": "ChIJfzJySQ0MCDsRa1SN9il_3pY",
+          "href": "https://www.google.com/maps/place/Aquam+The+Wellness+Spa/data=!4m7!3m6!1s0x3b080c0d4972327f:0x96de7f29f68d546b!8m2!3d10.0262554!4d76.3131221!16s%2Fg%2F11sbl1hw5q!19sChIJfzJySQ0MCDsRa1SN9il_3pY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": null,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Soul & Senses Wellness spa and salon",
+          "cid": "16429142890375128699",
+          "placeId": "ChIJc4ULlKMNCDsRe6bx2GkKAOQ",
+          "href": "https://www.google.com/maps/place/Soul+%26+Senses+Wellness+spa+and+salon/data=!4m7!3m6!1s0x3b080da3940b8573:0xe4000a69d8f1a67b!8m2!3d10.0067783!4d76.3154237!16s%2Fg%2F11t9ngtz_x!19sChIJc4ULlKMNCDsRe6bx2GkKAOQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "Vyshali Spa & Massage Center in Kakkanad Wellness Spa",
+          "cid": "2016659549672111237",
+          "placeId": "ChIJf2NvWMoNCDsRhfwa-yyd_Bs",
+          "href": "https://www.google.com/maps/place/Vyshali+Spa+%26+Massage+Center+in+Kakkanad+Wellness+Spa/data=!4m7!3m6!1s0x3b080dca586f637f:0x1bfc9d2cfb1afc85!8m2!3d10.0393842!4d76.3510481!16s%2Fg%2F11z4rmws14!19sChIJf2NvWMoNCDsRhfwa-yyd_Bs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "CITRONELLE WELLNESS SPA",
+          "cid": "18249353589593549668",
+          "placeId": "ChIJZ0eXmX9tCDsRZCs5iGa6Qv0",
+          "href": "https://www.google.com/maps/place/CITRONELLE+WELLNESS+SPA/data=!4m7!3m6!1s0x3b086d7f99974767:0xfd42ba6688392b64!8m2!3d10.022141!4d76.3443501!16s%2Fg%2F11f3m9msv4!19sChIJZ0eXmX9tCDsRZCs5iGa6Qv0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Jameela Spa",
+          "cid": "13499898948197234294",
+          "placeId": "ChIJjf0xirUNCDsRdjb3XpFGWbs",
+          "href": "https://www.google.com/maps/place/Jameela+Spa/data=!4m7!3m6!1s0x3b080db58a31fd8d:0xbb5946915ef73676!8m2!3d10.0003171!4d76.313111!16s%2Fg%2F11z7n4m3s2!19sChIJjf0xirUNCDsRdjb3XpFGWbs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "Lotus Wellness Spa",
+          "cid": "14100334264163295604",
+          "placeId": "ChIJ793Ohi1zCDsRdOG4dU5zrsM",
+          "href": "https://www.google.com/maps/place/Lotus+Wellness+Spa/data=!4m7!3m6!1s0x3b08732d86ceddef:0xc3ae734e75b8e174!8m2!3d9.9642867!4d76.2959914!16s%2Fg%2F11rhpsnnw4!19sChIJ793Ohi1zCDsRdOG4dU5zrsM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "Chandini Raat Spa",
+          "cid": "10583930401999702515",
+          "placeId": "ChIJ5VGq6cYNCDsR80mm4p-s4ZI",
+          "href": "https://www.google.com/maps/place/Chandini+Raat+Spa/data=!4m7!3m6!1s0x3b080dc6e9aa51e5:0x92e1ac9fe2a649f3!8m2!3d10.0308558!4d76.3364465!16s%2Fg%2F11mlxy5ptm!19sChIJ5VGq6cYNCDsR80mm4p-s4ZI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Bella Green Spa, Vyttila, Kochi",
+          "cid": "17874377672757082892",
+          "placeId": "ChIJMc5PaRcNCDsRDPvbdcqLDvg",
+          "href": "https://www.google.com/maps/place/Bella+Green+Spa,+Vyttila,+Kochi/data=!4m7!3m6!1s0x3b080d17694fce31:0xf80e8bca75dbfb0c!8m2!3d9.9754526!4d76.3180576!16s%2Fg%2F11yv_693jm!19sChIJMc5PaRcNCDsRDPvbdcqLDvg?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Lotus Wellness Spa",
+          "cid": "17716488474529012324",
+          "placeId": "ChIJs1WF4J8NCDsRZJqaz2ac3fU",
+          "href": "https://www.google.com/maps/place/Lotus+Wellness+Spa/data=!4m7!3m6!1s0x3b080d9fe08555b3:0xf5dd9c66cf9a9a64!8m2!3d10.0239188!4d76.3409803!16s%2Fg%2F11v6c5pr9_!19sChIJs1WF4J8NCDsRZJqaz2ac3fU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "Ayushveda Spa- Ayurveda Massage centre",
+          "cid": "9080845686031153797",
+          "placeId": "ChIJm5HVld5tCDsRhXoGAAqlBX4",
+          "href": "https://www.google.com/maps/place/Ayushveda+Spa-+Ayurveda+Massage+centre/data=!4m7!3m6!1s0x3b086dde95d5919b:0x7e05a50a00067a85!8m2!3d9.9622394!4d76.2425682!16s%2Fg%2F11h4gts85t!19sChIJm5HVld5tCDsRhXoGAAqlBX4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "Tattva Wellness Spa & Massage Therapy - Infopark, Kakkanad, Kochi",
+          "cid": "1417172053714454875",
+          "placeId": "ChIJt98BnrENCDsRW8lCb3nOqhM",
+          "href": "https://www.google.com/maps/place/Tattva+Wellness+Spa+%26+Massage+Therapy+-+Infopark,+Kakkanad,+Kochi/data=!4m7!3m6!1s0x3b080db19e01dfb7:0x13aace796f42c95b!8m2!3d10.0152869!4d76.3628145!16s%2Fg%2F11h10vkv03!19sChIJt98BnrENCDsRW8lCb3nOqhM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "Sree Chakra Spa and Beauty Salon",
+          "cid": "837757582260565291",
+          "placeId": "ChIJPT3jbg9zCDsRK_WHGhVQoAs",
+          "href": "https://www.google.com/maps/place/Sree+Chakra+Spa+and+Beauty+Salon/data=!4m7!3m6!1s0x3b08730f6ee33d3d:0xba050151a87f52b!8m2!3d9.9627378!4d76.2995351!16s%2Fg%2F11rf84t2sc!19sChIJPT3jbg9zCDsRK_WHGhVQoAs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "Prana Wellness Spa",
+          "cid": "17562089341361500349",
+          "placeId": "ChIJB8Frlg0NCDsRvbCGQTUTufM",
+          "href": "https://www.google.com/maps/place/Prana+Wellness+Spa/data=!4m7!3m6!1s0x3b080d0d966bc107:0xf3b913354186b0bd!8m2!3d10.0478063!4d76.3185985!16s%2Fg%2F11w8s7nk7j!19sChIJB8Frlg0NCDsRvbCGQTUTufM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T08:13:23.010Z"
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "lat": 9.999128,
+      "lng": 76.303194,
+      "status": "ok",
+      "mapsRank": 1,
+      "mapsTop": [
+        "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+        "ChIJKXuVg7ANCDsRsbGjdoUiM6A",
+        "ChIJsdb07VENCDsR6pj65-KMHNI"
+      ],
+      "ads": [
+        "The Epic Wellness Spa",
+        "Bali Day Spa"
+      ],
+      "listings": [
+        {
+          "name": "The Epic Wellness Spa",
+          "cid": "8994742610290052601",
+          "placeId": "ChIJBY6aM9ANCDsR-Y1odL--03w",
+          "href": "https://www.google.com/maps/place/The+Epic+Wellness+Spa/data=!4m7!3m6!1s0x3b080dd0339a8e05:0x7cd3bebf74688df9!8m2!3d9.984716!4d76.295344!16s%2Fg%2F11sd47wqw9!19sChIJBY6aM9ANCDsR-Y1odL--03w?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Bali Day Spa",
+          "cid": "704022283410714625",
+          "placeId": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+          "href": "https://www.google.com/maps/place/Bali+Day+Spa/data=!4m7!3m6!1s0x3b080d9fdc9f6b57:0x9c5308964a7b001!8m2!3d10.020921!4d76.303583!16s%2Fg%2F11ng0d74vx!19sChIJV2uf3J8NCDsRAbCnZIkwxQk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Meera Spa - Massage Centre Ernakulam",
+          "cid": "9140829235987702839",
+          "placeId": "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+          "href": "https://www.google.com/maps/place/Meera+Spa+-+Massage+Centre+Ernakulam/data=!4m7!3m6!1s0x3b080d9980180987:0x7edabfc28b8d6437!8m2!3d10.0126028!4d76.303194!16s%2Fg%2F11h7fzmvvj!19sChIJhwkYgJkNCDsRN2SNi8K_2n4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Bliss Cubicle Wellness Spa",
+          "cid": "11543608226497147313",
+          "placeId": "ChIJKXuVg7ANCDsRsbGjdoUiM6A",
+          "href": "https://www.google.com/maps/place/Bliss+Cubicle+Wellness+Spa/data=!4m7!3m6!1s0x3b080db083957b29:0xa033228576a3b1b1!8m2!3d10.0021831!4d76.3127752!16s%2Fg%2F11t6py1rst!19sChIJKXuVg7ANCDsRsbGjdoUiM6A?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "Rangeela Spa & Massage Center in Palarivattom",
+          "cid": "15140130953495222506",
+          "placeId": "ChIJsdb07VENCDsR6pj65-KMHNI",
+          "href": "https://www.google.com/maps/place/Rangeela+Spa+%26+Massage+Center+in+Palarivattom/data=!4m7!3m6!1s0x3b080d51edf4d6b1:0xd21c8ce2e7fa98ea!8m2!3d10.0004361!4d76.3131706!16s%2Fg%2F11yx48yx_g!19sChIJsdb07VENCDsR6pj65-KMHNI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "Iris Wellness Spa and Massage Center in Kochi",
+          "cid": "1602904455163525933",
+          "placeId": "ChIJ51iBN38NCDsRLbvpAhypPhY",
+          "href": "https://www.google.com/maps/place/Iris+Wellness+Spa+and+Massage+Center+in+Kochi/data=!4m7!3m6!1s0x3b080d7f378158e7:0x163ea91c02e9bb2d!8m2!3d10.0018891!4d76.3021492!16s%2Fg%2F11wv255_f0!19sChIJ51iBN38NCDsRLbvpAhypPhY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "The Epic Wellness Spa",
+          "cid": "8994742610290052601",
+          "placeId": "ChIJBY6aM9ANCDsR-Y1odL--03w",
+          "href": "https://www.google.com/maps/place/The+Epic+Wellness+Spa/data=!4m7!3m6!1s0x3b080dd0339a8e05:0x7cd3bebf74688df9!8m2!3d9.9847165!4d76.295344!16s%2Fg%2F11sd47wqw9!19sChIJBY6aM9ANCDsR-Y1odL--03w?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "Protone Day Spa, Edapally",
+          "cid": "4947726007265048954",
+          "placeId": "ChIJ7ayV6o0NCDsRern-5JbaqUQ",
+          "href": "https://www.google.com/maps/place/Protone+Day+Spa,+Edapally/data=!4m7!3m6!1s0x3b080d8dea95aced:0x44a9da96e4feb97a!8m2!3d10.0242487!4d76.3087679!16s%2Fg%2F11j032mgyv!19sChIJ7ayV6o0NCDsRern-5JbaqUQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "Bali Day Spa",
+          "cid": "704022283410714625",
+          "placeId": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+          "href": "https://www.google.com/maps/place/Bali+Day+Spa/data=!4m7!3m6!1s0x3b080d9fdc9f6b57:0x9c5308964a7b001!8m2!3d10.0209214!4d76.3035827!16s%2Fg%2F11ng0d74vx!19sChIJV2uf3J8NCDsRAbCnZIkwxQk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "Aquam The Wellness Spa",
+          "cid": "10871266368725800043",
+          "placeId": "ChIJfzJySQ0MCDsRa1SN9il_3pY",
+          "href": "https://www.google.com/maps/place/Aquam+The+Wellness+Spa/data=!4m7!3m6!1s0x3b080c0d4972327f:0x96de7f29f68d546b!8m2!3d10.0262554!4d76.3131221!16s%2Fg%2F11sbl1hw5q!19sChIJfzJySQ0MCDsRa1SN9il_3pY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": null,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Soul & Senses Wellness spa and salon",
+          "cid": "16429142890375128699",
+          "placeId": "ChIJc4ULlKMNCDsRe6bx2GkKAOQ",
+          "href": "https://www.google.com/maps/place/Soul+%26+Senses+Wellness+spa+and+salon/data=!4m7!3m6!1s0x3b080da3940b8573:0xe4000a69d8f1a67b!8m2!3d10.0067783!4d76.3154237!16s%2Fg%2F11t9ngtz_x!19sChIJc4ULlKMNCDsRe6bx2GkKAOQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "CITRONELLE WELLNESS SPA",
+          "cid": "18249353589593549668",
+          "placeId": "ChIJZ0eXmX9tCDsRZCs5iGa6Qv0",
+          "href": "https://www.google.com/maps/place/CITRONELLE+WELLNESS+SPA/data=!4m7!3m6!1s0x3b086d7f99974767:0xfd42ba6688392b64!8m2!3d10.022141!4d76.3443501!16s%2Fg%2F11f3m9msv4!19sChIJZ0eXmX9tCDsRZCs5iGa6Qv0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "Lotus Wellness Spa",
+          "cid": "14100334264163295604",
+          "placeId": "ChIJ793Ohi1zCDsRdOG4dU5zrsM",
+          "href": "https://www.google.com/maps/place/Lotus+Wellness+Spa/data=!4m7!3m6!1s0x3b08732d86ceddef:0xc3ae734e75b8e174!8m2!3d9.9642867!4d76.2959914!16s%2Fg%2F11rhpsnnw4!19sChIJ793Ohi1zCDsRdOG4dU5zrsM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Jameela Spa",
+          "cid": "13499898948197234294",
+          "placeId": "ChIJjf0xirUNCDsRdjb3XpFGWbs",
+          "href": "https://www.google.com/maps/place/Jameela+Spa/data=!4m7!3m6!1s0x3b080db58a31fd8d:0xbb5946915ef73676!8m2!3d10.0003171!4d76.313111!16s%2Fg%2F11z7n4m3s2!19sChIJjf0xirUNCDsRdjb3XpFGWbs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "Vyshali Spa & Massage Center in Kakkanad Wellness Spa",
+          "cid": "2016659549672111237",
+          "placeId": "ChIJf2NvWMoNCDsRhfwa-yyd_Bs",
+          "href": "https://www.google.com/maps/place/Vyshali+Spa+%26+Massage+Center+in+Kakkanad+Wellness+Spa/data=!4m7!3m6!1s0x3b080dca586f637f:0x1bfc9d2cfb1afc85!8m2!3d10.0393842!4d76.3510481!16s%2Fg%2F11z4rmws14!19sChIJf2NvWMoNCDsRhfwa-yyd_Bs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "Bella Green Spa, Vyttila, Kochi",
+          "cid": "17874377672757082892",
+          "placeId": "ChIJMc5PaRcNCDsRDPvbdcqLDvg",
+          "href": "https://www.google.com/maps/place/Bella+Green+Spa,+Vyttila,+Kochi/data=!4m7!3m6!1s0x3b080d17694fce31:0xf80e8bca75dbfb0c!8m2!3d9.9754526!4d76.3180576!16s%2Fg%2F11yv_693jm!19sChIJMc5PaRcNCDsRDPvbdcqLDvg?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Chandini Raat Spa",
+          "cid": "10583930401999702515",
+          "placeId": "ChIJ5VGq6cYNCDsR80mm4p-s4ZI",
+          "href": "https://www.google.com/maps/place/Chandini+Raat+Spa/data=!4m7!3m6!1s0x3b080dc6e9aa51e5:0x92e1ac9fe2a649f3!8m2!3d10.0308558!4d76.3364465!16s%2Fg%2F11mlxy5ptm!19sChIJ5VGq6cYNCDsR80mm4p-s4ZI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Tattva Wellness Spa & Massage Therapy - Infopark, Kakkanad, Kochi",
+          "cid": "1417172053714454875",
+          "placeId": "ChIJt98BnrENCDsRW8lCb3nOqhM",
+          "href": "https://www.google.com/maps/place/Tattva+Wellness+Spa+%26+Massage+Therapy+-+Infopark,+Kakkanad,+Kochi/data=!4m7!3m6!1s0x3b080db19e01dfb7:0x13aace796f42c95b!8m2!3d10.0152869!4d76.3628145!16s%2Fg%2F11h10vkv03!19sChIJt98BnrENCDsRW8lCb3nOqhM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "Ayushveda Spa- Ayurveda Massage centre",
+          "cid": "9080845686031153797",
+          "placeId": "ChIJm5HVld5tCDsRhXoGAAqlBX4",
+          "href": "https://www.google.com/maps/place/Ayushveda+Spa-+Ayurveda+Massage+centre/data=!4m7!3m6!1s0x3b086dde95d5919b:0x7e05a50a00067a85!8m2!3d9.9622394!4d76.2425682!16s%2Fg%2F11h4gts85t!19sChIJm5HVld5tCDsRhXoGAAqlBX4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "Lotus Wellness Spa",
+          "cid": "17716488474529012324",
+          "placeId": "ChIJs1WF4J8NCDsRZJqaz2ac3fU",
+          "href": "https://www.google.com/maps/place/Lotus+Wellness+Spa/data=!4m7!3m6!1s0x3b080d9fe08555b3:0xf5dd9c66cf9a9a64!8m2!3d10.0239188!4d76.3409803!16s%2Fg%2F11v6c5pr9_!19sChIJs1WF4J8NCDsRZJqaz2ac3fU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "Sree Chakra Spa and Beauty Salon",
+          "cid": "837757582260565291",
+          "placeId": "ChIJPT3jbg9zCDsRK_WHGhVQoAs",
+          "href": "https://www.google.com/maps/place/Sree+Chakra+Spa+and+Beauty+Salon/data=!4m7!3m6!1s0x3b08730f6ee33d3d:0xba050151a87f52b!8m2!3d9.9627378!4d76.2995351!16s%2Fg%2F11rf84t2sc!19sChIJPT3jbg9zCDsRK_WHGhVQoAs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "Prana Wellness Spa",
+          "cid": "17562089341361500349",
+          "placeId": "ChIJB8Frlg0NCDsRvbCGQTUTufM",
+          "href": "https://www.google.com/maps/place/Prana+Wellness+Spa/data=!4m7!3m6!1s0x3b080d0d966bc107:0xf3b913354186b0bd!8m2!3d10.0478063!4d76.3185985!16s%2Fg%2F11w8s7nk7j!19sChIJB8Frlg0NCDsRvbCGQTUTufM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T08:14:08.059Z"
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "lat": 9.999128,
+      "lng": 76.316877,
+      "status": "ok",
+      "mapsRank": 1,
+      "mapsTop": [
+        "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+        "ChIJKXuVg7ANCDsRsbGjdoUiM6A",
+        "ChIJsdb07VENCDsR6pj65-KMHNI"
+      ],
+      "ads": [
+        "The Epic Wellness Spa",
+        "Bali Day Spa"
+      ],
+      "listings": [
+        {
+          "name": "The Epic Wellness Spa",
+          "cid": "8994742610290052601",
+          "placeId": "ChIJBY6aM9ANCDsR-Y1odL--03w",
+          "href": "https://www.google.com/maps/place/The+Epic+Wellness+Spa/data=!4m7!3m6!1s0x3b080dd0339a8e05:0x7cd3bebf74688df9!8m2!3d9.984716!4d76.295344!16s%2Fg%2F11sd47wqw9!19sChIJBY6aM9ANCDsR-Y1odL--03w?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Bali Day Spa",
+          "cid": "704022283410714625",
+          "placeId": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+          "href": "https://www.google.com/maps/place/Bali+Day+Spa/data=!4m7!3m6!1s0x3b080d9fdc9f6b57:0x9c5308964a7b001!8m2!3d10.020921!4d76.303583!16s%2Fg%2F11ng0d74vx!19sChIJV2uf3J8NCDsRAbCnZIkwxQk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Meera Spa - Massage Centre Ernakulam",
+          "cid": "9140829235987702839",
+          "placeId": "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+          "href": "https://www.google.com/maps/place/Meera+Spa+-+Massage+Centre+Ernakulam/data=!4m7!3m6!1s0x3b080d9980180987:0x7edabfc28b8d6437!8m2!3d10.0126028!4d76.303194!16s%2Fg%2F11h7fzmvvj!19sChIJhwkYgJkNCDsRN2SNi8K_2n4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Bliss Cubicle Wellness Spa",
+          "cid": "11543608226497147313",
+          "placeId": "ChIJKXuVg7ANCDsRsbGjdoUiM6A",
+          "href": "https://www.google.com/maps/place/Bliss+Cubicle+Wellness+Spa/data=!4m7!3m6!1s0x3b080db083957b29:0xa033228576a3b1b1!8m2!3d10.0021831!4d76.3127752!16s%2Fg%2F11t6py1rst!19sChIJKXuVg7ANCDsRsbGjdoUiM6A?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "Rangeela Spa & Massage Center in Palarivattom",
+          "cid": "15140130953495222506",
+          "placeId": "ChIJsdb07VENCDsR6pj65-KMHNI",
+          "href": "https://www.google.com/maps/place/Rangeela+Spa+%26+Massage+Center+in+Palarivattom/data=!4m7!3m6!1s0x3b080d51edf4d6b1:0xd21c8ce2e7fa98ea!8m2!3d10.0004361!4d76.3131706!16s%2Fg%2F11yx48yx_g!19sChIJsdb07VENCDsR6pj65-KMHNI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "Iris Wellness Spa and Massage Center in Kochi",
+          "cid": "1602904455163525933",
+          "placeId": "ChIJ51iBN38NCDsRLbvpAhypPhY",
+          "href": "https://www.google.com/maps/place/Iris+Wellness+Spa+and+Massage+Center+in+Kochi/data=!4m7!3m6!1s0x3b080d7f378158e7:0x163ea91c02e9bb2d!8m2!3d10.0018891!4d76.3021492!16s%2Fg%2F11wv255_f0!19sChIJ51iBN38NCDsRLbvpAhypPhY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "The Epic Wellness Spa",
+          "cid": "8994742610290052601",
+          "placeId": "ChIJBY6aM9ANCDsR-Y1odL--03w",
+          "href": "https://www.google.com/maps/place/The+Epic+Wellness+Spa/data=!4m7!3m6!1s0x3b080dd0339a8e05:0x7cd3bebf74688df9!8m2!3d9.9847165!4d76.295344!16s%2Fg%2F11sd47wqw9!19sChIJBY6aM9ANCDsR-Y1odL--03w?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "Protone Day Spa, Edapally",
+          "cid": "4947726007265048954",
+          "placeId": "ChIJ7ayV6o0NCDsRern-5JbaqUQ",
+          "href": "https://www.google.com/maps/place/Protone+Day+Spa,+Edapally/data=!4m7!3m6!1s0x3b080d8dea95aced:0x44a9da96e4feb97a!8m2!3d10.0242487!4d76.3087679!16s%2Fg%2F11j032mgyv!19sChIJ7ayV6o0NCDsRern-5JbaqUQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "Bali Day Spa",
+          "cid": "704022283410714625",
+          "placeId": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+          "href": "https://www.google.com/maps/place/Bali+Day+Spa/data=!4m7!3m6!1s0x3b080d9fdc9f6b57:0x9c5308964a7b001!8m2!3d10.0209214!4d76.3035827!16s%2Fg%2F11ng0d74vx!19sChIJV2uf3J8NCDsRAbCnZIkwxQk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "Aquam The Wellness Spa",
+          "cid": "10871266368725800043",
+          "placeId": "ChIJfzJySQ0MCDsRa1SN9il_3pY",
+          "href": "https://www.google.com/maps/place/Aquam+The+Wellness+Spa/data=!4m7!3m6!1s0x3b080c0d4972327f:0x96de7f29f68d546b!8m2!3d10.0262554!4d76.3131221!16s%2Fg%2F11sbl1hw5q!19sChIJfzJySQ0MCDsRa1SN9il_3pY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": null,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Soul & Senses Wellness spa and salon",
+          "cid": "16429142890375128699",
+          "placeId": "ChIJc4ULlKMNCDsRe6bx2GkKAOQ",
+          "href": "https://www.google.com/maps/place/Soul+%26+Senses+Wellness+spa+and+salon/data=!4m7!3m6!1s0x3b080da3940b8573:0xe4000a69d8f1a67b!8m2!3d10.0067783!4d76.3154237!16s%2Fg%2F11t9ngtz_x!19sChIJc4ULlKMNCDsRe6bx2GkKAOQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "Vyshali Spa & Massage Center in Kakkanad Wellness Spa",
+          "cid": "2016659549672111237",
+          "placeId": "ChIJf2NvWMoNCDsRhfwa-yyd_Bs",
+          "href": "https://www.google.com/maps/place/Vyshali+Spa+%26+Massage+Center+in+Kakkanad+Wellness+Spa/data=!4m7!3m6!1s0x3b080dca586f637f:0x1bfc9d2cfb1afc85!8m2!3d10.0393842!4d76.3510481!16s%2Fg%2F11z4rmws14!19sChIJf2NvWMoNCDsRhfwa-yyd_Bs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "CITRONELLE WELLNESS SPA",
+          "cid": "18249353589593549668",
+          "placeId": "ChIJZ0eXmX9tCDsRZCs5iGa6Qv0",
+          "href": "https://www.google.com/maps/place/CITRONELLE+WELLNESS+SPA/data=!4m7!3m6!1s0x3b086d7f99974767:0xfd42ba6688392b64!8m2!3d10.022141!4d76.3443501!16s%2Fg%2F11f3m9msv4!19sChIJZ0eXmX9tCDsRZCs5iGa6Qv0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Jameela Spa",
+          "cid": "13499898948197234294",
+          "placeId": "ChIJjf0xirUNCDsRdjb3XpFGWbs",
+          "href": "https://www.google.com/maps/place/Jameela+Spa/data=!4m7!3m6!1s0x3b080db58a31fd8d:0xbb5946915ef73676!8m2!3d10.0003171!4d76.313111!16s%2Fg%2F11z7n4m3s2!19sChIJjf0xirUNCDsRdjb3XpFGWbs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "Lotus Wellness Spa",
+          "cid": "14100334264163295604",
+          "placeId": "ChIJ793Ohi1zCDsRdOG4dU5zrsM",
+          "href": "https://www.google.com/maps/place/Lotus+Wellness+Spa/data=!4m7!3m6!1s0x3b08732d86ceddef:0xc3ae734e75b8e174!8m2!3d9.9642867!4d76.2959914!16s%2Fg%2F11rhpsnnw4!19sChIJ793Ohi1zCDsRdOG4dU5zrsM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "Chandini Raat Spa",
+          "cid": "10583930401999702515",
+          "placeId": "ChIJ5VGq6cYNCDsR80mm4p-s4ZI",
+          "href": "https://www.google.com/maps/place/Chandini+Raat+Spa/data=!4m7!3m6!1s0x3b080dc6e9aa51e5:0x92e1ac9fe2a649f3!8m2!3d10.0308558!4d76.3364465!16s%2Fg%2F11mlxy5ptm!19sChIJ5VGq6cYNCDsR80mm4p-s4ZI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Bella Green Spa, Vyttila, Kochi",
+          "cid": "17874377672757082892",
+          "placeId": "ChIJMc5PaRcNCDsRDPvbdcqLDvg",
+          "href": "https://www.google.com/maps/place/Bella+Green+Spa,+Vyttila,+Kochi/data=!4m7!3m6!1s0x3b080d17694fce31:0xf80e8bca75dbfb0c!8m2!3d9.9754526!4d76.3180576!16s%2Fg%2F11yv_693jm!19sChIJMc5PaRcNCDsRDPvbdcqLDvg?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Lotus Wellness Spa",
+          "cid": "17716488474529012324",
+          "placeId": "ChIJs1WF4J8NCDsRZJqaz2ac3fU",
+          "href": "https://www.google.com/maps/place/Lotus+Wellness+Spa/data=!4m7!3m6!1s0x3b080d9fe08555b3:0xf5dd9c66cf9a9a64!8m2!3d10.0239188!4d76.3409803!16s%2Fg%2F11v6c5pr9_!19sChIJs1WF4J8NCDsRZJqaz2ac3fU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "Tattva Wellness Spa & Massage Therapy - Infopark, Kakkanad, Kochi",
+          "cid": "1417172053714454875",
+          "placeId": "ChIJt98BnrENCDsRW8lCb3nOqhM",
+          "href": "https://www.google.com/maps/place/Tattva+Wellness+Spa+%26+Massage+Therapy+-+Infopark,+Kakkanad,+Kochi/data=!4m7!3m6!1s0x3b080db19e01dfb7:0x13aace796f42c95b!8m2!3d10.0152869!4d76.3628145!16s%2Fg%2F11h10vkv03!19sChIJt98BnrENCDsRW8lCb3nOqhM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "Ayushveda Spa- Ayurveda Massage centre",
+          "cid": "9080845686031153797",
+          "placeId": "ChIJm5HVld5tCDsRhXoGAAqlBX4",
+          "href": "https://www.google.com/maps/place/Ayushveda+Spa-+Ayurveda+Massage+centre/data=!4m7!3m6!1s0x3b086dde95d5919b:0x7e05a50a00067a85!8m2!3d9.9622394!4d76.2425682!16s%2Fg%2F11h4gts85t!19sChIJm5HVld5tCDsRhXoGAAqlBX4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "Prana Wellness Spa",
+          "cid": "17562089341361500349",
+          "placeId": "ChIJB8Frlg0NCDsRvbCGQTUTufM",
+          "href": "https://www.google.com/maps/place/Prana+Wellness+Spa/data=!4m7!3m6!1s0x3b080d0d966bc107:0xf3b913354186b0bd!8m2!3d10.0478063!4d76.3185985!16s%2Fg%2F11w8s7nk7j!19sChIJB8Frlg0NCDsRvbCGQTUTufM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "Sree Chakra Spa and Beauty Salon",
+          "cid": "837757582260565291",
+          "placeId": "ChIJPT3jbg9zCDsRK_WHGhVQoAs",
+          "href": "https://www.google.com/maps/place/Sree+Chakra+Spa+and+Beauty+Salon/data=!4m7!3m6!1s0x3b08730f6ee33d3d:0xba050151a87f52b!8m2!3d9.9627378!4d76.2995351!16s%2Fg%2F11rf84t2sc!19sChIJPT3jbg9zCDsRK_WHGhVQoAs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T08:14:50.016Z"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "rank-worker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cybersenda SEO Researcher: local Google Maps rank checker (real Maps searches over a grid, paced, stops on CAPTCHA).",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "bin": {
+    "rank-worker": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "rank": "node dist/cli.js",
+    "compare": "node scripts/compare-serper.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.65.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "linkedom": "^0.18.15",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}

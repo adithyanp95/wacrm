@@ -1,0 +1,375 @@
+{
+  "research": {
+    "depth": "deep",
+    "at": "2026-12-01T09:16:52.616Z",
+    "input": {
+      "mapsLink": "https://maps.app.goo.gl/hY1JWiktXfaWTK8w6",
+      "website": null,
+      "name": null,
+      "businessType": null
+    },
+    "business": {
+      "placeId": "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+      "cid": "9140829235987702839",
+      "name": "Meera Spa - Massage Centre Ernakulam",
+      "category": "Massage spa",
+      "types": [
+        "massage_spa",
+        "massage",
+        "spa",
+        "health",
+        "point_of_interest",
+        "service",
+        "establishment"
+      ],
+      "area": "Edappally",
+      "address": "3rd floor, Vebal House, kalabhavan road, Edappally, Ernakulam, Kochi, Keralam 682025",
+      "lat": 10.0126028,
+      "lng": 76.30319399999999,
+      "rating": 4.6,
+      "reviews": 372,
+      "photos": 10,
+      "website": "https://meeraspa.in/",
+      "phone": "094009 12624",
+      "hoursSet": true,
+      "status": "OPERATIONAL",
+      "mapsUri": "https://maps.google.com/?cid=9140829235987702839&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    },
+    "match": {
+      "sure": true,
+      "how": "cid match"
+    },
+    "keyword": "massage spa",
+    "position": 1,
+    "resultsCount": 20,
+    "top3": [
+      {
+        "name": "Meera Spa - Massage Centre Ernakulam",
+        "cid": "9140829235987702839",
+        "placeId": "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+        "rating": 4.6,
+        "reviews": 372,
+        "category": "Massage spa",
+        "domain": "meeraspa.in",
+        "distanceKm": 0
+      },
+      {
+        "name": "Ayushveda Spa- Ayurveda Massage centre",
+        "cid": "9080845686031153797",
+        "placeId": "ChIJm5HVld5tCDsRhXoGAAqlBX4",
+        "rating": 4.9,
+        "reviews": 2814,
+        "category": "Massage spa",
+        "domain": "ayushvedaspa.com",
+        "distanceKm": 8.7
+      },
+      {
+        "name": "Olive spa",
+        "cid": "17332588476553317523",
+        "placeId": "ChIJQ0SbFNhyCDsRk0z9LmO5ifA",
+        "rating": 4.5,
+        "reviews": 142,
+        "category": "Massage spa",
+        "domain": "instagram.com",
+        "distanceKm": 5.4
+      }
+    ],
+    "gaps": [
+      {
+        "key": "fewer_reviews",
+        "text": "You have 372 Google reviews; the places shown first have 2814, 142."
+      }
+    ],
+    "strengths": [
+      "You show 1st when people right near you search \"massage spa\" on Google Maps.",
+      "Your website opens securely and is set up for phones."
+    ],
+    "credits": 27,
+    "placesUsd": 0.057,
+    "warnings": [],
+    "tookMs": 9642,
+    "keywords": [
+      {
+        "keyword": "massage spa",
+        "cells": [
+          {
+            "row": 0,
+            "col": 0,
+            "lat": 10.026077,
+            "lng": 76.289511,
+            "position": 1,
+            "top": [
+              {
+                "name": "Meera Spa - Massage Centre Ernakulam",
+                "key": "self"
+              },
+              {
+                "name": "Chandini Raat Spa",
+                "key": "cid:10583930401999702515"
+              },
+              {
+                "name": "Bliss Cubicle Wellness Spa",
+                "key": "cid:11543608226497147313"
+              }
+            ]
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "lat": 10.026077,
+            "lng": 76.303194,
+            "position": 1,
+            "top": [
+              {
+                "name": "Meera Spa - Massage Centre Ernakulam",
+                "key": "self"
+              },
+              {
+                "name": "Iris Wellness Spa and Massage Center in Kochi",
+                "key": "cid:1602904455163525933"
+              },
+              {
+                "name": "Lotus Wellness Spa",
+                "key": "cid:17716488474529012324"
+              }
+            ]
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "lat": 10.026077,
+            "lng": 76.316877,
+            "position": 1,
+            "top": [
+              {
+                "name": "Meera Spa - Massage Centre Ernakulam",
+                "key": "self"
+              },
+              {
+                "name": "Rangeela Spa & Massage Center in Palarivattom",
+                "key": "cid:15140130953495222506"
+              },
+              {
+                "name": "Jameela Spa",
+                "key": "cid:13499898948197234294"
+              }
+            ]
+          },
+          {
+            "row": 1,
+            "col": 0,
+            "lat": 10.012603,
+            "lng": 76.289511,
+            "position": 1,
+            "top": [
+              {
+                "name": "Meera Spa - Massage Centre Ernakulam",
+                "key": "self"
+              },
+              {
+                "name": "Chandini Raat Spa",
+                "key": "cid:10583930401999702515"
+              },
+              {
+                "name": "Spatico Day Spa",
+                "key": "cid:1239564997393515636"
+              }
+            ]
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "lat": 10.012603,
+            "lng": 76.303194,
+            "position": 1,
+            "top": [
+              {
+                "name": "Meera Spa - Massage Centre Ernakulam",
+                "key": "self"
+              },
+              {
+                "name": "Ayushveda Spa- Ayurveda Massage centre",
+                "key": "cid:9080845686031153797"
+              },
+              {
+                "name": "Olive spa",
+                "key": "cid:17332588476553317523"
+              }
+            ]
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "lat": 10.012603,
+            "lng": 76.316877,
+            "position": 1,
+            "top": [
+              {
+                "name": "Meera Spa - Massage Centre Ernakulam",
+                "key": "self"
+              },
+              {
+                "name": "Rangeela Spa & Massage Center in Palarivattom",
+                "key": "cid:15140130953495222506"
+              },
+              {
+                "name": "Prana Wellness Spa",
+                "key": "cid:17562089341361500349"
+              }
+            ]
+          },
+          {
+            "row": 2,
+            "col": 0,
+            "lat": 9.999128,
+            "lng": 76.289511,
+            "position": 1,
+            "top": [
+              {
+                "name": "Meera Spa - Massage Centre Ernakulam",
+                "key": "self"
+              },
+              {
+                "name": "sol massage spa",
+                "key": "cid:9138241779424197349"
+              },
+              {
+                "name": "Bella Green Spa, Vyttila, Kochi",
+                "key": "cid:17874377672757082892"
+              }
+            ]
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "lat": 9.999128,
+            "lng": 76.303194,
+            "position": 1,
+            "top": [
+              {
+                "name": "Meera Spa - Massage Centre Ernakulam",
+                "key": "self"
+              },
+              {
+                "name": "Rangeela Spa & Massage Center in Palarivattom",
+                "key": "cid:15140130953495222506"
+              },
+              {
+                "name": "Jameela Spa",
+                "key": "cid:13499898948197234294"
+              }
+            ]
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "lat": 9.999128,
+            "lng": 76.316877,
+            "position": 1,
+            "top": [
+              {
+                "name": "Meera Spa - Massage Centre Ernakulam",
+                "key": "self"
+              },
+              {
+                "name": "Rangeela Spa & Massage Center in Palarivattom",
+                "key": "cid:15140130953495222506"
+              },
+              {
+                "name": "Jameela Spa",
+                "key": "cid:13499898948197234294"
+              }
+            ]
+          }
+        ],
+        "summary": {
+          "found": 9,
+          "inTop3": 9,
+          "averageRank": 1,
+          "total": 9
+        }
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Rangeela Spa & Massage Center in Palarivattom",
+        "cid": "15140130953495222506",
+        "placeId": "ChIJsdb07VENCDsR6pj65-KMHNI",
+        "rating": 4.6,
+        "reviews": 133,
+        "category": "Massage spa",
+        "domain": "rangeelaspa.in",
+        "distanceKm": 1.7,
+        "cellsInTop3": 4,
+        "keywords": [
+          "massage spa"
+        ]
+      },
+      {
+        "name": "Chandini Raat Spa",
+        "cid": "10583930401999702515",
+        "placeId": "ChIJ5VGq6cYNCDsR80mm4p-s4ZI",
+        "rating": 4.6,
+        "reviews": 150,
+        "category": "Massage spa",
+        "domain": "chandinispa.in",
+        "distanceKm": 4.2,
+        "cellsInTop3": 2,
+        "keywords": [
+          "massage spa"
+        ]
+      },
+      {
+        "name": "Jameela Spa",
+        "cid": "13499898948197234294",
+        "placeId": "ChIJjf0xirUNCDsRdjb3XpFGWbs",
+        "rating": 4.7,
+        "reviews": 44,
+        "category": "Massage spa",
+        "domain": "jameelaspapalarivattom.in",
+        "distanceKm": 1.7,
+        "cellsInTop3": 3,
+        "keywords": [
+          "massage spa"
+        ]
+      }
+    ],
+    "website": {
+      "url": "https://meeraspa.in/",
+      "finalUrl": "https://meeraspa.in/",
+      "reachable": true,
+      "https": true,
+      "status": 200,
+      "loadMs": 264,
+      "title": "Meera Massage Spa Ernakulam | Premium Spa & Wellness Center",
+      "description": "Experience relaxation and wellness at Meera Massage Spa Ernakulam. Professional therapists, luxury spa treatments, Thai massage, Swedish massage, Ayurvedic therapy, and more.",
+      "h1": "Meera Spa",
+      "mobileViewport": true,
+      "localSchema": true,
+      "phoneOnPage": true,
+      "mobileSpeed": null,
+      "error": null
+    },
+    "grid": {
+      "spacingKm": 1.5,
+      "size": 3,
+      "zoom": 13
+    }
+  },
+  "text": {
+    "headline": "Strong nearby visibility, with review count still limiting trust",
+    "findings": [
+      "You show 1st when people near your shop search “massage spa” on Google Maps, which helps local customers find you fast.",
+      "You have 372 Google reviews, while one place shown first has 2814 and another has 142; more reviews can help people trust you more quickly.",
+      "Your website opens securely and is set up for phones, so interested customers can learn about you easily after they find you.",
+      "You have 4.6★, which is a strong sign, but some nearby places also have 4.6★ or 4.7★, so reviews can still make a difference."
+    ],
+    "nextSteps": [
+      "Ask happy customers to leave a Google review.",
+      "Reply to new reviews in a warm, polite way.",
+      "Keep sharing fresh photos on Google Maps."
+    ],
+    "voiceScript": "നിങ്ങളുടെ സ്പായ്ക്ക് നല്ലൊരു കാര്യം ഉണ്ട്: അടുത്ത് നിന്ന് ആളുകൾ Google Maps-ൽ “massage spa” തിരയുമ്പോൾ നിങ്ങൾ ഒന്നാമതായി കാണുന്നു. ഇത് പുതിയ കസ്റ്റമേഴ്സ് നിങ്ങളെ വേഗത്തിൽ കണ്ടെത്താൻ സഹായിക്കും. പക്ഷേ റിവ്യൂസ്-ൽ നിങ്ങൾക്ക് മുന്നൂറ്റി എഴുപത്തിരണ്ട് മാത്രമാണ്; സമീപത്തെ ചില പ്ലേസുകൾ-ന് ഇതിലും കൂടുതൽ ഉണ്ട്, അതിനാൽ കൂടുതൽ വിശ്വാസം നേടാൻ റിവ്യൂസ് കൂട്ടുന്നത് നല്ലത്. നിങ്ങളുടെ വെബ്സൈറ്റ് secure ആയി തുറക്കുന്നതും mobile-ൽ നന്നായി കാണുന്നതും ഒരു പ്ലസ് ആണ്. വിവരങ്ങൾ PDF-ൽ ഉണ്ട്.",
+    "writtenBy": "model"
+  }
+}

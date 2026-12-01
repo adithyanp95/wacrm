@@ -1,0 +1,197 @@
+{
+  "keyword": "fridge repair",
+  "zoom": 13,
+  "provider": "serper",
+  "summary": {
+    "cells": 9,
+    "sameRank": 0,
+    "withinOne": 0,
+    "foundByOneOnly": 6,
+    "meanRankGap": null,
+    "meanTop3Overlap": 0.6,
+    "cellsWithAds": 0
+  },
+  "cells": [
+    {
+      "row": 0,
+      "col": 0,
+      "lat": 10.050841,
+      "lng": 76.318956,
+      "placesRank": 19,
+      "mapsRank": null,
+      "placesTop": [
+        "ChIJ2Vv2UzkNCDsRfyiK27PeQwU",
+        "ChIJA98WOMKgGSMRN38i_sz7poM",
+        "ChIJ2-0Rr1gNCDsRdoRpec3bXhs"
+      ],
+      "mapsTop": [
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+        "ChIJ2Vv2UzkNCDsRfyiK27PeQwU"
+      ],
+      "top3Overlap": 1,
+      "ads": []
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "lat": 10.050841,
+      "lng": 76.33264,
+      "placesRank": 12,
+      "mapsRank": null,
+      "placesTop": [
+        "ChIJA98WOMKgGSMRN38i_sz7poM",
+        "ChIJ2Vv2UzkNCDsRfyiK27PeQwU",
+        "ChIJH4l1O34LCDsRORrWgUD-_0c"
+      ],
+      "mapsTop": [
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJzSLx8dwNCDsR84bpDAMpvmw",
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0"
+      ],
+      "top3Overlap": 0,
+      "ads": []
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "lat": 10.050841,
+      "lng": 76.346324,
+      "placesRank": 15,
+      "mapsRank": null,
+      "placesTop": [
+        "ChIJH4l1O34LCDsRORrWgUD-_0c",
+        "ChIJ2Vv2UzkNCDsRfyiK27PeQwU",
+        "ChIJA98WOMKgGSMRN38i_sz7poM"
+      ],
+      "mapsTop": [
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+        "ChIJzSLx8dwNCDsR84bpDAMpvmw",
+        "ChIJMV-PelQNCDsR3n5tAsl58aU"
+      ],
+      "top3Overlap": 0,
+      "ads": []
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "lat": 10.037366,
+      "lng": 76.318956,
+      "placesRank": 14,
+      "mapsRank": null,
+      "placesTop": [
+        "ChIJ2-0Rr1gNCDsRdoRpec3bXhs",
+        "ChIJoRLniUENCDsRBkYJ1AfWC38",
+        "ChIJ4QsLTosNCDsR5TN6vQV1pJA"
+      ],
+      "mapsTop": [
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+        "ChIJ0_8RUZ7t-o8RtKLCFUDGyig"
+      ],
+      "top3Overlap": 0,
+      "ads": []
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "lat": 10.037366,
+      "lng": 76.33264,
+      "placesRank": 1,
+      "mapsRank": null,
+      "placesTop": [
+        "ChIJVUBJ3VQNCDsReCB7nVh_mmo",
+        "ChIJ2Vv2UzkNCDsRfyiK27PeQwU",
+        "ChIJbXosjPgNCDsRke3Q3qIACvo"
+      ],
+      "mapsTop": [
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+        "ChIJ2Vv2UzkNCDsRfyiK27PeQwU"
+      ],
+      "top3Overlap": 1,
+      "ads": []
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "lat": 10.037366,
+      "lng": 76.346324,
+      "placesRank": 15,
+      "mapsRank": null,
+      "placesTop": [
+        "ChIJH4l1O34LCDsRORrWgUD-_0c",
+        "ChIJ5fMX0HsNCDsReE3mCcLIAOM",
+        "ChIJ2Vv2UzkNCDsRfyiK27PeQwU"
+      ],
+      "mapsTop": [
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+        "ChIJ0_8RUZ7t-o8RtKLCFUDGyig"
+      ],
+      "top3Overlap": 0,
+      "ads": []
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "lat": 10.023891,
+      "lng": 76.318956,
+      "placesRank": null,
+      "mapsRank": null,
+      "placesTop": [
+        "ChIJoRLniUENCDsRBkYJ1AfWC38",
+        "ChIJ4QsLTosNCDsR5TN6vQV1pJA",
+        "ChIJzSLx8dwNCDsR84bpDAMpvmw"
+      ],
+      "mapsTop": [
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+        "ChIJ0_8RUZ7t-o8RtKLCFUDGyig"
+      ],
+      "top3Overlap": 0,
+      "ads": []
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "lat": 10.023891,
+      "lng": 76.33264,
+      "placesRank": null,
+      "mapsRank": null,
+      "placesTop": [
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJbXosjPgNCDsRke3Q3qIACvo",
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0"
+      ],
+      "mapsTop": [
+        "ChIJ0_8RUZ7t-o8RtKLCFUDGyig",
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0"
+      ],
+      "top3Overlap": 2,
+      "ads": []
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "lat": 10.023891,
+      "lng": 76.346324,
+      "placesRank": null,
+      "mapsRank": null,
+      "placesTop": [
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJ5fMX0HsNCDsReE3mCcLIAOM",
+        "ChIJbXosjPgNCDsRke3Q3qIACvo"
+      ],
+      "mapsTop": [
+        "ChIJ0_8RUZ7t-o8RtKLCFUDGyig",
+        "ChIJMV-PelQNCDsR3n5tAsl58aU",
+        "ChIJoUHHXv0NCDsRRO3l4Sc42So"
+      ],
+      "top3Overlap": 1,
+      "ads": []
+    }
+  ],
+  "cost": "27 Serper credits"
+}

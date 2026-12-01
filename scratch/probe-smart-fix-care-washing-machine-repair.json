@@ -1,0 +1,342 @@
+{
+  "input": {
+    "mapsLink": "https://maps.app.goo.gl/PfJC68iRMjNd83PU7",
+    "keywords": [
+      "washing machine repair"
+    ]
+  },
+  "resolvedMapsUrl": "https://www.google.com/maps/place/Smart+fix+care/@10.0373659,76.3326403,17z/data=!3m1!4b1!4m6!3m5!1s0x3b080d54dd494055:0x6a9a7f589d7b2078!8m2!3d10.0373659!4d76.3326403!16s%2Fg%2F11yjjnk1pf?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=33b90512-65cf-4da5-8425-17cdc4db3097",
+  "link": {
+    "name": "Smart fix care",
+    "lat": 10.0373659,
+    "lng": 76.3326403,
+    "exactPin": true,
+    "cid": "7681592133009743992",
+    "placeId": null
+  },
+  "matchedBy": "cid match",
+  "place": {
+    "id": "ChIJVUBJ3VQNCDsReCB7nVh_mmo",
+    "name": "Smart fix care",
+    "category": "Services",
+    "types": [
+      "supplier",
+      "manufacturer",
+      "store",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "address": "Koyikkalthazham Junction, 27/519 - B, Temple Road, Haritha Nagar, P.O, Thrikkakara, Kakkanad, Kochi, Keralam 682022",
+    "area": "P.O",
+    "lat": 10.0373659,
+    "lng": 76.3326403,
+    "rating": 4.9,
+    "reviews": 96,
+    "photos": 10,
+    "website": "http://www.smartfixcare.com/",
+    "phone": "097782 44565",
+    "hours": [
+      "Monday: Open 24 hours",
+      "Tuesday: Open 24 hours",
+      "Wednesday: Open 24 hours",
+      "Thursday: Open 24 hours",
+      "Friday: Open 24 hours",
+      "Saturday: Open 24 hours",
+      "Sunday: Open 24 hours"
+    ],
+    "status": "OPERATIONAL",
+    "description": null,
+    "mapsUri": "https://maps.google.com/?cid=7681592133009743992&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "latestReviews": [
+      {
+        "rating": 5,
+        "when": "a month ago",
+        "text": "Excellent Service from Smart Fix Car and Rakesh!\n\nI had an issue with the dryer function of my front-loading washing machine, and Smart Fix Car sent Rakesh to inspect and repair it. He quickly identified the problem and fixed it within just 10–15 minutes!\n\nThe charges were for the service and the re"
+      },
+      {
+        "rating": 5,
+        "when": "3 weeks ago",
+        "text": "Highly recommended! I called for a washing machine repair, and technician Subin provided exceptional  service. He arrived promptly and fixed the issue much faster than I expected. What I appreciated most was that he delivered exactly what he promised without any delays. His knowledge of the machine'"
+      },
+      {
+        "rating": 5,
+        "when": "3 months ago",
+        "text": "Akshay was fantastic. He was accommodating enough to come late in the evening and fixed the PCB and fuse on my fridge in less than 30 minutes. Truly exceptional service.\nHe went the extra mile!."
+      },
+      {
+        "rating": 5,
+        "when": "a month ago",
+        "text": "Our refrigerator, which had been in use for over five years, developed a technical issue. We found this service centre through Instagram and were impressed by their prompt response and professionalism. They scheduled an inspection and visited the very next morning. The following day, they returned w"
+      },
+      {
+        "rating": 5,
+        "when": "2 months ago",
+        "text": "Great service from Abhiram! He arrived right on time and did an excellent job fixing my washing machine. He was professional, efficient, and got the machine working perfectly again. I highly recommend him for any appliance repairs."
+      }
+    ]
+  },
+  "grid": {
+    "spacingKm": 1.5,
+    "size": 3,
+    "radiusM": 1000
+  },
+  "keywords": [
+    {
+      "keyword": "washing machine repair",
+      "cells": [
+        {
+          "row": 0,
+          "col": 0,
+          "lat": 10.050841,
+          "lng": 76.318956,
+          "rank": null,
+          "top": [
+            {
+              "id": "ChIJbXosjPgNCDsRke3Q3qIACvo",
+              "name": "Washing Machine Repair Kochi | Kerala Repair"
+            },
+            {
+              "id": "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+              "name": "Washing machine repair kochi | Tech Repair"
+            },
+            {
+              "id": "ChIJ2Vv2UzkNCDsRfyiK27PeQwU",
+              "name": "A Square Home Appliance Services Kochi | AC & Washing Machine Services Kochi"
+            }
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "lat": 10.050841,
+          "lng": 76.33264,
+          "rank": 19,
+          "top": [
+            {
+              "id": "ChIJ2Vv2UzkNCDsRfyiK27PeQwU",
+              "name": "A Square Home Appliance Services Kochi | AC & Washing Machine Services Kochi"
+            },
+            {
+              "id": "ChIJA98WOMKgGSMRN38i_sz7poM",
+              "name": "24x7 Appliance Care"
+            },
+            {
+              "id": "ChIJbXosjPgNCDsRke3Q3qIACvo",
+              "name": "Washing Machine Repair Kochi | Kerala Repair"
+            }
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "lat": 10.050841,
+          "lng": 76.346324,
+          "rank": null,
+          "top": [
+            {
+              "id": "ChIJbXosjPgNCDsRke3Q3qIACvo",
+              "name": "Washing Machine Repair Kochi | Kerala Repair"
+            },
+            {
+              "id": "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+              "name": "Washing machine repair kochi | Tech Repair"
+            },
+            {
+              "id": "ChIJ2Vv2UzkNCDsRfyiK27PeQwU",
+              "name": "A Square Home Appliance Services Kochi | AC & Washing Machine Services Kochi"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 0,
+          "lat": 10.037366,
+          "lng": 76.318956,
+          "rank": null,
+          "top": [
+            {
+              "id": "ChIJbXosjPgNCDsRke3Q3qIACvo",
+              "name": "Washing Machine Repair Kochi | Kerala Repair"
+            },
+            {
+              "id": "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+              "name": "Washing machine repair kochi | Tech Repair"
+            },
+            {
+              "id": "ChIJ2-0Rr1gNCDsRdoRpec3bXhs",
+              "name": "TECHNICAL GURUJI SERVICE"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "lat": 10.037366,
+          "lng": 76.33264,
+          "rank": 5,
+          "top": [
+            {
+              "id": "ChIJbXosjPgNCDsRke3Q3qIACvo",
+              "name": "Washing Machine Repair Kochi | Kerala Repair"
+            },
+            {
+              "id": "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+              "name": "Washing machine repair kochi | Tech Repair"
+            },
+            {
+              "id": "ChIJ2Vv2UzkNCDsRfyiK27PeQwU",
+              "name": "A Square Home Appliance Services Kochi | AC & Washing Machine Services Kochi"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "lat": 10.037366,
+          "lng": 76.346324,
+          "rank": 17,
+          "top": [
+            {
+              "id": "ChIJbXosjPgNCDsRke3Q3qIACvo",
+              "name": "Washing Machine Repair Kochi | Kerala Repair"
+            },
+            {
+              "id": "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+              "name": "Washing machine repair kochi | Tech Repair"
+            },
+            {
+              "id": "ChIJ2Vv2UzkNCDsRfyiK27PeQwU",
+              "name": "A Square Home Appliance Services Kochi | AC & Washing Machine Services Kochi"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 0,
+          "lat": 10.023891,
+          "lng": 76.318956,
+          "rank": null,
+          "top": [
+            {
+              "id": "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+              "name": "Washing machine repair kochi | Tech Repair"
+            },
+            {
+              "id": "ChIJbXosjPgNCDsRke3Q3qIACvo",
+              "name": "Washing Machine Repair Kochi | Kerala Repair"
+            },
+            {
+              "id": "ChIJy4kJlYANCDsRqWdJw3FcmOY",
+              "name": "Fixsora Service Center"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "lat": 10.023891,
+          "lng": 76.33264,
+          "rank": null,
+          "top": [
+            {
+              "id": "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+              "name": "Washing machine repair kochi | Tech Repair"
+            },
+            {
+              "id": "ChIJbXosjPgNCDsRke3Q3qIACvo",
+              "name": "Washing Machine Repair Kochi | Kerala Repair"
+            },
+            {
+              "id": "ChIJy4kJlYANCDsRqWdJw3FcmOY",
+              "name": "Fixsora Service Center"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "lat": 10.023891,
+          "lng": 76.346324,
+          "rank": null,
+          "top": [
+            {
+              "id": "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+              "name": "Washing machine repair kochi | Tech Repair"
+            },
+            {
+              "id": "ChIJbXosjPgNCDsRke3Q3qIACvo",
+              "name": "Washing Machine Repair Kochi | Kerala Repair"
+            },
+            {
+              "id": "ChIJ5fMX0HsNCDsReE3mCcLIAOM",
+              "name": "Cangen Tech"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "found": 3,
+        "inTop3": 0,
+        "averageRank": 13.7,
+        "total": 9
+      }
+    }
+  ],
+  "competitors": [
+    {
+      "id": "ChIJbXosjPgNCDsRke3Q3qIACvo",
+      "name": "Washing Machine Repair Kochi | Kerala Repair",
+      "category": "Services",
+      "rating": 4.9,
+      "reviews": 176,
+      "photos": 10,
+      "website": null,
+      "mapsUri": "https://maps.google.com/?cid=18017213958772026769&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "distanceKm": 1.1,
+      "keywords": [
+        "washing machine repair"
+      ]
+    },
+    {
+      "id": "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+      "name": "Washing machine repair kochi | Tech Repair",
+      "category": "Services",
+      "rating": 4.9,
+      "reviews": 592,
+      "photos": 10,
+      "website": "https://www.techrepair.co.in/",
+      "mapsUri": "https://maps.google.com/?cid=9023068957303364489&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "distanceKm": 2.7,
+      "keywords": [
+        "washing machine repair"
+      ]
+    },
+    {
+      "id": "ChIJ2Vv2UzkNCDsRfyiK27PeQwU",
+      "name": "A Square Home Appliance Services Kochi | AC & Washing Machine Services Kochi",
+      "category": "Services",
+      "rating": 4.8,
+      "reviews": 72,
+      "photos": 10,
+      "website": "https://callnconnect.com/listing/a-square-home-appliance-services-kochi-ac-services-kochi-washing-machine-services-kochi/",
+      "mapsUri": "https://maps.google.com/?cid=379391657693030527&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "distanceKm": 1,
+      "keywords": [
+        "washing machine repair"
+      ]
+    }
+  ],
+  "cost": {
+    "calls": {
+      "search:pro": 1,
+      "details:atmosphere": 1,
+      "search:ids": 9,
+      "details:enterprise": 3,
+      "details:pro": 4
+    },
+    "estimateUsd": 0.185
+  },
+  "warnings": [],
+  "tookMs": 3970
+}

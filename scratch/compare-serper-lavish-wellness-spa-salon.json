@@ -1,0 +1,197 @@
+{
+  "keyword": "massage spa",
+  "zoom": 13,
+  "provider": "serper",
+  "summary": {
+    "cells": 9,
+    "sameRank": 0,
+    "withinOne": 2,
+    "foundByOneOnly": 3,
+    "meanRankGap": 4.7,
+    "meanTop3Overlap": 1.1,
+    "cellsWithAds": 0
+  },
+  "cells": [
+    {
+      "row": 0,
+      "col": 0,
+      "lat": 11.281742,
+      "lng": 75.764919,
+      "placesRank": 6,
+      "mapsRank": 7,
+      "placesTop": [
+        "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+        "ChIJjcTKG4BfpjsR5oM3CNE9R38",
+        "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo"
+      ],
+      "mapsTop": [
+        "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+        "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+        "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo"
+      ],
+      "top3Overlap": 2,
+      "ads": []
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "lat": 11.281742,
+      "lng": 75.778658,
+      "placesRank": 5,
+      "mapsRank": 9,
+      "placesTop": [
+        "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+        "ChIJjcTKG4BfpjsR5oM3CNE9R38",
+        "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo"
+      ],
+      "mapsTop": [
+        "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+        "ChIJAbB2RgNfpjsRt_f_8ngbpco",
+        "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0"
+      ],
+      "top3Overlap": 1,
+      "ads": []
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "lat": 11.281742,
+      "lng": 75.792398,
+      "placesRank": 8,
+      "mapsRank": 9,
+      "placesTop": [
+        "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+        "ChIJjcTKG4BfpjsR5oM3CNE9R38",
+        "ChIJ34DUGgBZpjsR8WhNXnxIr0Q"
+      ],
+      "mapsTop": [
+        "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+        "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+        "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo"
+      ],
+      "top3Overlap": 1,
+      "ads": []
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "lat": 11.268267,
+      "lng": 75.764919,
+      "placesRank": 4,
+      "mapsRank": 8,
+      "placesTop": [
+        "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+        "ChIJjcTKG4BfpjsR5oM3CNE9R38",
+        "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo"
+      ],
+      "mapsTop": [
+        "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+        "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+        "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo"
+      ],
+      "top3Overlap": 2,
+      "ads": []
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "lat": 11.268267,
+      "lng": 75.778658,
+      "placesRank": 2,
+      "mapsRank": 11,
+      "placesTop": [
+        "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+        "ChIJI78NfNBZpjsRFUJBhVOC2IQ",
+        "ChIJrckGG0xfpjsROj9lEp9bkWk"
+      ],
+      "mapsTop": [
+        "ChIJAbB2RgNfpjsRt_f_8ngbpco",
+        "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+        "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0"
+      ],
+      "top3Overlap": 1,
+      "ads": []
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "lat": 11.268267,
+      "lng": 75.792398,
+      "placesRank": 7,
+      "mapsRank": null,
+      "placesTop": [
+        "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+        "ChIJ34DUGgBZpjsR8WhNXnxIr0Q",
+        "ChIJjcTKG4BfpjsR5oM3CNE9R38"
+      ],
+      "mapsTop": [
+        "ChIJAbB2RgNfpjsRt_f_8ngbpco",
+        "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+        "ChIJJ8aGtEBZpjsRho-ig6KzySo"
+      ],
+      "top3Overlap": 1,
+      "ads": []
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "lat": 11.254793,
+      "lng": 75.764919,
+      "placesRank": 4,
+      "mapsRank": 13,
+      "placesTop": [
+        "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+        "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo",
+        "ChIJ34DUGgBZpjsR8WhNXnxIr0Q"
+      ],
+      "mapsTop": [
+        "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+        "ChIJAbB2RgNfpjsRt_f_8ngbpco",
+        "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0"
+      ],
+      "top3Overlap": 1,
+      "ads": []
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "lat": 11.254793,
+      "lng": 75.778658,
+      "placesRank": 8,
+      "mapsRank": null,
+      "placesTop": [
+        "ChIJnwUOnMpZpjsRcqH_IcpPFo0",
+        "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+        "ChIJ4WJjw1dZpjsRffJgIUvUWxg"
+      ],
+      "mapsTop": [
+        "ChIJAbB2RgNfpjsRt_f_8ngbpco",
+        "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+        "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0"
+      ],
+      "top3Overlap": 1,
+      "ads": []
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "lat": 11.254793,
+      "lng": 75.792398,
+      "placesRank": 15,
+      "mapsRank": null,
+      "placesTop": [
+        "ChIJnwUOnMpZpjsRcqH_IcpPFo0",
+        "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+        "ChIJ4WJjw1dZpjsRffJgIUvUWxg"
+      ],
+      "mapsTop": [
+        "ChIJAbB2RgNfpjsRt_f_8ngbpco",
+        "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+        "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo"
+      ],
+      "top3Overlap": 0,
+      "ads": []
+    }
+  ],
+  "cost": "27 Serper credits"
+}

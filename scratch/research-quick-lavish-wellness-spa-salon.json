@@ -1,0 +1,108 @@
+{
+  "research": {
+    "depth": "quick",
+    "at": "2026-12-01T09:15:24.389Z",
+    "input": {
+      "mapsLink": "https://share.google/wdjUVONRNin8KoE0K",
+      "website": null,
+      "name": null,
+      "businessType": null
+    },
+    "business": {
+      "placeId": "ChIJI78NfNBZpjsRFUJBhVOC2IQ",
+      "cid": "9572544303205532181",
+      "name": "Lavish Wellness Spa & Salon",
+      "category": "Massage spa",
+      "types": [
+        "massage_spa",
+        "spa",
+        "massage",
+        "service",
+        "point_of_interest",
+        "establishment"
+      ],
+      "area": "Nadakkave",
+      "address": "Neeloth Plaza, Holy Cross IMT Road, 2nd Floor, Wayanad Rd, opp. Malayala Manorama, East Nadakkave, Nadakkave, Kozhikode, Keralam 673006",
+      "lat": 11.2682673,
+      "lng": 75.7786584,
+      "rating": 4.6,
+      "reviews": 58,
+      "photos": 10,
+      "website": "http://www.lavishspacalicut.in/",
+      "phone": "080860 48300",
+      "hoursSet": true,
+      "status": "OPERATIONAL",
+      "mapsUri": "https://maps.google.com/?cid=9572544303205532181&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "newestReviewDays": 32
+    },
+    "match": {
+      "sure": true,
+      "how": "first search result (unverified)"
+    },
+    "keyword": "massage spa",
+    "position": 9,
+    "resultsCount": 20,
+    "top3": [
+      {
+        "name": "Reva Wellness Spa In Calicut",
+        "cid": "14602107573105588151",
+        "placeId": "ChIJAbB2RgNfpjsRt_f_8ngbpco",
+        "rating": 4,
+        "reviews": 42,
+        "category": "Massage spa",
+        "domain": "revawellnessspakozhikode.co.in",
+        "distanceKm": 2.8
+      },
+      {
+        "name": "Beauty Spot Wellness Spa",
+        "cid": "3083192930486357894",
+        "placeId": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+        "rating": 4.5,
+        "reviews": 229,
+        "category": "Spa",
+        "domain": "beautyspotwellnesscalicut.in",
+        "distanceKm": 3.8
+      },
+      {
+        "name": "Beach Wellness Spa",
+        "cid": "3985724003700466112",
+        "placeId": "ChIJV2YmUhFZpjsRwGFQNd0iUDc",
+        "rating": 4.8,
+        "reviews": 88,
+        "category": "Spa",
+        "domain": null,
+        "distanceKm": 3.3
+      }
+    ],
+    "gaps": [
+      {
+        "key": "not_top3",
+        "text": "When people near you search \"massage spa\" on Google Maps, you show 9th. The first 3 are Reva Wellness Spa In Calicut, Beauty Spot Wellness Spa, Beach Wellness Spa."
+      },
+      {
+        "key": "fewer_reviews",
+        "text": "You have 58 Google reviews; the places shown first have 42, 229, 88."
+      }
+    ],
+    "strengths": [],
+    "credits": 3,
+    "placesUsd": 0.057,
+    "warnings": [
+      "The link has only a name (no map pin), so the first Google result was used; check the name and address below."
+    ],
+    "tookMs": 2740
+  },
+  "text": {
+    "headline": "Lavish Wellness Spa & Salon shows 9th for \"massage spa\" near you",
+    "findings": [
+      "When people near you search \"massage spa\" on Google Maps, you show 9th. The first 3 are Reva Wellness Spa In Calicut, Beauty Spot Wellness Spa, Beach Wellness Spa.",
+      "You have 58 Google reviews; the places shown first have 42, 229, 88."
+    ],
+    "nextSteps": [
+      "Work on your Google profile and local reviews to move into the first 3.",
+      "Ask every happy customer for a Google review, a few every week."
+    ],
+    "voiceScript": null,
+    "writtenBy": "template"
+  }
+}

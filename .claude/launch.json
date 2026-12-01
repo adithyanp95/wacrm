@@ -1,0 +1,30 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "crm-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
+      "port": 3000
+    },
+    {
+      "name": "stub-crm",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "C:/Users/padit/AppData/Local/Temp/claude/8aa54139a690d113/96da807f-6482-4637-bbce-434d521e32bb/scratchpad/stub-crm.mjs"
+      ],
+      "port": 3999
+    },
+    {
+      "name": "agent-preview",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "C:/Users/padit/AppData/Local/Temp/claude/8aa54139a690d113/96da807f-6482-4637-bbce-434d521e32bb/scratchpad/run-agent-preview.mjs"
+      ],
+      "port": 3002
+    }
+  ]
+}

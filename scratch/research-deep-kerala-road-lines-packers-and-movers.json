@@ -1,0 +1,372 @@
+{
+  "research": {
+    "depth": "deep",
+    "at": "2026-12-01T09:15:49.466Z",
+    "input": {
+      "mapsLink": "https://maps.app.goo.gl/Kg7t6sD6c3gTnZ1g7",
+      "website": null,
+      "name": null,
+      "businessType": null
+    },
+    "business": {
+      "placeId": "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+      "cid": "7066620758012600308",
+      "name": "Kerala Road Lines Packers And Movers",
+      "category": "Moving service",
+      "types": [
+        "moving_company",
+        "manufacturer",
+        "transportation_service",
+        "point_of_interest",
+        "service",
+        "establishment"
+      ],
+      "area": "Thalakulathur",
+      "address": "Ground floor 3/1837 B T T S Building Andy Road Elathur, Thalakulathur, Kozhikode, Keralam 673303",
+      "lat": 11.3203958,
+      "lng": 75.7574911,
+      "rating": 4.9,
+      "reviews": 153,
+      "photos": 10,
+      "website": "https://keralaroadlines.com/",
+      "phone": "085928 17878",
+      "hoursSet": true,
+      "status": "OPERATIONAL",
+      "mapsUri": "https://maps.google.com/?cid=7066620758012600308&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "newestReviewDays": 42
+    },
+    "match": {
+      "sure": true,
+      "how": "cid match"
+    },
+    "keyword": "moving service",
+    "position": 3,
+    "resultsCount": 20,
+    "top3": [
+      {
+        "name": "Easy Load",
+        "cid": "1006623902046563165",
+        "placeId": "ChIJYcy9-FBbpjsRXSvnBxs_-A0",
+        "rating": 4.7,
+        "reviews": 66,
+        "category": "Moving and storage service",
+        "domain": null,
+        "distanceKm": 12.4
+      },
+      {
+        "name": "Quick movers",
+        "cid": "9337154396832634735",
+        "placeId": "ChIJ98ZHWiNbpjsRb5cvHHQ8lIE",
+        "rating": 4.8,
+        "reviews": 30,
+        "category": "Packaging company",
+        "domain": "instagram.com",
+        "distanceKm": 11.8
+      },
+      {
+        "name": "Kerala Road Lines Packers And Movers",
+        "cid": "7066620758012600308",
+        "placeId": "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+        "rating": 4.9,
+        "reviews": 153,
+        "category": "Mover",
+        "domain": "keralaroadlines.com",
+        "distanceKm": 0
+      }
+    ],
+    "gaps": [],
+    "strengths": [
+      "You show 3rd when people right near you search \"moving service\" on Google Maps.",
+      "You have more Google reviews (153) than the places shown first.",
+      "Your rating (4.9) is as good as or better than the places shown first.",
+      "Your website opens securely and is set up for phones."
+    ],
+    "credits": 27,
+    "placesUsd": 0.057,
+    "warnings": [],
+    "tookMs": 9464,
+    "keywords": [
+      {
+        "keyword": "moving service",
+        "cells": [
+          {
+            "row": 0,
+            "col": 0,
+            "lat": 11.33387,
+            "lng": 75.743749,
+            "position": 2,
+            "top": [
+              {
+                "name": "asr alpaha kozhikode",
+                "key": "cid:5603553429552227378"
+              },
+              {
+                "name": "Kerala Road Lines Packers And Movers",
+                "key": "self"
+              },
+              {
+                "name": "DTDC",
+                "key": "cid:11271637127080138063"
+              }
+            ]
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "lat": 11.33387,
+            "lng": 75.757491,
+            "position": 2,
+            "top": [
+              {
+                "name": "asr alpaha kozhikode",
+                "key": "cid:5603553429552227378"
+              },
+              {
+                "name": "Kerala Road Lines Packers And Movers",
+                "key": "self"
+              },
+              {
+                "name": "DTDC",
+                "key": "cid:11271637127080138063"
+              }
+            ]
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "lat": 11.33387,
+            "lng": 75.771233,
+            "position": 2,
+            "top": [
+              {
+                "name": "asr alpaha kozhikode",
+                "key": "cid:5603553429552227378"
+              },
+              {
+                "name": "Kerala Road Lines Packers And Movers",
+                "key": "self"
+              },
+              {
+                "name": "DTDC",
+                "key": "cid:11271637127080138063"
+              }
+            ]
+          },
+          {
+            "row": 1,
+            "col": 0,
+            "lat": 11.320396,
+            "lng": 75.743749,
+            "position": 4,
+            "top": [
+              {
+                "name": "Easy Load",
+                "key": "cid:1006623902046563165"
+              },
+              {
+                "name": "Quick movers",
+                "key": "cid:9337154396832634735"
+              },
+              {
+                "name": "asr alpaha kozhikode",
+                "key": "cid:5603553429552227378"
+              }
+            ]
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "lat": 11.320396,
+            "lng": 75.757491,
+            "position": 3,
+            "top": [
+              {
+                "name": "Easy Load",
+                "key": "cid:1006623902046563165"
+              },
+              {
+                "name": "Quick movers",
+                "key": "cid:9337154396832634735"
+              },
+              {
+                "name": "Kerala Road Lines Packers And Movers",
+                "key": "self"
+              }
+            ]
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "lat": 11.320396,
+            "lng": 75.771233,
+            "position": 4,
+            "top": [
+              {
+                "name": "Easy Load",
+                "key": "cid:1006623902046563165"
+              },
+              {
+                "name": "Quick movers",
+                "key": "cid:9337154396832634735"
+              },
+              {
+                "name": "asr alpaha kozhikode",
+                "key": "cid:5603553429552227378"
+              }
+            ]
+          },
+          {
+            "row": 2,
+            "col": 0,
+            "lat": 11.306921,
+            "lng": 75.743749,
+            "position": 1,
+            "top": [
+              {
+                "name": "Kerala Road Lines Packers And Movers",
+                "key": "self"
+              },
+              {
+                "name": "KPM Packers & Movers",
+                "key": "cid:9692323439672946103"
+              },
+              {
+                "name": "Quick movers",
+                "key": "cid:9337154396832634735"
+              }
+            ]
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "lat": 11.306921,
+            "lng": 75.757491,
+            "position": 8,
+            "top": [
+              {
+                "name": "Easy Load",
+                "key": "cid:1006623902046563165"
+              },
+              {
+                "name": "Quick movers",
+                "key": "cid:9337154396832634735"
+              },
+              {
+                "name": "Packmen Packers & Movers",
+                "key": "cid:14189922008624357992"
+              }
+            ]
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "lat": 11.306921,
+            "lng": 75.771233,
+            "position": 1,
+            "top": [
+              {
+                "name": "Kerala Road Lines Packers And Movers",
+                "key": "self"
+              },
+              {
+                "name": "Packmen Packers & Movers",
+                "key": "cid:14189922008624357992"
+              },
+              {
+                "name": "Quick movers",
+                "key": "cid:9337154396832634735"
+              }
+            ]
+          }
+        ],
+        "summary": {
+          "found": 9,
+          "inTop3": 6,
+          "averageRank": 3,
+          "total": 9
+        }
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Easy Load",
+        "cid": "1006623902046563165",
+        "placeId": "ChIJYcy9-FBbpjsRXSvnBxs_-A0",
+        "rating": 4.7,
+        "reviews": 66,
+        "category": "Moving and storage service",
+        "domain": null,
+        "distanceKm": 12.4,
+        "cellsInTop3": 4,
+        "keywords": [
+          "moving service"
+        ]
+      },
+      {
+        "name": "asr alpaha kozhikode",
+        "cid": "5603553429552227378",
+        "placeId": "ChIJo4JIXwBdpjsRMuRhwCfSw00",
+        "rating": 4.9,
+        "reviews": 44,
+        "category": "Transportation service",
+        "domain": null,
+        "distanceKm": 9.7,
+        "cellsInTop3": 5,
+        "keywords": [
+          "moving service"
+        ]
+      },
+      {
+        "name": "Quick movers",
+        "cid": "9337154396832634735",
+        "placeId": "ChIJ98ZHWiNbpjsRb5cvHHQ8lIE",
+        "rating": 4.8,
+        "reviews": 30,
+        "category": "Packaging company",
+        "domain": "instagram.com",
+        "distanceKm": 11.8,
+        "cellsInTop3": 6,
+        "keywords": [
+          "moving service"
+        ]
+      }
+    ],
+    "website": {
+      "url": "https://keralaroadlines.com/",
+      "finalUrl": "https://keralaroadlines.com/",
+      "reachable": true,
+      "https": true,
+      "status": 200,
+      "loadMs": 320,
+      "title": "Kerala Road Lines Packers and Movers in Kerala 8592817878",
+      "description": "Kerala Road Lines – packers and movers in Kerala for home, office, car and bike shifting. Packing, loading, transport and unloading by our own team.",
+      "h1": "Why Choose Kerala Road Lines Packers and Movers in Kerala?",
+      "mobileViewport": true,
+      "localSchema": true,
+      "phoneOnPage": true,
+      "mobileSpeed": null,
+      "error": null
+    },
+    "grid": {
+      "spacingKm": 1.5,
+      "size": 3,
+      "zoom": 13
+    }
+  },
+  "text": {
+    "headline": "Strong reviews, but 2 places appear above you near your shop",
+    "findings": [
+      "You show 3rd when people near your shop search for \"moving service\" on Google Maps, so nearby customers can still find you. Being in the top 3 helps people notice you faster.",
+      "You have 153 reviews, which is more than the places shown first. More reviews can build trust when people are choosing who to call.",
+      "Your rating is 4.9, which is as good as or better than the places shown first. A strong rating helps reassure customers that your service is reliable.",
+      "You also have a website, which gives people another way to check your business before contacting you."
+    ],
+    "nextSteps": [
+      "Ask 5 recent customers for honest Google reviews.",
+      "Add fresh photos of your team and vehicles.",
+      "Share your website link on WhatsApp and in messages."
+    ],
+    "voiceScript": "നിങ്ങളുടെ ബിസിനസ് Google Maps-ൽ അടുത്ത് തിരയുമ്പോൾ മൂന്നാമതായി കാണുന്നു, അതായത് സമീപത്തുള്ള ആളുകൾക്ക് നിങ്ങളെ കണ്ടെത്താൻ കഴിയുന്നു. കൂടാതെ നിങ്ങള്‍ക്കു നൂറമ്പത്തിമൂന്ന് reviews ഉണ്ട്, കാണുന്ന ആദ്യ സ്ഥലങ്ങളേക്കാള്‍ കൂടുതലാണ്. നിങ്ങളുടെ rating നാലു പോയിന്റ് ഒമ്പതാണ്, അതും വളരെ നല്ലതാണ്. കൂടുതല്‍ reviews വാങ്ങാനും പുതിയ photos ഇടാനും നോക്കാം. വിശദാംശങ്ങൾ PDF-ൽ ഉണ്ട്.",
+    "writtenBy": "model"
+  }
+}

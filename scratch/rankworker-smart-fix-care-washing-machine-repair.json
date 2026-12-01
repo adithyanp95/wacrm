@@ -1,0 +1,1986 @@
+{
+  "keyword": "washing machine repair",
+  "zoom": 13,
+  "provider": "rank-worker",
+  "device": "desktop",
+  "status": "ok",
+  "target": {
+    "cid": "7681592133009743992",
+    "name": "Smart fix care",
+    "placeId": null
+  },
+  "grid": {
+    "lat": 10.0373659,
+    "lng": 76.3326403,
+    "size": 3,
+    "spacingKm": 1.5
+  },
+  "startedAt": "2026-12-01T07:45:52.555Z",
+  "finishedAt": "2026-12-01T07:51:34.960Z",
+  "durationS": 342,
+  "searches": 9,
+  "summary": {
+    "found": 0,
+    "inTop3": 0,
+    "averageRank": null,
+    "total": 9,
+    "parseErrors": 0,
+    "blocked": 0,
+    "skipped": 0
+  },
+  "cells": [
+    {
+      "row": 0,
+      "col": 0,
+      "lat": 10.050841,
+      "lng": 76.318956,
+      "status": "ok",
+      "mapsRank": null,
+      "mapsTop": [
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+        "ChIJbXosjPgNCDsRke3Q3qIACvo",
+        "ChIJ2Vv2UzkNCDsRfyiK27PeQwU"
+      ],
+      "ads": [],
+      "listings": [
+        {
+          "name": "Washing machine repair kochi | Tech Repair",
+          "cid": "9023068957303364489",
+          "placeId": "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+          "href": "https://www.google.com/maps/place/Washing+machine+repair+kochi+%7C+Tech+Repair/data=!4m7!3m6!1s0x3b080defc9798a71:0x7d3861690febdb89!8m2!3d10.0144668!4d76.3258108!16s%2Fg%2F11zk3n0s5x!19sChIJcYp5ye8NCDsRidvrD2lhOH0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 592,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Washing Machine Repair Kochi | Kerala Repair",
+          "cid": "18017213958772026769",
+          "placeId": "ChIJbXosjPgNCDsRke3Q3qIACvo",
+          "href": "https://www.google.com/maps/place/Washing+Machine+Repair+Kochi+%7C+Kerala+Repair/data=!4m7!3m6!1s0x3b080df88c2c7a6d:0xfa0a00a2ded0ed91!8m2!3d10.0275975!4d76.3307746!16s%2Fg%2F11y9_zkrpz!19sChIJbXosjPgNCDsRke3Q3qIACvo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "A Square Home Appliance Services Kochi | AC & Washing Machine Services Kochi",
+          "cid": "379391657693030527",
+          "placeId": "ChIJ2Vv2UzkNCDsRfyiK27PeQwU",
+          "href": "https://www.google.com/maps/place/A+Square+Home+Appliance+Services+Kochi+%7C+AC+%26+Washing+Machine+Services+Kochi/data=!4m7!3m6!1s0x3b080d3953f65bd9:0x543deb3db8a287f!8m2!3d10.046753!4d76.3334924!16s%2Fg%2F11vdg79t_p!19sChIJ2Vv2UzkNCDsRfyiK27PeQwU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "ELECTROCARE",
+          "cid": "7610114376774809874",
+          "placeId": "ChIJg1sA388NCDsREnnBn7SOnGk",
+          "href": "https://www.google.com/maps/place/ELECTROCARE/data=!4m7!3m6!1s0x3b080dcfdf005b83:0x699c8eb49fc17912!8m2!3d10.0052144!4d76.2819443!16s%2Fg%2F11r6zpqw1n!19sChIJg1sA388NCDsREnnBn7SOnGk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 252,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "Danjo Repair",
+          "cid": "7835745494749513459",
+          "placeId": "ChIJzSLx8dwNCDsR84bpDAMpvmw",
+          "href": "https://www.google.com/maps/place/Danjo+Repair/data=!4m7!3m6!1s0x3b080ddcf1f122cd:0x6cbe29030ce986f3!8m2!3d10.0215411!4d76.3293252!16s%2Fg%2F11s9cck92l!19sChIJzSLx8dwNCDsR84bpDAMpvmw?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": 135,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "My Fix AC, TV, Fridge, Washing Machine Repair Solutions",
+          "cid": "3087560763484007748",
+          "placeId": "ChIJoUHHXv0NCDsRRO3l4Sc42So",
+          "href": "https://www.google.com/maps/place/My+Fix+AC,+TV,+Fridge,+Washing+Machine+Repair+Solutions/data=!4m7!3m6!1s0x3b080dfd5ec741a1:0x2ad93827e1e5ed44!8m2!3d9.9984028!4d76.2897657!16s%2Fg%2F11mkpdtwy6!19sChIJoUHHXv0NCDsRRO3l4Sc42So?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "Appliance Kerala",
+          "cid": "2939379685357953716",
+          "placeId": "ChIJ0_8RUZ7t-o8RtKLCFUDGyig",
+          "href": "https://www.google.com/maps/place/Appliance+Kerala/data=!4m7!3m6!1s0x8ffaed9e5111ffd3:0x28cac64015c2a2b4!8m2!3d9.9819403!4d76.3266519!16s%2Fg%2F11yjmmmz90!19sChIJ0_8RUZ7t-o8RtKLCFUDGyig?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "Apex Fixcare",
+          "cid": "8077032374300566707",
+          "placeId": "ChIJTVt_RgQNCDsRs-SDhSZiF3A",
+          "href": "https://www.google.com/maps/place/Apex+Fixcare/data=!4m7!3m6!1s0x3b080d04467f5b4d:0x701762268583e4b3!8m2!3d9.9861064!4d76.315719!16s%2Fg%2F11nvy3v8tc!19sChIJTVt_RgQNCDsRs-SDhSZiF3A?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": 68,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Home Tech World",
+          "cid": "8094195691078815289",
+          "placeId": "ChIJS74Ity8PCDsROQ5AnRhcVHA",
+          "href": "https://www.google.com/maps/place/Home+Tech+World/data=!4m7!3m6!1s0x3b080f2fb708be4b:0x70545c189d400e39!8m2!3d9.988695!4d76.2854511!16s%2Fg%2F11pxs3cw14!19sChIJS74Ity8PCDsROQ5AnRhcVHA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "Smart Home Repair",
+          "cid": "11957472389881495262",
+          "placeId": "ChIJMV-PelQNCDsR3n5tAsl58aU",
+          "href": "https://www.google.com/maps/place/Smart+Home+Repair/data=!4m7!3m6!1s0x3b080d547a8f5f31:0xa5f179c9026d7ede!8m2!3d10.0163748!4d76.3393431!16s%2Fg%2F11nvly1khk!19sChIJMV-PelQNCDsR3n5tAsl58aU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 52,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "Eminent Repairs",
+          "cid": "1571523054539213544",
+          "placeId": "ChIJbVLtFCMNCDsR6IolTuQrzxU",
+          "href": "https://www.google.com/maps/place/Eminent+Repairs/data=!4m7!3m6!1s0x3b080d2314ed526d:0x15cf2be44e258ae8!8m2!3d10.0149087!4d76.3226779!16s%2Fg%2F11yt0kqcmd!19sChIJbVLtFCMNCDsR6IolTuQrzxU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 68,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Global repairer",
+          "cid": "4671002358403839322",
+          "placeId": "ChIJ_1P5x2gNCDsRWjWsneW70kA",
+          "href": "https://www.google.com/maps/place/Global+repairer/data=!4m7!3m6!1s0x3b080d68c7f953ff:0x40d2bbe59dac355a!8m2!3d10.0042259!4d76.2797075!16s%2Fg%2F1ptz38t1p!19sChIJ_1P5x2gNCDsRWjWsneW70kA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": null,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "SR Electronics Washing Machine & Oven Repair",
+          "cid": "1127757315560162951",
+          "placeId": "ChIJhV51txYNCDsRh8bPqk2Zpg8",
+          "href": "https://www.google.com/maps/place/SR+Electronics+Washing+Machine+%26+Oven+Repair/data=!4m7!3m6!1s0x3b080d16b7755e85:0xfa6994daacfc687!8m2!3d10.0009074!4d76.3012592!16s%2Fg%2F11hcytfsdc!19sChIJhV51txYNCDsRh8bPqk2Zpg8?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 3.9,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "Global Appliances & Spares",
+          "cid": "10085849488440938050",
+          "placeId": "ChIJ4ZaLy0cNCDsRQs6TMKwi-Is",
+          "href": "https://www.google.com/maps/place/Global+Appliances+%26+Spares/data=!4m7!3m6!1s0x3b080d47cb8b96e1:0x8bf822ac3093ce42!8m2!3d10.00003!4d76.284023!16s%2Fg%2F11tt649rkf!19sChIJ4ZaLy0cNCDsRQs6TMKwi-Is?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": 57,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Fixsora Service Center",
+          "cid": "16616132468860872617",
+          "placeId": "ChIJy4kJlYANCDsRqWdJw3FcmOY",
+          "href": "https://www.google.com/maps/place/Fixsora+Service+Center/data=!4m7!3m6!1s0x3b080d80950989cb:0xe6985c71c34967a9!8m2!3d10.0147169!4d76.322762!16s%2Fg%2F11yx475wtn!19sChIJy4kJlYANCDsRqWdJw3FcmOY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Essen Techs",
+          "cid": "10422584105156359141",
+          "placeId": "ChIJ4QsLTosNCDsR5TN6vQV1pJA",
+          "href": "https://www.google.com/maps/place/Essen+Techs/data=!4m7!3m6!1s0x3b080d8b4e0b0be1:0x90a47505bd7a33e5!8m2!3d10.014182!4d76.326185!16s%2Fg%2F11yhfp8473!19sChIJ4QsLTosNCDsR5TN6vQV1pJA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 426,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "Cangen Tech",
+          "cid": "16357294582324940152",
+          "placeId": "ChIJ5fMX0HsNCDsReE3mCcLIAOM",
+          "href": "https://www.google.com/maps/place/Cangen+Tech/data=!4m7!3m6!1s0x3b080d7bd017f3e5:0xe300c8c209e64d78!8m2!3d10.0151325!4d76.3422718!16s%2Fg%2F11vqt2l89w!19sChIJ5fMX0HsNCDsReE3mCcLIAOM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 577,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "Swift Appliance Repair",
+          "cid": "9358343953542183399",
+          "placeId": "ChIJzwZdefwNCDsR53nOPD6E34E",
+          "href": "https://www.google.com/maps/place/Swift+Appliance+Repair/data=!4m7!3m6!1s0x3b080dfc795d06cf:0x81df843e3cce79e7!8m2!3d10.0083036!4d76.3331411!16s%2Fg%2F11mymvq7x1!19sChIJzwZdefwNCDsR53nOPD6E34E?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": 16,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "Smart Tech",
+          "cid": "9154645996671157766",
+          "placeId": "ChIJoRLniUENCDsRBkYJ1AfWC38",
+          "href": "https://www.google.com/maps/place/Smart+Tech/data=!4m7!3m6!1s0x3b080d4189e712a1:0x7f0bd607d4094606!8m2!3d10.0165819!4d76.3230012!16s%2Fg%2F11rkg81b_k!19sChIJoRLniUENCDsRBkYJ1AfWC38?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "We Tech Repair Service",
+          "cid": "1489396597400210878",
+          "placeId": "ChIJj1J3os4NCDsRvg23bVBmqxQ",
+          "href": "https://www.google.com/maps/place/We+Tech+Repair+Service/data=!4m7!3m6!1s0x3b080dcea277528f:0x14ab66506db70dbe!8m2!3d10.0081064!4d76.3227267!16s%2Fg%2F11zylvftnt!19sChIJj1J3os4NCDsRvg23bVBmqxQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": 58,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T07:46:03.171Z"
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "lat": 10.050841,
+      "lng": 76.33264,
+      "status": "ok",
+      "mapsRank": null,
+      "mapsTop": [
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+        "ChIJbXosjPgNCDsRke3Q3qIACvo",
+        "ChIJ2Vv2UzkNCDsRfyiK27PeQwU"
+      ],
+      "ads": [],
+      "listings": [
+        {
+          "name": "Washing machine repair kochi | Tech Repair",
+          "cid": "9023068957303364489",
+          "placeId": "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+          "href": "https://www.google.com/maps/place/Washing+machine+repair+kochi+%7C+Tech+Repair/data=!4m7!3m6!1s0x3b080defc9798a71:0x7d3861690febdb89!8m2!3d10.0144668!4d76.3258108!16s%2Fg%2F11zk3n0s5x!19sChIJcYp5ye8NCDsRidvrD2lhOH0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 592,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Washing Machine Repair Kochi | Kerala Repair",
+          "cid": "18017213958772026769",
+          "placeId": "ChIJbXosjPgNCDsRke3Q3qIACvo",
+          "href": "https://www.google.com/maps/place/Washing+Machine+Repair+Kochi+%7C+Kerala+Repair/data=!4m7!3m6!1s0x3b080df88c2c7a6d:0xfa0a00a2ded0ed91!8m2!3d10.0275975!4d76.3307746!16s%2Fg%2F11y9_zkrpz!19sChIJbXosjPgNCDsRke3Q3qIACvo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "A Square Home Appliance Services Kochi | AC & Washing Machine Services Kochi",
+          "cid": "379391657693030527",
+          "placeId": "ChIJ2Vv2UzkNCDsRfyiK27PeQwU",
+          "href": "https://www.google.com/maps/place/A+Square+Home+Appliance+Services+Kochi+%7C+AC+%26+Washing+Machine+Services+Kochi/data=!4m7!3m6!1s0x3b080d3953f65bd9:0x543deb3db8a287f!8m2!3d10.046753!4d76.3334924!16s%2Fg%2F11vdg79t_p!19sChIJ2Vv2UzkNCDsRfyiK27PeQwU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "ELECTROCARE",
+          "cid": "7610114376774809874",
+          "placeId": "ChIJg1sA388NCDsREnnBn7SOnGk",
+          "href": "https://www.google.com/maps/place/ELECTROCARE/data=!4m7!3m6!1s0x3b080dcfdf005b83:0x699c8eb49fc17912!8m2!3d10.0052144!4d76.2819443!16s%2Fg%2F11r6zpqw1n!19sChIJg1sA388NCDsREnnBn7SOnGk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 252,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "Danjo Repair",
+          "cid": "7835745494749513459",
+          "placeId": "ChIJzSLx8dwNCDsR84bpDAMpvmw",
+          "href": "https://www.google.com/maps/place/Danjo+Repair/data=!4m7!3m6!1s0x3b080ddcf1f122cd:0x6cbe29030ce986f3!8m2!3d10.0215411!4d76.3293252!16s%2Fg%2F11s9cck92l!19sChIJzSLx8dwNCDsR84bpDAMpvmw?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": 135,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "My Fix AC, TV, Fridge, Washing Machine Repair Solutions",
+          "cid": "3087560763484007748",
+          "placeId": "ChIJoUHHXv0NCDsRRO3l4Sc42So",
+          "href": "https://www.google.com/maps/place/My+Fix+AC,+TV,+Fridge,+Washing+Machine+Repair+Solutions/data=!4m7!3m6!1s0x3b080dfd5ec741a1:0x2ad93827e1e5ed44!8m2!3d9.9984028!4d76.2897657!16s%2Fg%2F11mkpdtwy6!19sChIJoUHHXv0NCDsRRO3l4Sc42So?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "Appliance Kerala",
+          "cid": "2939379685357953716",
+          "placeId": "ChIJ0_8RUZ7t-o8RtKLCFUDGyig",
+          "href": "https://www.google.com/maps/place/Appliance+Kerala/data=!4m7!3m6!1s0x8ffaed9e5111ffd3:0x28cac64015c2a2b4!8m2!3d9.9819403!4d76.3266519!16s%2Fg%2F11yjmmmz90!19sChIJ0_8RUZ7t-o8RtKLCFUDGyig?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "Apex Fixcare",
+          "cid": "8077032374300566707",
+          "placeId": "ChIJTVt_RgQNCDsRs-SDhSZiF3A",
+          "href": "https://www.google.com/maps/place/Apex+Fixcare/data=!4m7!3m6!1s0x3b080d04467f5b4d:0x701762268583e4b3!8m2!3d9.9861064!4d76.315719!16s%2Fg%2F11nvy3v8tc!19sChIJTVt_RgQNCDsRs-SDhSZiF3A?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": 68,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Home Tech World",
+          "cid": "8094195691078815289",
+          "placeId": "ChIJS74Ity8PCDsROQ5AnRhcVHA",
+          "href": "https://www.google.com/maps/place/Home+Tech+World/data=!4m7!3m6!1s0x3b080f2fb708be4b:0x70545c189d400e39!8m2!3d9.988695!4d76.2854511!16s%2Fg%2F11pxs3cw14!19sChIJS74Ity8PCDsROQ5AnRhcVHA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "Smart Home Repair",
+          "cid": "11957472389881495262",
+          "placeId": "ChIJMV-PelQNCDsR3n5tAsl58aU",
+          "href": "https://www.google.com/maps/place/Smart+Home+Repair/data=!4m7!3m6!1s0x3b080d547a8f5f31:0xa5f179c9026d7ede!8m2!3d10.0163748!4d76.3393431!16s%2Fg%2F11nvly1khk!19sChIJMV-PelQNCDsR3n5tAsl58aU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 52,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "Eminent Repairs",
+          "cid": "1571523054539213544",
+          "placeId": "ChIJbVLtFCMNCDsR6IolTuQrzxU",
+          "href": "https://www.google.com/maps/place/Eminent+Repairs/data=!4m7!3m6!1s0x3b080d2314ed526d:0x15cf2be44e258ae8!8m2!3d10.0149087!4d76.3226779!16s%2Fg%2F11yt0kqcmd!19sChIJbVLtFCMNCDsR6IolTuQrzxU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 68,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Global repairer",
+          "cid": "4671002358403839322",
+          "placeId": "ChIJ_1P5x2gNCDsRWjWsneW70kA",
+          "href": "https://www.google.com/maps/place/Global+repairer/data=!4m7!3m6!1s0x3b080d68c7f953ff:0x40d2bbe59dac355a!8m2!3d10.0042259!4d76.2797075!16s%2Fg%2F1ptz38t1p!19sChIJ_1P5x2gNCDsRWjWsneW70kA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": null,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "SR Electronics Washing Machine & Oven Repair",
+          "cid": "1127757315560162951",
+          "placeId": "ChIJhV51txYNCDsRh8bPqk2Zpg8",
+          "href": "https://www.google.com/maps/place/SR+Electronics+Washing+Machine+%26+Oven+Repair/data=!4m7!3m6!1s0x3b080d16b7755e85:0xfa6994daacfc687!8m2!3d10.0009074!4d76.3012592!16s%2Fg%2F11hcytfsdc!19sChIJhV51txYNCDsRh8bPqk2Zpg8?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 3.9,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "Global Appliances & Spares",
+          "cid": "10085849488440938050",
+          "placeId": "ChIJ4ZaLy0cNCDsRQs6TMKwi-Is",
+          "href": "https://www.google.com/maps/place/Global+Appliances+%26+Spares/data=!4m7!3m6!1s0x3b080d47cb8b96e1:0x8bf822ac3093ce42!8m2!3d10.00003!4d76.284023!16s%2Fg%2F11tt649rkf!19sChIJ4ZaLy0cNCDsRQs6TMKwi-Is?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": 57,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Fixsora Service Center",
+          "cid": "16616132468860872617",
+          "placeId": "ChIJy4kJlYANCDsRqWdJw3FcmOY",
+          "href": "https://www.google.com/maps/place/Fixsora+Service+Center/data=!4m7!3m6!1s0x3b080d80950989cb:0xe6985c71c34967a9!8m2!3d10.0147169!4d76.322762!16s%2Fg%2F11yx475wtn!19sChIJy4kJlYANCDsRqWdJw3FcmOY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Essen Techs",
+          "cid": "10422584105156359141",
+          "placeId": "ChIJ4QsLTosNCDsR5TN6vQV1pJA",
+          "href": "https://www.google.com/maps/place/Essen+Techs/data=!4m7!3m6!1s0x3b080d8b4e0b0be1:0x90a47505bd7a33e5!8m2!3d10.014182!4d76.326185!16s%2Fg%2F11yhfp8473!19sChIJ4QsLTosNCDsR5TN6vQV1pJA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 426,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "Cangen Tech",
+          "cid": "16357294582324940152",
+          "placeId": "ChIJ5fMX0HsNCDsReE3mCcLIAOM",
+          "href": "https://www.google.com/maps/place/Cangen+Tech/data=!4m7!3m6!1s0x3b080d7bd017f3e5:0xe300c8c209e64d78!8m2!3d10.0151325!4d76.3422718!16s%2Fg%2F11vqt2l89w!19sChIJ5fMX0HsNCDsReE3mCcLIAOM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 577,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "Swift Appliance Repair",
+          "cid": "9358343953542183399",
+          "placeId": "ChIJzwZdefwNCDsR53nOPD6E34E",
+          "href": "https://www.google.com/maps/place/Swift+Appliance+Repair/data=!4m7!3m6!1s0x3b080dfc795d06cf:0x81df843e3cce79e7!8m2!3d10.0083036!4d76.3331411!16s%2Fg%2F11mymvq7x1!19sChIJzwZdefwNCDsR53nOPD6E34E?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": 16,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "Smart Tech",
+          "cid": "9154645996671157766",
+          "placeId": "ChIJoRLniUENCDsRBkYJ1AfWC38",
+          "href": "https://www.google.com/maps/place/Smart+Tech/data=!4m7!3m6!1s0x3b080d4189e712a1:0x7f0bd607d4094606!8m2!3d10.0165819!4d76.3230012!16s%2Fg%2F11rkg81b_k!19sChIJoRLniUENCDsRBkYJ1AfWC38?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "We Tech Repair Service",
+          "cid": "1489396597400210878",
+          "placeId": "ChIJj1J3os4NCDsRvg23bVBmqxQ",
+          "href": "https://www.google.com/maps/place/We+Tech+Repair+Service/data=!4m7!3m6!1s0x3b080dcea277528f:0x14ab66506db70dbe!8m2!3d10.0081064!4d76.3227267!16s%2Fg%2F11zylvftnt!19sChIJj1J3os4NCDsRvg23bVBmqxQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": 58,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T07:46:49.149Z"
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "lat": 10.050841,
+      "lng": 76.346324,
+      "status": "ok",
+      "mapsRank": null,
+      "mapsTop": [
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+        "ChIJbXosjPgNCDsRke3Q3qIACvo",
+        "ChIJ2Vv2UzkNCDsRfyiK27PeQwU"
+      ],
+      "ads": [],
+      "listings": [
+        {
+          "name": "Washing machine repair kochi | Tech Repair",
+          "cid": "9023068957303364489",
+          "placeId": "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+          "href": "https://www.google.com/maps/place/Washing+machine+repair+kochi+%7C+Tech+Repair/data=!4m7!3m6!1s0x3b080defc9798a71:0x7d3861690febdb89!8m2!3d10.0144668!4d76.3258108!16s%2Fg%2F11zk3n0s5x!19sChIJcYp5ye8NCDsRidvrD2lhOH0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 592,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Washing Machine Repair Kochi | Kerala Repair",
+          "cid": "18017213958772026769",
+          "placeId": "ChIJbXosjPgNCDsRke3Q3qIACvo",
+          "href": "https://www.google.com/maps/place/Washing+Machine+Repair+Kochi+%7C+Kerala+Repair/data=!4m7!3m6!1s0x3b080df88c2c7a6d:0xfa0a00a2ded0ed91!8m2!3d10.0275975!4d76.3307746!16s%2Fg%2F11y9_zkrpz!19sChIJbXosjPgNCDsRke3Q3qIACvo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "A Square Home Appliance Services Kochi | AC & Washing Machine Services Kochi",
+          "cid": "379391657693030527",
+          "placeId": "ChIJ2Vv2UzkNCDsRfyiK27PeQwU",
+          "href": "https://www.google.com/maps/place/A+Square+Home+Appliance+Services+Kochi+%7C+AC+%26+Washing+Machine+Services+Kochi/data=!4m7!3m6!1s0x3b080d3953f65bd9:0x543deb3db8a287f!8m2!3d10.046753!4d76.3334924!16s%2Fg%2F11vdg79t_p!19sChIJ2Vv2UzkNCDsRfyiK27PeQwU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "ELECTROCARE",
+          "cid": "7610114376774809874",
+          "placeId": "ChIJg1sA388NCDsREnnBn7SOnGk",
+          "href": "https://www.google.com/maps/place/ELECTROCARE/data=!4m7!3m6!1s0x3b080dcfdf005b83:0x699c8eb49fc17912!8m2!3d10.0052144!4d76.2819443!16s%2Fg%2F11r6zpqw1n!19sChIJg1sA388NCDsREnnBn7SOnGk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 252,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "Danjo Repair",
+          "cid": "7835745494749513459",
+          "placeId": "ChIJzSLx8dwNCDsR84bpDAMpvmw",
+          "href": "https://www.google.com/maps/place/Danjo+Repair/data=!4m7!3m6!1s0x3b080ddcf1f122cd:0x6cbe29030ce986f3!8m2!3d10.0215411!4d76.3293252!16s%2Fg%2F11s9cck92l!19sChIJzSLx8dwNCDsR84bpDAMpvmw?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": 135,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "My Fix AC, TV, Fridge, Washing Machine Repair Solutions",
+          "cid": "3087560763484007748",
+          "placeId": "ChIJoUHHXv0NCDsRRO3l4Sc42So",
+          "href": "https://www.google.com/maps/place/My+Fix+AC,+TV,+Fridge,+Washing+Machine+Repair+Solutions/data=!4m7!3m6!1s0x3b080dfd5ec741a1:0x2ad93827e1e5ed44!8m2!3d9.9984028!4d76.2897657!16s%2Fg%2F11mkpdtwy6!19sChIJoUHHXv0NCDsRRO3l4Sc42So?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "Appliance Kerala",
+          "cid": "2939379685357953716",
+          "placeId": "ChIJ0_8RUZ7t-o8RtKLCFUDGyig",
+          "href": "https://www.google.com/maps/place/Appliance+Kerala/data=!4m7!3m6!1s0x8ffaed9e5111ffd3:0x28cac64015c2a2b4!8m2!3d9.9819403!4d76.3266519!16s%2Fg%2F11yjmmmz90!19sChIJ0_8RUZ7t-o8RtKLCFUDGyig?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "Apex Fixcare",
+          "cid": "8077032374300566707",
+          "placeId": "ChIJTVt_RgQNCDsRs-SDhSZiF3A",
+          "href": "https://www.google.com/maps/place/Apex+Fixcare/data=!4m7!3m6!1s0x3b080d04467f5b4d:0x701762268583e4b3!8m2!3d9.9861064!4d76.315719!16s%2Fg%2F11nvy3v8tc!19sChIJTVt_RgQNCDsRs-SDhSZiF3A?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": 68,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Home Tech World",
+          "cid": "8094195691078815289",
+          "placeId": "ChIJS74Ity8PCDsROQ5AnRhcVHA",
+          "href": "https://www.google.com/maps/place/Home+Tech+World/data=!4m7!3m6!1s0x3b080f2fb708be4b:0x70545c189d400e39!8m2!3d9.988695!4d76.2854511!16s%2Fg%2F11pxs3cw14!19sChIJS74Ity8PCDsROQ5AnRhcVHA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "Smart Home Repair",
+          "cid": "11957472389881495262",
+          "placeId": "ChIJMV-PelQNCDsR3n5tAsl58aU",
+          "href": "https://www.google.com/maps/place/Smart+Home+Repair/data=!4m7!3m6!1s0x3b080d547a8f5f31:0xa5f179c9026d7ede!8m2!3d10.0163748!4d76.3393431!16s%2Fg%2F11nvly1khk!19sChIJMV-PelQNCDsR3n5tAsl58aU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 52,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "Eminent Repairs",
+          "cid": "1571523054539213544",
+          "placeId": "ChIJbVLtFCMNCDsR6IolTuQrzxU",
+          "href": "https://www.google.com/maps/place/Eminent+Repairs/data=!4m7!3m6!1s0x3b080d2314ed526d:0x15cf2be44e258ae8!8m2!3d10.0149087!4d76.3226779!16s%2Fg%2F11yt0kqcmd!19sChIJbVLtFCMNCDsR6IolTuQrzxU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 68,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Global repairer",
+          "cid": "4671002358403839322",
+          "placeId": "ChIJ_1P5x2gNCDsRWjWsneW70kA",
+          "href": "https://www.google.com/maps/place/Global+repairer/data=!4m7!3m6!1s0x3b080d68c7f953ff:0x40d2bbe59dac355a!8m2!3d10.0042259!4d76.2797075!16s%2Fg%2F1ptz38t1p!19sChIJ_1P5x2gNCDsRWjWsneW70kA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": null,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "SR Electronics Washing Machine & Oven Repair",
+          "cid": "1127757315560162951",
+          "placeId": "ChIJhV51txYNCDsRh8bPqk2Zpg8",
+          "href": "https://www.google.com/maps/place/SR+Electronics+Washing+Machine+%26+Oven+Repair/data=!4m7!3m6!1s0x3b080d16b7755e85:0xfa6994daacfc687!8m2!3d10.0009074!4d76.3012592!16s%2Fg%2F11hcytfsdc!19sChIJhV51txYNCDsRh8bPqk2Zpg8?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 3.9,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "Global Appliances & Spares",
+          "cid": "10085849488440938050",
+          "placeId": "ChIJ4ZaLy0cNCDsRQs6TMKwi-Is",
+          "href": "https://www.google.com/maps/place/Global+Appliances+%26+Spares/data=!4m7!3m6!1s0x3b080d47cb8b96e1:0x8bf822ac3093ce42!8m2!3d10.00003!4d76.284023!16s%2Fg%2F11tt649rkf!19sChIJ4ZaLy0cNCDsRQs6TMKwi-Is?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": 57,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Fixsora Service Center",
+          "cid": "16616132468860872617",
+          "placeId": "ChIJy4kJlYANCDsRqWdJw3FcmOY",
+          "href": "https://www.google.com/maps/place/Fixsora+Service+Center/data=!4m7!3m6!1s0x3b080d80950989cb:0xe6985c71c34967a9!8m2!3d10.0147169!4d76.322762!16s%2Fg%2F11yx475wtn!19sChIJy4kJlYANCDsRqWdJw3FcmOY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Essen Techs",
+          "cid": "10422584105156359141",
+          "placeId": "ChIJ4QsLTosNCDsR5TN6vQV1pJA",
+          "href": "https://www.google.com/maps/place/Essen+Techs/data=!4m7!3m6!1s0x3b080d8b4e0b0be1:0x90a47505bd7a33e5!8m2!3d10.014182!4d76.326185!16s%2Fg%2F11yhfp8473!19sChIJ4QsLTosNCDsR5TN6vQV1pJA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 426,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "Cangen Tech",
+          "cid": "16357294582324940152",
+          "placeId": "ChIJ5fMX0HsNCDsReE3mCcLIAOM",
+          "href": "https://www.google.com/maps/place/Cangen+Tech/data=!4m7!3m6!1s0x3b080d7bd017f3e5:0xe300c8c209e64d78!8m2!3d10.0151325!4d76.3422718!16s%2Fg%2F11vqt2l89w!19sChIJ5fMX0HsNCDsReE3mCcLIAOM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 577,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "Swift Appliance Repair",
+          "cid": "9358343953542183399",
+          "placeId": "ChIJzwZdefwNCDsR53nOPD6E34E",
+          "href": "https://www.google.com/maps/place/Swift+Appliance+Repair/data=!4m7!3m6!1s0x3b080dfc795d06cf:0x81df843e3cce79e7!8m2!3d10.0083036!4d76.3331411!16s%2Fg%2F11mymvq7x1!19sChIJzwZdefwNCDsR53nOPD6E34E?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": 16,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "Smart Tech",
+          "cid": "9154645996671157766",
+          "placeId": "ChIJoRLniUENCDsRBkYJ1AfWC38",
+          "href": "https://www.google.com/maps/place/Smart+Tech/data=!4m7!3m6!1s0x3b080d4189e712a1:0x7f0bd607d4094606!8m2!3d10.0165819!4d76.3230012!16s%2Fg%2F11rkg81b_k!19sChIJoRLniUENCDsRBkYJ1AfWC38?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "We Tech Repair Service",
+          "cid": "1489396597400210878",
+          "placeId": "ChIJj1J3os4NCDsRvg23bVBmqxQ",
+          "href": "https://www.google.com/maps/place/We+Tech+Repair+Service/data=!4m7!3m6!1s0x3b080dcea277528f:0x14ab66506db70dbe!8m2!3d10.0081064!4d76.3227267!16s%2Fg%2F11zylvftnt!19sChIJj1J3os4NCDsRvg23bVBmqxQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": 58,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T07:47:38.933Z"
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "lat": 10.037366,
+      "lng": 76.318956,
+      "status": "ok",
+      "mapsRank": null,
+      "mapsTop": [
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+        "ChIJbXosjPgNCDsRke3Q3qIACvo",
+        "ChIJ2Vv2UzkNCDsRfyiK27PeQwU"
+      ],
+      "ads": [],
+      "listings": [
+        {
+          "name": "Washing machine repair kochi | Tech Repair",
+          "cid": "9023068957303364489",
+          "placeId": "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+          "href": "https://www.google.com/maps/place/Washing+machine+repair+kochi+%7C+Tech+Repair/data=!4m7!3m6!1s0x3b080defc9798a71:0x7d3861690febdb89!8m2!3d10.0144668!4d76.3258108!16s%2Fg%2F11zk3n0s5x!19sChIJcYp5ye8NCDsRidvrD2lhOH0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 592,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Washing Machine Repair Kochi | Kerala Repair",
+          "cid": "18017213958772026769",
+          "placeId": "ChIJbXosjPgNCDsRke3Q3qIACvo",
+          "href": "https://www.google.com/maps/place/Washing+Machine+Repair+Kochi+%7C+Kerala+Repair/data=!4m7!3m6!1s0x3b080df88c2c7a6d:0xfa0a00a2ded0ed91!8m2!3d10.0275975!4d76.3307746!16s%2Fg%2F11y9_zkrpz!19sChIJbXosjPgNCDsRke3Q3qIACvo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "A Square Home Appliance Services Kochi | AC & Washing Machine Services Kochi",
+          "cid": "379391657693030527",
+          "placeId": "ChIJ2Vv2UzkNCDsRfyiK27PeQwU",
+          "href": "https://www.google.com/maps/place/A+Square+Home+Appliance+Services+Kochi+%7C+AC+%26+Washing+Machine+Services+Kochi/data=!4m7!3m6!1s0x3b080d3953f65bd9:0x543deb3db8a287f!8m2!3d10.046753!4d76.3334924!16s%2Fg%2F11vdg79t_p!19sChIJ2Vv2UzkNCDsRfyiK27PeQwU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "ELECTROCARE",
+          "cid": "7610114376774809874",
+          "placeId": "ChIJg1sA388NCDsREnnBn7SOnGk",
+          "href": "https://www.google.com/maps/place/ELECTROCARE/data=!4m7!3m6!1s0x3b080dcfdf005b83:0x699c8eb49fc17912!8m2!3d10.0052144!4d76.2819443!16s%2Fg%2F11r6zpqw1n!19sChIJg1sA388NCDsREnnBn7SOnGk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 252,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "Danjo Repair",
+          "cid": "7835745494749513459",
+          "placeId": "ChIJzSLx8dwNCDsR84bpDAMpvmw",
+          "href": "https://www.google.com/maps/place/Danjo+Repair/data=!4m7!3m6!1s0x3b080ddcf1f122cd:0x6cbe29030ce986f3!8m2!3d10.0215411!4d76.3293252!16s%2Fg%2F11s9cck92l!19sChIJzSLx8dwNCDsR84bpDAMpvmw?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": 135,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "My Fix AC, TV, Fridge, Washing Machine Repair Solutions",
+          "cid": "3087560763484007748",
+          "placeId": "ChIJoUHHXv0NCDsRRO3l4Sc42So",
+          "href": "https://www.google.com/maps/place/My+Fix+AC,+TV,+Fridge,+Washing+Machine+Repair+Solutions/data=!4m7!3m6!1s0x3b080dfd5ec741a1:0x2ad93827e1e5ed44!8m2!3d9.9984028!4d76.2897657!16s%2Fg%2F11mkpdtwy6!19sChIJoUHHXv0NCDsRRO3l4Sc42So?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "Appliance Kerala",
+          "cid": "2939379685357953716",
+          "placeId": "ChIJ0_8RUZ7t-o8RtKLCFUDGyig",
+          "href": "https://www.google.com/maps/place/Appliance+Kerala/data=!4m7!3m6!1s0x8ffaed9e5111ffd3:0x28cac64015c2a2b4!8m2!3d9.9819403!4d76.3266519!16s%2Fg%2F11yjmmmz90!19sChIJ0_8RUZ7t-o8RtKLCFUDGyig?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "Apex Fixcare",
+          "cid": "8077032374300566707",
+          "placeId": "ChIJTVt_RgQNCDsRs-SDhSZiF3A",
+          "href": "https://www.google.com/maps/place/Apex+Fixcare/data=!4m7!3m6!1s0x3b080d04467f5b4d:0x701762268583e4b3!8m2!3d9.9861064!4d76.315719!16s%2Fg%2F11nvy3v8tc!19sChIJTVt_RgQNCDsRs-SDhSZiF3A?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": 68,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Home Tech World",
+          "cid": "8094195691078815289",
+          "placeId": "ChIJS74Ity8PCDsROQ5AnRhcVHA",
+          "href": "https://www.google.com/maps/place/Home+Tech+World/data=!4m7!3m6!1s0x3b080f2fb708be4b:0x70545c189d400e39!8m2!3d9.988695!4d76.2854511!16s%2Fg%2F11pxs3cw14!19sChIJS74Ity8PCDsROQ5AnRhcVHA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "Smart Home Repair",
+          "cid": "11957472389881495262",
+          "placeId": "ChIJMV-PelQNCDsR3n5tAsl58aU",
+          "href": "https://www.google.com/maps/place/Smart+Home+Repair/data=!4m7!3m6!1s0x3b080d547a8f5f31:0xa5f179c9026d7ede!8m2!3d10.0163748!4d76.3393431!16s%2Fg%2F11nvly1khk!19sChIJMV-PelQNCDsR3n5tAsl58aU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 52,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "Eminent Repairs",
+          "cid": "1571523054539213544",
+          "placeId": "ChIJbVLtFCMNCDsR6IolTuQrzxU",
+          "href": "https://www.google.com/maps/place/Eminent+Repairs/data=!4m7!3m6!1s0x3b080d2314ed526d:0x15cf2be44e258ae8!8m2!3d10.0149087!4d76.3226779!16s%2Fg%2F11yt0kqcmd!19sChIJbVLtFCMNCDsR6IolTuQrzxU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 68,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Global repairer",
+          "cid": "4671002358403839322",
+          "placeId": "ChIJ_1P5x2gNCDsRWjWsneW70kA",
+          "href": "https://www.google.com/maps/place/Global+repairer/data=!4m7!3m6!1s0x3b080d68c7f953ff:0x40d2bbe59dac355a!8m2!3d10.0042259!4d76.2797075!16s%2Fg%2F1ptz38t1p!19sChIJ_1P5x2gNCDsRWjWsneW70kA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": null,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "SR Electronics Washing Machine & Oven Repair",
+          "cid": "1127757315560162951",
+          "placeId": "ChIJhV51txYNCDsRh8bPqk2Zpg8",
+          "href": "https://www.google.com/maps/place/SR+Electronics+Washing+Machine+%26+Oven+Repair/data=!4m7!3m6!1s0x3b080d16b7755e85:0xfa6994daacfc687!8m2!3d10.0009074!4d76.3012592!16s%2Fg%2F11hcytfsdc!19sChIJhV51txYNCDsRh8bPqk2Zpg8?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 3.9,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "Fixsora Service Center",
+          "cid": "16616132468860872617",
+          "placeId": "ChIJy4kJlYANCDsRqWdJw3FcmOY",
+          "href": "https://www.google.com/maps/place/Fixsora+Service+Center/data=!4m7!3m6!1s0x3b080d80950989cb:0xe6985c71c34967a9!8m2!3d10.0147169!4d76.322762!16s%2Fg%2F11yx475wtn!19sChIJy4kJlYANCDsRqWdJw3FcmOY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Global Appliances & Spares",
+          "cid": "10085849488440938050",
+          "placeId": "ChIJ4ZaLy0cNCDsRQs6TMKwi-Is",
+          "href": "https://www.google.com/maps/place/Global+Appliances+%26+Spares/data=!4m7!3m6!1s0x3b080d47cb8b96e1:0x8bf822ac3093ce42!8m2!3d10.00003!4d76.284023!16s%2Fg%2F11tt649rkf!19sChIJ4ZaLy0cNCDsRQs6TMKwi-Is?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": 57,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Essen Techs",
+          "cid": "10422584105156359141",
+          "placeId": "ChIJ4QsLTosNCDsR5TN6vQV1pJA",
+          "href": "https://www.google.com/maps/place/Essen+Techs/data=!4m7!3m6!1s0x3b080d8b4e0b0be1:0x90a47505bd7a33e5!8m2!3d10.014182!4d76.326185!16s%2Fg%2F11yhfp8473!19sChIJ4QsLTosNCDsR5TN6vQV1pJA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 426,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "RepairTec Home Appliance Repair Service",
+          "cid": "3398445534839512353",
+          "placeId": "ChIJi_9NjXNzCDsRIR2fTDW0KS8",
+          "href": "https://www.google.com/maps/place/RepairTec+Home+Appliance+Repair+Service/data=!4m7!3m6!1s0x3b0873738d4dff8b:0x2f29b4354c9f1d21!8m2!3d9.9680356!4d76.318823!16s%2Fg%2F11ybq898js!19sChIJi_9NjXNzCDsRIR2fTDW0KS8?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 78,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "Cangen Tech",
+          "cid": "16357294582324940152",
+          "placeId": "ChIJ5fMX0HsNCDsReE3mCcLIAOM",
+          "href": "https://www.google.com/maps/place/Cangen+Tech/data=!4m7!3m6!1s0x3b080d7bd017f3e5:0xe300c8c209e64d78!8m2!3d10.0151325!4d76.3422718!16s%2Fg%2F11vqt2l89w!19sChIJ5fMX0HsNCDsReE3mCcLIAOM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 577,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "Smart Tech",
+          "cid": "9154645996671157766",
+          "placeId": "ChIJoRLniUENCDsRBkYJ1AfWC38",
+          "href": "https://www.google.com/maps/place/Smart+Tech/data=!4m7!3m6!1s0x3b080d4189e712a1:0x7f0bd607d4094606!8m2!3d10.0165819!4d76.3230012!16s%2Fg%2F11rkg81b_k!19sChIJoRLniUENCDsRBkYJ1AfWC38?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "Swift Appliance Repair",
+          "cid": "9358343953542183399",
+          "placeId": "ChIJzwZdefwNCDsR53nOPD6E34E",
+          "href": "https://www.google.com/maps/place/Swift+Appliance+Repair/data=!4m7!3m6!1s0x3b080dfc795d06cf:0x81df843e3cce79e7!8m2!3d10.0083036!4d76.3331411!16s%2Fg%2F11mymvq7x1!19sChIJzwZdefwNCDsR53nOPD6E34E?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": 16,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T07:48:03.876Z"
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "lat": 10.037366,
+      "lng": 76.33264,
+      "status": "ok",
+      "mapsRank": null,
+      "mapsTop": [
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+        "ChIJbXosjPgNCDsRke3Q3qIACvo",
+        "ChIJ2Vv2UzkNCDsRfyiK27PeQwU"
+      ],
+      "ads": [],
+      "listings": [
+        {
+          "name": "Washing machine repair kochi | Tech Repair",
+          "cid": "9023068957303364489",
+          "placeId": "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+          "href": "https://www.google.com/maps/place/Washing+machine+repair+kochi+%7C+Tech+Repair/data=!4m7!3m6!1s0x3b080defc9798a71:0x7d3861690febdb89!8m2!3d10.0144668!4d76.3258108!16s%2Fg%2F11zk3n0s5x!19sChIJcYp5ye8NCDsRidvrD2lhOH0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 592,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Washing Machine Repair Kochi | Kerala Repair",
+          "cid": "18017213958772026769",
+          "placeId": "ChIJbXosjPgNCDsRke3Q3qIACvo",
+          "href": "https://www.google.com/maps/place/Washing+Machine+Repair+Kochi+%7C+Kerala+Repair/data=!4m7!3m6!1s0x3b080df88c2c7a6d:0xfa0a00a2ded0ed91!8m2!3d10.0275975!4d76.3307746!16s%2Fg%2F11y9_zkrpz!19sChIJbXosjPgNCDsRke3Q3qIACvo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "A Square Home Appliance Services Kochi | AC & Washing Machine Services Kochi",
+          "cid": "379391657693030527",
+          "placeId": "ChIJ2Vv2UzkNCDsRfyiK27PeQwU",
+          "href": "https://www.google.com/maps/place/A+Square+Home+Appliance+Services+Kochi+%7C+AC+%26+Washing+Machine+Services+Kochi/data=!4m7!3m6!1s0x3b080d3953f65bd9:0x543deb3db8a287f!8m2!3d10.046753!4d76.3334924!16s%2Fg%2F11vdg79t_p!19sChIJ2Vv2UzkNCDsRfyiK27PeQwU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "ELECTROCARE",
+          "cid": "7610114376774809874",
+          "placeId": "ChIJg1sA388NCDsREnnBn7SOnGk",
+          "href": "https://www.google.com/maps/place/ELECTROCARE/data=!4m7!3m6!1s0x3b080dcfdf005b83:0x699c8eb49fc17912!8m2!3d10.0052144!4d76.2819443!16s%2Fg%2F11r6zpqw1n!19sChIJg1sA388NCDsREnnBn7SOnGk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 252,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "Danjo Repair",
+          "cid": "7835745494749513459",
+          "placeId": "ChIJzSLx8dwNCDsR84bpDAMpvmw",
+          "href": "https://www.google.com/maps/place/Danjo+Repair/data=!4m7!3m6!1s0x3b080ddcf1f122cd:0x6cbe29030ce986f3!8m2!3d10.0215411!4d76.3293252!16s%2Fg%2F11s9cck92l!19sChIJzSLx8dwNCDsR84bpDAMpvmw?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": 135,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "My Fix AC, TV, Fridge, Washing Machine Repair Solutions",
+          "cid": "3087560763484007748",
+          "placeId": "ChIJoUHHXv0NCDsRRO3l4Sc42So",
+          "href": "https://www.google.com/maps/place/My+Fix+AC,+TV,+Fridge,+Washing+Machine+Repair+Solutions/data=!4m7!3m6!1s0x3b080dfd5ec741a1:0x2ad93827e1e5ed44!8m2!3d9.9984028!4d76.2897657!16s%2Fg%2F11mkpdtwy6!19sChIJoUHHXv0NCDsRRO3l4Sc42So?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "Appliance Kerala",
+          "cid": "2939379685357953716",
+          "placeId": "ChIJ0_8RUZ7t-o8RtKLCFUDGyig",
+          "href": "https://www.google.com/maps/place/Appliance+Kerala/data=!4m7!3m6!1s0x8ffaed9e5111ffd3:0x28cac64015c2a2b4!8m2!3d9.9819403!4d76.3266519!16s%2Fg%2F11yjmmmz90!19sChIJ0_8RUZ7t-o8RtKLCFUDGyig?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "Apex Fixcare",
+          "cid": "8077032374300566707",
+          "placeId": "ChIJTVt_RgQNCDsRs-SDhSZiF3A",
+          "href": "https://www.google.com/maps/place/Apex+Fixcare/data=!4m7!3m6!1s0x3b080d04467f5b4d:0x701762268583e4b3!8m2!3d9.9861064!4d76.315719!16s%2Fg%2F11nvy3v8tc!19sChIJTVt_RgQNCDsRs-SDhSZiF3A?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": 68,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Home Tech World",
+          "cid": "8094195691078815289",
+          "placeId": "ChIJS74Ity8PCDsROQ5AnRhcVHA",
+          "href": "https://www.google.com/maps/place/Home+Tech+World/data=!4m7!3m6!1s0x3b080f2fb708be4b:0x70545c189d400e39!8m2!3d9.988695!4d76.2854511!16s%2Fg%2F11pxs3cw14!19sChIJS74Ity8PCDsROQ5AnRhcVHA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "Smart Home Repair",
+          "cid": "11957472389881495262",
+          "placeId": "ChIJMV-PelQNCDsR3n5tAsl58aU",
+          "href": "https://www.google.com/maps/place/Smart+Home+Repair/data=!4m7!3m6!1s0x3b080d547a8f5f31:0xa5f179c9026d7ede!8m2!3d10.0163748!4d76.3393431!16s%2Fg%2F11nvly1khk!19sChIJMV-PelQNCDsR3n5tAsl58aU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 52,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "Eminent Repairs",
+          "cid": "1571523054539213544",
+          "placeId": "ChIJbVLtFCMNCDsR6IolTuQrzxU",
+          "href": "https://www.google.com/maps/place/Eminent+Repairs/data=!4m7!3m6!1s0x3b080d2314ed526d:0x15cf2be44e258ae8!8m2!3d10.0149087!4d76.3226779!16s%2Fg%2F11yt0kqcmd!19sChIJbVLtFCMNCDsR6IolTuQrzxU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 68,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Global repairer",
+          "cid": "4671002358403839322",
+          "placeId": "ChIJ_1P5x2gNCDsRWjWsneW70kA",
+          "href": "https://www.google.com/maps/place/Global+repairer/data=!4m7!3m6!1s0x3b080d68c7f953ff:0x40d2bbe59dac355a!8m2!3d10.0042259!4d76.2797075!16s%2Fg%2F1ptz38t1p!19sChIJ_1P5x2gNCDsRWjWsneW70kA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": null,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "SR Electronics Washing Machine & Oven Repair",
+          "cid": "1127757315560162951",
+          "placeId": "ChIJhV51txYNCDsRh8bPqk2Zpg8",
+          "href": "https://www.google.com/maps/place/SR+Electronics+Washing+Machine+%26+Oven+Repair/data=!4m7!3m6!1s0x3b080d16b7755e85:0xfa6994daacfc687!8m2!3d10.0009074!4d76.3012592!16s%2Fg%2F11hcytfsdc!19sChIJhV51txYNCDsRh8bPqk2Zpg8?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 3.9,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "Global Appliances & Spares",
+          "cid": "10085849488440938050",
+          "placeId": "ChIJ4ZaLy0cNCDsRQs6TMKwi-Is",
+          "href": "https://www.google.com/maps/place/Global+Appliances+%26+Spares/data=!4m7!3m6!1s0x3b080d47cb8b96e1:0x8bf822ac3093ce42!8m2!3d10.00003!4d76.284023!16s%2Fg%2F11tt649rkf!19sChIJ4ZaLy0cNCDsRQs6TMKwi-Is?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": 57,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Fixsora Service Center",
+          "cid": "16616132468860872617",
+          "placeId": "ChIJy4kJlYANCDsRqWdJw3FcmOY",
+          "href": "https://www.google.com/maps/place/Fixsora+Service+Center/data=!4m7!3m6!1s0x3b080d80950989cb:0xe6985c71c34967a9!8m2!3d10.0147169!4d76.322762!16s%2Fg%2F11yx475wtn!19sChIJy4kJlYANCDsRqWdJw3FcmOY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Essen Techs",
+          "cid": "10422584105156359141",
+          "placeId": "ChIJ4QsLTosNCDsR5TN6vQV1pJA",
+          "href": "https://www.google.com/maps/place/Essen+Techs/data=!4m7!3m6!1s0x3b080d8b4e0b0be1:0x90a47505bd7a33e5!8m2!3d10.014182!4d76.326185!16s%2Fg%2F11yhfp8473!19sChIJ4QsLTosNCDsR5TN6vQV1pJA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 426,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "RepairTec Home Appliance Repair Service",
+          "cid": "3398445534839512353",
+          "placeId": "ChIJi_9NjXNzCDsRIR2fTDW0KS8",
+          "href": "https://www.google.com/maps/place/RepairTec+Home+Appliance+Repair+Service/data=!4m7!3m6!1s0x3b0873738d4dff8b:0x2f29b4354c9f1d21!8m2!3d9.9680356!4d76.318823!16s%2Fg%2F11ybq898js!19sChIJi_9NjXNzCDsRIR2fTDW0KS8?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 78,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "Cangen Tech",
+          "cid": "16357294582324940152",
+          "placeId": "ChIJ5fMX0HsNCDsReE3mCcLIAOM",
+          "href": "https://www.google.com/maps/place/Cangen+Tech/data=!4m7!3m6!1s0x3b080d7bd017f3e5:0xe300c8c209e64d78!8m2!3d10.0151325!4d76.3422718!16s%2Fg%2F11vqt2l89w!19sChIJ5fMX0HsNCDsReE3mCcLIAOM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 577,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "Smart Tech",
+          "cid": "9154645996671157766",
+          "placeId": "ChIJoRLniUENCDsRBkYJ1AfWC38",
+          "href": "https://www.google.com/maps/place/Smart+Tech/data=!4m7!3m6!1s0x3b080d4189e712a1:0x7f0bd607d4094606!8m2!3d10.0165819!4d76.3230012!16s%2Fg%2F11rkg81b_k!19sChIJoRLniUENCDsRBkYJ1AfWC38?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "Swift Appliance Repair",
+          "cid": "9358343953542183399",
+          "placeId": "ChIJzwZdefwNCDsR53nOPD6E34E",
+          "href": "https://www.google.com/maps/place/Swift+Appliance+Repair/data=!4m7!3m6!1s0x3b080dfc795d06cf:0x81df843e3cce79e7!8m2!3d10.0083036!4d76.3331411!16s%2Fg%2F11mymvq7x1!19sChIJzwZdefwNCDsR53nOPD6E34E?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": 16,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T07:48:50.292Z"
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "lat": 10.037366,
+      "lng": 76.346324,
+      "status": "ok",
+      "mapsRank": null,
+      "mapsTop": [
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+        "ChIJbXosjPgNCDsRke3Q3qIACvo",
+        "ChIJ2Vv2UzkNCDsRfyiK27PeQwU"
+      ],
+      "ads": [],
+      "listings": [
+        {
+          "name": "Washing machine repair kochi | Tech Repair",
+          "cid": "9023068957303364489",
+          "placeId": "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+          "href": "https://www.google.com/maps/place/Washing+machine+repair+kochi+%7C+Tech+Repair/data=!4m7!3m6!1s0x3b080defc9798a71:0x7d3861690febdb89!8m2!3d10.0144668!4d76.3258108!16s%2Fg%2F11zk3n0s5x!19sChIJcYp5ye8NCDsRidvrD2lhOH0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 592,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Washing Machine Repair Kochi | Kerala Repair",
+          "cid": "18017213958772026769",
+          "placeId": "ChIJbXosjPgNCDsRke3Q3qIACvo",
+          "href": "https://www.google.com/maps/place/Washing+Machine+Repair+Kochi+%7C+Kerala+Repair/data=!4m7!3m6!1s0x3b080df88c2c7a6d:0xfa0a00a2ded0ed91!8m2!3d10.0275975!4d76.3307746!16s%2Fg%2F11y9_zkrpz!19sChIJbXosjPgNCDsRke3Q3qIACvo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "A Square Home Appliance Services Kochi | AC & Washing Machine Services Kochi",
+          "cid": "379391657693030527",
+          "placeId": "ChIJ2Vv2UzkNCDsRfyiK27PeQwU",
+          "href": "https://www.google.com/maps/place/A+Square+Home+Appliance+Services+Kochi+%7C+AC+%26+Washing+Machine+Services+Kochi/data=!4m7!3m6!1s0x3b080d3953f65bd9:0x543deb3db8a287f!8m2!3d10.046753!4d76.3334924!16s%2Fg%2F11vdg79t_p!19sChIJ2Vv2UzkNCDsRfyiK27PeQwU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "ELECTROCARE",
+          "cid": "7610114376774809874",
+          "placeId": "ChIJg1sA388NCDsREnnBn7SOnGk",
+          "href": "https://www.google.com/maps/place/ELECTROCARE/data=!4m7!3m6!1s0x3b080dcfdf005b83:0x699c8eb49fc17912!8m2!3d10.0052144!4d76.2819443!16s%2Fg%2F11r6zpqw1n!19sChIJg1sA388NCDsREnnBn7SOnGk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 252,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "My Fix AC, TV, Fridge, Washing Machine Repair Solutions",
+          "cid": "3087560763484007748",
+          "placeId": "ChIJoUHHXv0NCDsRRO3l4Sc42So",
+          "href": "https://www.google.com/maps/place/My+Fix+AC,+TV,+Fridge,+Washing+Machine+Repair+Solutions/data=!4m7!3m6!1s0x3b080dfd5ec741a1:0x2ad93827e1e5ed44!8m2!3d9.9984028!4d76.2897657!16s%2Fg%2F11mkpdtwy6!19sChIJoUHHXv0NCDsRRO3l4Sc42So?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "Danjo Repair",
+          "cid": "7835745494749513459",
+          "placeId": "ChIJzSLx8dwNCDsR84bpDAMpvmw",
+          "href": "https://www.google.com/maps/place/Danjo+Repair/data=!4m7!3m6!1s0x3b080ddcf1f122cd:0x6cbe29030ce986f3!8m2!3d10.0215411!4d76.3293252!16s%2Fg%2F11s9cck92l!19sChIJzSLx8dwNCDsR84bpDAMpvmw?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": 135,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "Appliance Kerala",
+          "cid": "2939379685357953716",
+          "placeId": "ChIJ0_8RUZ7t-o8RtKLCFUDGyig",
+          "href": "https://www.google.com/maps/place/Appliance+Kerala/data=!4m7!3m6!1s0x8ffaed9e5111ffd3:0x28cac64015c2a2b4!8m2!3d9.9819403!4d76.3266519!16s%2Fg%2F11yjmmmz90!19sChIJ0_8RUZ7t-o8RtKLCFUDGyig?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "Apex Fixcare",
+          "cid": "8077032374300566707",
+          "placeId": "ChIJTVt_RgQNCDsRs-SDhSZiF3A",
+          "href": "https://www.google.com/maps/place/Apex+Fixcare/data=!4m7!3m6!1s0x3b080d04467f5b4d:0x701762268583e4b3!8m2!3d9.9861064!4d76.315719!16s%2Fg%2F11nvy3v8tc!19sChIJTVt_RgQNCDsRs-SDhSZiF3A?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": 68,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Home Tech World",
+          "cid": "8094195691078815289",
+          "placeId": "ChIJS74Ity8PCDsROQ5AnRhcVHA",
+          "href": "https://www.google.com/maps/place/Home+Tech+World/data=!4m7!3m6!1s0x3b080f2fb708be4b:0x70545c189d400e39!8m2!3d9.988695!4d76.2854511!16s%2Fg%2F11pxs3cw14!19sChIJS74Ity8PCDsROQ5AnRhcVHA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "Smart Home Repair",
+          "cid": "11957472389881495262",
+          "placeId": "ChIJMV-PelQNCDsR3n5tAsl58aU",
+          "href": "https://www.google.com/maps/place/Smart+Home+Repair/data=!4m7!3m6!1s0x3b080d547a8f5f31:0xa5f179c9026d7ede!8m2!3d10.0163748!4d76.3393431!16s%2Fg%2F11nvly1khk!19sChIJMV-PelQNCDsR3n5tAsl58aU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 52,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "Eminent Repairs",
+          "cid": "1571523054539213544",
+          "placeId": "ChIJbVLtFCMNCDsR6IolTuQrzxU",
+          "href": "https://www.google.com/maps/place/Eminent+Repairs/data=!4m7!3m6!1s0x3b080d2314ed526d:0x15cf2be44e258ae8!8m2!3d10.0149087!4d76.3226779!16s%2Fg%2F11yt0kqcmd!19sChIJbVLtFCMNCDsR6IolTuQrzxU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 68,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Global repairer",
+          "cid": "4671002358403839322",
+          "placeId": "ChIJ_1P5x2gNCDsRWjWsneW70kA",
+          "href": "https://www.google.com/maps/place/Global+repairer/data=!4m7!3m6!1s0x3b080d68c7f953ff:0x40d2bbe59dac355a!8m2!3d10.0042259!4d76.2797075!16s%2Fg%2F1ptz38t1p!19sChIJ_1P5x2gNCDsRWjWsneW70kA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": null,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "SR Electronics Washing Machine & Oven Repair",
+          "cid": "1127757315560162951",
+          "placeId": "ChIJhV51txYNCDsRh8bPqk2Zpg8",
+          "href": "https://www.google.com/maps/place/SR+Electronics+Washing+Machine+%26+Oven+Repair/data=!4m7!3m6!1s0x3b080d16b7755e85:0xfa6994daacfc687!8m2!3d10.0009074!4d76.3012592!16s%2Fg%2F11hcytfsdc!19sChIJhV51txYNCDsRh8bPqk2Zpg8?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 3.9,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "Global Appliances & Spares",
+          "cid": "10085849488440938050",
+          "placeId": "ChIJ4ZaLy0cNCDsRQs6TMKwi-Is",
+          "href": "https://www.google.com/maps/place/Global+Appliances+%26+Spares/data=!4m7!3m6!1s0x3b080d47cb8b96e1:0x8bf822ac3093ce42!8m2!3d10.00003!4d76.284023!16s%2Fg%2F11tt649rkf!19sChIJ4ZaLy0cNCDsRQs6TMKwi-Is?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": 57,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Fixsora Service Center",
+          "cid": "16616132468860872617",
+          "placeId": "ChIJy4kJlYANCDsRqWdJw3FcmOY",
+          "href": "https://www.google.com/maps/place/Fixsora+Service+Center/data=!4m7!3m6!1s0x3b080d80950989cb:0xe6985c71c34967a9!8m2!3d10.0147169!4d76.322762!16s%2Fg%2F11yx475wtn!19sChIJy4kJlYANCDsRqWdJw3FcmOY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Essen Techs",
+          "cid": "10422584105156359141",
+          "placeId": "ChIJ4QsLTosNCDsR5TN6vQV1pJA",
+          "href": "https://www.google.com/maps/place/Essen+Techs/data=!4m7!3m6!1s0x3b080d8b4e0b0be1:0x90a47505bd7a33e5!8m2!3d10.014182!4d76.326185!16s%2Fg%2F11yhfp8473!19sChIJ4QsLTosNCDsR5TN6vQV1pJA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 426,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "RepairTec Home Appliance Repair Service",
+          "cid": "3398445534839512353",
+          "placeId": "ChIJi_9NjXNzCDsRIR2fTDW0KS8",
+          "href": "https://www.google.com/maps/place/RepairTec+Home+Appliance+Repair+Service/data=!4m7!3m6!1s0x3b0873738d4dff8b:0x2f29b4354c9f1d21!8m2!3d9.9680356!4d76.318823!16s%2Fg%2F11ybq898js!19sChIJi_9NjXNzCDsRIR2fTDW0KS8?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 78,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "Cangen Tech",
+          "cid": "16357294582324940152",
+          "placeId": "ChIJ5fMX0HsNCDsReE3mCcLIAOM",
+          "href": "https://www.google.com/maps/place/Cangen+Tech/data=!4m7!3m6!1s0x3b080d7bd017f3e5:0xe300c8c209e64d78!8m2!3d10.0151325!4d76.3422718!16s%2Fg%2F11vqt2l89w!19sChIJ5fMX0HsNCDsReE3mCcLIAOM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 577,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "Smart Tech",
+          "cid": "9154645996671157766",
+          "placeId": "ChIJoRLniUENCDsRBkYJ1AfWC38",
+          "href": "https://www.google.com/maps/place/Smart+Tech/data=!4m7!3m6!1s0x3b080d4189e712a1:0x7f0bd607d4094606!8m2!3d10.0165819!4d76.3230012!16s%2Fg%2F11rkg81b_k!19sChIJoRLniUENCDsRBkYJ1AfWC38?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "We Tech Repair Service",
+          "cid": "1489396597400210878",
+          "placeId": "ChIJj1J3os4NCDsRvg23bVBmqxQ",
+          "href": "https://www.google.com/maps/place/We+Tech+Repair+Service/data=!4m7!3m6!1s0x3b080dcea277528f:0x14ab66506db70dbe!8m2!3d10.0081064!4d76.3227267!16s%2Fg%2F11zylvftnt!19sChIJj1J3os4NCDsRvg23bVBmqxQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": 58,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T07:49:28.368Z"
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "lat": 10.023891,
+      "lng": 76.318956,
+      "status": "ok",
+      "mapsRank": null,
+      "mapsTop": [
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+        "ChIJbXosjPgNCDsRke3Q3qIACvo",
+        "ChIJOcbhVskjDiwRIbvNWcKXaRc"
+      ],
+      "ads": [],
+      "listings": [
+        {
+          "name": "Washing machine repair kochi | Tech Repair",
+          "cid": "9023068957303364489",
+          "placeId": "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+          "href": "https://www.google.com/maps/place/Washing+machine+repair+kochi+%7C+Tech+Repair/data=!4m7!3m6!1s0x3b080defc9798a71:0x7d3861690febdb89!8m2!3d10.0144668!4d76.3258108!16s%2Fg%2F11zk3n0s5x!19sChIJcYp5ye8NCDsRidvrD2lhOH0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 592,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Washing Machine Repair Kochi | Kerala Repair",
+          "cid": "18017213958772026769",
+          "placeId": "ChIJbXosjPgNCDsRke3Q3qIACvo",
+          "href": "https://www.google.com/maps/place/Washing+Machine+Repair+Kochi+%7C+Kerala+Repair/data=!4m7!3m6!1s0x3b080df88c2c7a6d:0xfa0a00a2ded0ed91!8m2!3d10.0275975!4d76.3307746!16s%2Fg%2F11y9_zkrpz!19sChIJbXosjPgNCDsRke3Q3qIACvo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "repairmachine",
+          "cid": "1687046396413066017",
+          "placeId": "ChIJOcbhVskjDiwRIbvNWcKXaRc",
+          "href": "https://www.google.com/maps/place/repairmachine/data=!4m7!3m6!1s0x2c0e23c956e1c639:0x176997c259cdbb21!8m2!3d9.9545948!4d76.3168079!16s%2Fg%2F11txt2x2bt!19sChIJOcbhVskjDiwRIbvNWcKXaRc?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "A Square Home Appliance Services Kochi | AC & Washing Machine Services Kochi",
+          "cid": "379391657693030527",
+          "placeId": "ChIJ2Vv2UzkNCDsRfyiK27PeQwU",
+          "href": "https://www.google.com/maps/place/A+Square+Home+Appliance+Services+Kochi+%7C+AC+%26+Washing+Machine+Services+Kochi/data=!4m7!3m6!1s0x3b080d3953f65bd9:0x543deb3db8a287f!8m2!3d10.046753!4d76.3334924!16s%2Fg%2F11vdg79t_p!19sChIJ2Vv2UzkNCDsRfyiK27PeQwU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "ELECTROCARE",
+          "cid": "7610114376774809874",
+          "placeId": "ChIJg1sA388NCDsREnnBn7SOnGk",
+          "href": "https://www.google.com/maps/place/ELECTROCARE/data=!4m7!3m6!1s0x3b080dcfdf005b83:0x699c8eb49fc17912!8m2!3d10.0052144!4d76.2819443!16s%2Fg%2F11r6zpqw1n!19sChIJg1sA388NCDsREnnBn7SOnGk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 252,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "My Fix AC, TV, Fridge, Washing Machine Repair Solutions",
+          "cid": "3087560763484007748",
+          "placeId": "ChIJoUHHXv0NCDsRRO3l4Sc42So",
+          "href": "https://www.google.com/maps/place/My+Fix+AC,+TV,+Fridge,+Washing+Machine+Repair+Solutions/data=!4m7!3m6!1s0x3b080dfd5ec741a1:0x2ad93827e1e5ed44!8m2!3d9.9984028!4d76.2897657!16s%2Fg%2F11mkpdtwy6!19sChIJoUHHXv0NCDsRRO3l4Sc42So?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "Danjo Repair",
+          "cid": "7835745494749513459",
+          "placeId": "ChIJzSLx8dwNCDsR84bpDAMpvmw",
+          "href": "https://www.google.com/maps/place/Danjo+Repair/data=!4m7!3m6!1s0x3b080ddcf1f122cd:0x6cbe29030ce986f3!8m2!3d10.0215411!4d76.3293252!16s%2Fg%2F11s9cck92l!19sChIJzSLx8dwNCDsR84bpDAMpvmw?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": 135,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "Appliance Kerala",
+          "cid": "2939379685357953716",
+          "placeId": "ChIJ0_8RUZ7t-o8RtKLCFUDGyig",
+          "href": "https://www.google.com/maps/place/Appliance+Kerala/data=!4m7!3m6!1s0x8ffaed9e5111ffd3:0x28cac64015c2a2b4!8m2!3d9.9819403!4d76.3266519!16s%2Fg%2F11yjmmmz90!19sChIJ0_8RUZ7t-o8RtKLCFUDGyig?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Apex Fixcare",
+          "cid": "8077032374300566707",
+          "placeId": "ChIJTVt_RgQNCDsRs-SDhSZiF3A",
+          "href": "https://www.google.com/maps/place/Apex+Fixcare/data=!4m7!3m6!1s0x3b080d04467f5b4d:0x701762268583e4b3!8m2!3d9.9861064!4d76.315719!16s%2Fg%2F11nvy3v8tc!19sChIJTVt_RgQNCDsRs-SDhSZiF3A?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": 68,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "Home Tech World",
+          "cid": "8094195691078815289",
+          "placeId": "ChIJS74Ity8PCDsROQ5AnRhcVHA",
+          "href": "https://www.google.com/maps/place/Home+Tech+World/data=!4m7!3m6!1s0x3b080f2fb708be4b:0x70545c189d400e39!8m2!3d9.988695!4d76.2854511!16s%2Fg%2F11pxs3cw14!19sChIJS74Ity8PCDsROQ5AnRhcVHA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "Smart Home Repair",
+          "cid": "11957472389881495262",
+          "placeId": "ChIJMV-PelQNCDsR3n5tAsl58aU",
+          "href": "https://www.google.com/maps/place/Smart+Home+Repair/data=!4m7!3m6!1s0x3b080d547a8f5f31:0xa5f179c9026d7ede!8m2!3d10.0163748!4d76.3393431!16s%2Fg%2F11nvly1khk!19sChIJMV-PelQNCDsR3n5tAsl58aU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 52,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Eminent Repairs",
+          "cid": "1571523054539213544",
+          "placeId": "ChIJbVLtFCMNCDsR6IolTuQrzxU",
+          "href": "https://www.google.com/maps/place/Eminent+Repairs/data=!4m7!3m6!1s0x3b080d2314ed526d:0x15cf2be44e258ae8!8m2!3d10.0149087!4d76.3226779!16s%2Fg%2F11yt0kqcmd!19sChIJbVLtFCMNCDsR6IolTuQrzxU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 68,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "Global repairer",
+          "cid": "4671002358403839322",
+          "placeId": "ChIJ_1P5x2gNCDsRWjWsneW70kA",
+          "href": "https://www.google.com/maps/place/Global+repairer/data=!4m7!3m6!1s0x3b080d68c7f953ff:0x40d2bbe59dac355a!8m2!3d10.0042259!4d76.2797075!16s%2Fg%2F1ptz38t1p!19sChIJ_1P5x2gNCDsRWjWsneW70kA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "SR Electronics Washing Machine & Oven Repair",
+          "cid": "1127757315560162951",
+          "placeId": "ChIJhV51txYNCDsRh8bPqk2Zpg8",
+          "href": "https://www.google.com/maps/place/SR+Electronics+Washing+Machine+%26+Oven+Repair/data=!4m7!3m6!1s0x3b080d16b7755e85:0xfa6994daacfc687!8m2!3d10.0009074!4d76.3012592!16s%2Fg%2F11hcytfsdc!19sChIJhV51txYNCDsRh8bPqk2Zpg8?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 3.9,
+          "reviews": null,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Global Appliances & Spares",
+          "cid": "10085849488440938050",
+          "placeId": "ChIJ4ZaLy0cNCDsRQs6TMKwi-Is",
+          "href": "https://www.google.com/maps/place/Global+Appliances+%26+Spares/data=!4m7!3m6!1s0x3b080d47cb8b96e1:0x8bf822ac3093ce42!8m2!3d10.00003!4d76.284023!16s%2Fg%2F11tt649rkf!19sChIJ4ZaLy0cNCDsRQs6TMKwi-Is?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": 57,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Fixsora Service Center",
+          "cid": "16616132468860872617",
+          "placeId": "ChIJy4kJlYANCDsRqWdJw3FcmOY",
+          "href": "https://www.google.com/maps/place/Fixsora+Service+Center/data=!4m7!3m6!1s0x3b080d80950989cb:0xe6985c71c34967a9!8m2!3d10.0147169!4d76.322762!16s%2Fg%2F11yx475wtn!19sChIJy4kJlYANCDsRqWdJw3FcmOY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "Essen Techs",
+          "cid": "10422584105156359141",
+          "placeId": "ChIJ4QsLTosNCDsR5TN6vQV1pJA",
+          "href": "https://www.google.com/maps/place/Essen+Techs/data=!4m7!3m6!1s0x3b080d8b4e0b0be1:0x90a47505bd7a33e5!8m2!3d10.014182!4d76.326185!16s%2Fg%2F11yhfp8473!19sChIJ4QsLTosNCDsR5TN6vQV1pJA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 426,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "RepairTec Home Appliance Repair Service",
+          "cid": "3398445534839512353",
+          "placeId": "ChIJi_9NjXNzCDsRIR2fTDW0KS8",
+          "href": "https://www.google.com/maps/place/RepairTec+Home+Appliance+Repair+Service/data=!4m7!3m6!1s0x3b0873738d4dff8b:0x2f29b4354c9f1d21!8m2!3d9.9680356!4d76.318823!16s%2Fg%2F11ybq898js!19sChIJi_9NjXNzCDsRIR2fTDW0KS8?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 78,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "Cangen Tech",
+          "cid": "16357294582324940152",
+          "placeId": "ChIJ5fMX0HsNCDsReE3mCcLIAOM",
+          "href": "https://www.google.com/maps/place/Cangen+Tech/data=!4m7!3m6!1s0x3b080d7bd017f3e5:0xe300c8c209e64d78!8m2!3d10.0151325!4d76.3422718!16s%2Fg%2F11vqt2l89w!19sChIJ5fMX0HsNCDsReE3mCcLIAOM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 577,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "Smart Tech",
+          "cid": "9154645996671157766",
+          "placeId": "ChIJoRLniUENCDsRBkYJ1AfWC38",
+          "href": "https://www.google.com/maps/place/Smart+Tech/data=!4m7!3m6!1s0x3b080d4189e712a1:0x7f0bd607d4094606!8m2!3d10.0165819!4d76.3230012!16s%2Fg%2F11rkg81b_k!19sChIJoRLniUENCDsRBkYJ1AfWC38?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T07:50:18.946Z"
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "lat": 10.023891,
+      "lng": 76.33264,
+      "status": "ok",
+      "mapsRank": null,
+      "mapsTop": [
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+        "ChIJbXosjPgNCDsRke3Q3qIACvo",
+        "ChIJOcbhVskjDiwRIbvNWcKXaRc"
+      ],
+      "ads": [],
+      "listings": [
+        {
+          "name": "Washing machine repair kochi | Tech Repair",
+          "cid": "9023068957303364489",
+          "placeId": "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+          "href": "https://www.google.com/maps/place/Washing+machine+repair+kochi+%7C+Tech+Repair/data=!4m7!3m6!1s0x3b080defc9798a71:0x7d3861690febdb89!8m2!3d10.0144668!4d76.3258108!16s%2Fg%2F11zk3n0s5x!19sChIJcYp5ye8NCDsRidvrD2lhOH0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 592,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Washing Machine Repair Kochi | Kerala Repair",
+          "cid": "18017213958772026769",
+          "placeId": "ChIJbXosjPgNCDsRke3Q3qIACvo",
+          "href": "https://www.google.com/maps/place/Washing+Machine+Repair+Kochi+%7C+Kerala+Repair/data=!4m7!3m6!1s0x3b080df88c2c7a6d:0xfa0a00a2ded0ed91!8m2!3d10.0275975!4d76.3307746!16s%2Fg%2F11y9_zkrpz!19sChIJbXosjPgNCDsRke3Q3qIACvo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "repairmachine",
+          "cid": "1687046396413066017",
+          "placeId": "ChIJOcbhVskjDiwRIbvNWcKXaRc",
+          "href": "https://www.google.com/maps/place/repairmachine/data=!4m7!3m6!1s0x2c0e23c956e1c639:0x176997c259cdbb21!8m2!3d9.9545948!4d76.3168079!16s%2Fg%2F11txt2x2bt!19sChIJOcbhVskjDiwRIbvNWcKXaRc?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "A Square Home Appliance Services Kochi | AC & Washing Machine Services Kochi",
+          "cid": "379391657693030527",
+          "placeId": "ChIJ2Vv2UzkNCDsRfyiK27PeQwU",
+          "href": "https://www.google.com/maps/place/A+Square+Home+Appliance+Services+Kochi+%7C+AC+%26+Washing+Machine+Services+Kochi/data=!4m7!3m6!1s0x3b080d3953f65bd9:0x543deb3db8a287f!8m2!3d10.046753!4d76.3334924!16s%2Fg%2F11vdg79t_p!19sChIJ2Vv2UzkNCDsRfyiK27PeQwU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "ELECTROCARE",
+          "cid": "7610114376774809874",
+          "placeId": "ChIJg1sA388NCDsREnnBn7SOnGk",
+          "href": "https://www.google.com/maps/place/ELECTROCARE/data=!4m7!3m6!1s0x3b080dcfdf005b83:0x699c8eb49fc17912!8m2!3d10.0052144!4d76.2819443!16s%2Fg%2F11r6zpqw1n!19sChIJg1sA388NCDsREnnBn7SOnGk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 252,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "My Fix AC, TV, Fridge, Washing Machine Repair Solutions",
+          "cid": "3087560763484007748",
+          "placeId": "ChIJoUHHXv0NCDsRRO3l4Sc42So",
+          "href": "https://www.google.com/maps/place/My+Fix+AC,+TV,+Fridge,+Washing+Machine+Repair+Solutions/data=!4m7!3m6!1s0x3b080dfd5ec741a1:0x2ad93827e1e5ed44!8m2!3d9.9984028!4d76.2897657!16s%2Fg%2F11mkpdtwy6!19sChIJoUHHXv0NCDsRRO3l4Sc42So?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "Danjo Repair",
+          "cid": "7835745494749513459",
+          "placeId": "ChIJzSLx8dwNCDsR84bpDAMpvmw",
+          "href": "https://www.google.com/maps/place/Danjo+Repair/data=!4m7!3m6!1s0x3b080ddcf1f122cd:0x6cbe29030ce986f3!8m2!3d10.0215411!4d76.3293252!16s%2Fg%2F11s9cck92l!19sChIJzSLx8dwNCDsR84bpDAMpvmw?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": 135,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "Appliance Kerala",
+          "cid": "2939379685357953716",
+          "placeId": "ChIJ0_8RUZ7t-o8RtKLCFUDGyig",
+          "href": "https://www.google.com/maps/place/Appliance+Kerala/data=!4m7!3m6!1s0x8ffaed9e5111ffd3:0x28cac64015c2a2b4!8m2!3d9.9819403!4d76.3266519!16s%2Fg%2F11yjmmmz90!19sChIJ0_8RUZ7t-o8RtKLCFUDGyig?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Apex Fixcare",
+          "cid": "8077032374300566707",
+          "placeId": "ChIJTVt_RgQNCDsRs-SDhSZiF3A",
+          "href": "https://www.google.com/maps/place/Apex+Fixcare/data=!4m7!3m6!1s0x3b080d04467f5b4d:0x701762268583e4b3!8m2!3d9.9861064!4d76.315719!16s%2Fg%2F11nvy3v8tc!19sChIJTVt_RgQNCDsRs-SDhSZiF3A?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": 68,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "Home Tech World",
+          "cid": "8094195691078815289",
+          "placeId": "ChIJS74Ity8PCDsROQ5AnRhcVHA",
+          "href": "https://www.google.com/maps/place/Home+Tech+World/data=!4m7!3m6!1s0x3b080f2fb708be4b:0x70545c189d400e39!8m2!3d9.988695!4d76.2854511!16s%2Fg%2F11pxs3cw14!19sChIJS74Ity8PCDsROQ5AnRhcVHA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "Smart Home Repair",
+          "cid": "11957472389881495262",
+          "placeId": "ChIJMV-PelQNCDsR3n5tAsl58aU",
+          "href": "https://www.google.com/maps/place/Smart+Home+Repair/data=!4m7!3m6!1s0x3b080d547a8f5f31:0xa5f179c9026d7ede!8m2!3d10.0163748!4d76.3393431!16s%2Fg%2F11nvly1khk!19sChIJMV-PelQNCDsR3n5tAsl58aU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 52,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Eminent Repairs",
+          "cid": "1571523054539213544",
+          "placeId": "ChIJbVLtFCMNCDsR6IolTuQrzxU",
+          "href": "https://www.google.com/maps/place/Eminent+Repairs/data=!4m7!3m6!1s0x3b080d2314ed526d:0x15cf2be44e258ae8!8m2!3d10.0149087!4d76.3226779!16s%2Fg%2F11yt0kqcmd!19sChIJbVLtFCMNCDsR6IolTuQrzxU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 68,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "Global repairer",
+          "cid": "4671002358403839322",
+          "placeId": "ChIJ_1P5x2gNCDsRWjWsneW70kA",
+          "href": "https://www.google.com/maps/place/Global+repairer/data=!4m7!3m6!1s0x3b080d68c7f953ff:0x40d2bbe59dac355a!8m2!3d10.0042259!4d76.2797075!16s%2Fg%2F1ptz38t1p!19sChIJ_1P5x2gNCDsRWjWsneW70kA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "SR Electronics Washing Machine & Oven Repair",
+          "cid": "1127757315560162951",
+          "placeId": "ChIJhV51txYNCDsRh8bPqk2Zpg8",
+          "href": "https://www.google.com/maps/place/SR+Electronics+Washing+Machine+%26+Oven+Repair/data=!4m7!3m6!1s0x3b080d16b7755e85:0xfa6994daacfc687!8m2!3d10.0009074!4d76.3012592!16s%2Fg%2F11hcytfsdc!19sChIJhV51txYNCDsRh8bPqk2Zpg8?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 3.9,
+          "reviews": null,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Global Appliances & Spares",
+          "cid": "10085849488440938050",
+          "placeId": "ChIJ4ZaLy0cNCDsRQs6TMKwi-Is",
+          "href": "https://www.google.com/maps/place/Global+Appliances+%26+Spares/data=!4m7!3m6!1s0x3b080d47cb8b96e1:0x8bf822ac3093ce42!8m2!3d10.00003!4d76.284023!16s%2Fg%2F11tt649rkf!19sChIJ4ZaLy0cNCDsRQs6TMKwi-Is?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": 57,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Fixsora Service Center",
+          "cid": "16616132468860872617",
+          "placeId": "ChIJy4kJlYANCDsRqWdJw3FcmOY",
+          "href": "https://www.google.com/maps/place/Fixsora+Service+Center/data=!4m7!3m6!1s0x3b080d80950989cb:0xe6985c71c34967a9!8m2!3d10.0147169!4d76.322762!16s%2Fg%2F11yx475wtn!19sChIJy4kJlYANCDsRqWdJw3FcmOY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "Essen Techs",
+          "cid": "10422584105156359141",
+          "placeId": "ChIJ4QsLTosNCDsR5TN6vQV1pJA",
+          "href": "https://www.google.com/maps/place/Essen+Techs/data=!4m7!3m6!1s0x3b080d8b4e0b0be1:0x90a47505bd7a33e5!8m2!3d10.014182!4d76.326185!16s%2Fg%2F11yhfp8473!19sChIJ4QsLTosNCDsR5TN6vQV1pJA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 426,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "RepairTec Home Appliance Repair Service",
+          "cid": "3398445534839512353",
+          "placeId": "ChIJi_9NjXNzCDsRIR2fTDW0KS8",
+          "href": "https://www.google.com/maps/place/RepairTec+Home+Appliance+Repair+Service/data=!4m7!3m6!1s0x3b0873738d4dff8b:0x2f29b4354c9f1d21!8m2!3d9.9680356!4d76.318823!16s%2Fg%2F11ybq898js!19sChIJi_9NjXNzCDsRIR2fTDW0KS8?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 78,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "Cangen Tech",
+          "cid": "16357294582324940152",
+          "placeId": "ChIJ5fMX0HsNCDsReE3mCcLIAOM",
+          "href": "https://www.google.com/maps/place/Cangen+Tech/data=!4m7!3m6!1s0x3b080d7bd017f3e5:0xe300c8c209e64d78!8m2!3d10.0151325!4d76.3422718!16s%2Fg%2F11vqt2l89w!19sChIJ5fMX0HsNCDsReE3mCcLIAOM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 577,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "Smart Tech",
+          "cid": "9154645996671157766",
+          "placeId": "ChIJoRLniUENCDsRBkYJ1AfWC38",
+          "href": "https://www.google.com/maps/place/Smart+Tech/data=!4m7!3m6!1s0x3b080d4189e712a1:0x7f0bd607d4094606!8m2!3d10.0165819!4d76.3230012!16s%2Fg%2F11rkg81b_k!19sChIJoRLniUENCDsRBkYJ1AfWC38?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T07:51:07.223Z"
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "lat": 10.023891,
+      "lng": 76.346324,
+      "status": "ok",
+      "mapsRank": null,
+      "mapsTop": [
+        "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+        "ChIJbXosjPgNCDsRke3Q3qIACvo",
+        "ChIJOcbhVskjDiwRIbvNWcKXaRc"
+      ],
+      "ads": [],
+      "listings": [
+        {
+          "name": "Washing machine repair kochi | Tech Repair",
+          "cid": "9023068957303364489",
+          "placeId": "ChIJcYp5ye8NCDsRidvrD2lhOH0",
+          "href": "https://www.google.com/maps/place/Washing+machine+repair+kochi+%7C+Tech+Repair/data=!4m7!3m6!1s0x3b080defc9798a71:0x7d3861690febdb89!8m2!3d10.0144668!4d76.3258108!16s%2Fg%2F11zk3n0s5x!19sChIJcYp5ye8NCDsRidvrD2lhOH0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 592,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Washing Machine Repair Kochi | Kerala Repair",
+          "cid": "18017213958772026769",
+          "placeId": "ChIJbXosjPgNCDsRke3Q3qIACvo",
+          "href": "https://www.google.com/maps/place/Washing+Machine+Repair+Kochi+%7C+Kerala+Repair/data=!4m7!3m6!1s0x3b080df88c2c7a6d:0xfa0a00a2ded0ed91!8m2!3d10.0275975!4d76.3307746!16s%2Fg%2F11y9_zkrpz!19sChIJbXosjPgNCDsRke3Q3qIACvo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "repairmachine",
+          "cid": "1687046396413066017",
+          "placeId": "ChIJOcbhVskjDiwRIbvNWcKXaRc",
+          "href": "https://www.google.com/maps/place/repairmachine/data=!4m7!3m6!1s0x2c0e23c956e1c639:0x176997c259cdbb21!8m2!3d9.9545948!4d76.3168079!16s%2Fg%2F11txt2x2bt!19sChIJOcbhVskjDiwRIbvNWcKXaRc?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "A Square Home Appliance Services Kochi | AC & Washing Machine Services Kochi",
+          "cid": "379391657693030527",
+          "placeId": "ChIJ2Vv2UzkNCDsRfyiK27PeQwU",
+          "href": "https://www.google.com/maps/place/A+Square+Home+Appliance+Services+Kochi+%7C+AC+%26+Washing+Machine+Services+Kochi/data=!4m7!3m6!1s0x3b080d3953f65bd9:0x543deb3db8a287f!8m2!3d10.046753!4d76.3334924!16s%2Fg%2F11vdg79t_p!19sChIJ2Vv2UzkNCDsRfyiK27PeQwU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "ELECTROCARE",
+          "cid": "7610114376774809874",
+          "placeId": "ChIJg1sA388NCDsREnnBn7SOnGk",
+          "href": "https://www.google.com/maps/place/ELECTROCARE/data=!4m7!3m6!1s0x3b080dcfdf005b83:0x699c8eb49fc17912!8m2!3d10.0052144!4d76.2819443!16s%2Fg%2F11r6zpqw1n!19sChIJg1sA388NCDsREnnBn7SOnGk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 252,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "My Fix AC, TV, Fridge, Washing Machine Repair Solutions",
+          "cid": "3087560763484007748",
+          "placeId": "ChIJoUHHXv0NCDsRRO3l4Sc42So",
+          "href": "https://www.google.com/maps/place/My+Fix+AC,+TV,+Fridge,+Washing+Machine+Repair+Solutions/data=!4m7!3m6!1s0x3b080dfd5ec741a1:0x2ad93827e1e5ed44!8m2!3d9.9984028!4d76.2897657!16s%2Fg%2F11mkpdtwy6!19sChIJoUHHXv0NCDsRRO3l4Sc42So?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "Danjo Repair",
+          "cid": "7835745494749513459",
+          "placeId": "ChIJzSLx8dwNCDsR84bpDAMpvmw",
+          "href": "https://www.google.com/maps/place/Danjo+Repair/data=!4m7!3m6!1s0x3b080ddcf1f122cd:0x6cbe29030ce986f3!8m2!3d10.0215411!4d76.3293252!16s%2Fg%2F11s9cck92l!19sChIJzSLx8dwNCDsR84bpDAMpvmw?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": 135,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "Appliance Kerala",
+          "cid": "2939379685357953716",
+          "placeId": "ChIJ0_8RUZ7t-o8RtKLCFUDGyig",
+          "href": "https://www.google.com/maps/place/Appliance+Kerala/data=!4m7!3m6!1s0x8ffaed9e5111ffd3:0x28cac64015c2a2b4!8m2!3d9.9819403!4d76.3266519!16s%2Fg%2F11yjmmmz90!19sChIJ0_8RUZ7t-o8RtKLCFUDGyig?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Apex Fixcare",
+          "cid": "8077032374300566707",
+          "placeId": "ChIJTVt_RgQNCDsRs-SDhSZiF3A",
+          "href": "https://www.google.com/maps/place/Apex+Fixcare/data=!4m7!3m6!1s0x3b080d04467f5b4d:0x701762268583e4b3!8m2!3d9.9861064!4d76.315719!16s%2Fg%2F11nvy3v8tc!19sChIJTVt_RgQNCDsRs-SDhSZiF3A?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": 68,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "Home Tech World",
+          "cid": "8094195691078815289",
+          "placeId": "ChIJS74Ity8PCDsROQ5AnRhcVHA",
+          "href": "https://www.google.com/maps/place/Home+Tech+World/data=!4m7!3m6!1s0x3b080f2fb708be4b:0x70545c189d400e39!8m2!3d9.988695!4d76.2854511!16s%2Fg%2F11pxs3cw14!19sChIJS74Ity8PCDsROQ5AnRhcVHA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "Smart Home Repair",
+          "cid": "11957472389881495262",
+          "placeId": "ChIJMV-PelQNCDsR3n5tAsl58aU",
+          "href": "https://www.google.com/maps/place/Smart+Home+Repair/data=!4m7!3m6!1s0x3b080d547a8f5f31:0xa5f179c9026d7ede!8m2!3d10.0163748!4d76.3393431!16s%2Fg%2F11nvly1khk!19sChIJMV-PelQNCDsR3n5tAsl58aU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 52,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Eminent Repairs",
+          "cid": "1571523054539213544",
+          "placeId": "ChIJbVLtFCMNCDsR6IolTuQrzxU",
+          "href": "https://www.google.com/maps/place/Eminent+Repairs/data=!4m7!3m6!1s0x3b080d2314ed526d:0x15cf2be44e258ae8!8m2!3d10.0149087!4d76.3226779!16s%2Fg%2F11yt0kqcmd!19sChIJbVLtFCMNCDsR6IolTuQrzxU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 68,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "Global repairer",
+          "cid": "4671002358403839322",
+          "placeId": "ChIJ_1P5x2gNCDsRWjWsneW70kA",
+          "href": "https://www.google.com/maps/place/Global+repairer/data=!4m7!3m6!1s0x3b080d68c7f953ff:0x40d2bbe59dac355a!8m2!3d10.0042259!4d76.2797075!16s%2Fg%2F1ptz38t1p!19sChIJ_1P5x2gNCDsRWjWsneW70kA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "SR Electronics Washing Machine & Oven Repair",
+          "cid": "1127757315560162951",
+          "placeId": "ChIJhV51txYNCDsRh8bPqk2Zpg8",
+          "href": "https://www.google.com/maps/place/SR+Electronics+Washing+Machine+%26+Oven+Repair/data=!4m7!3m6!1s0x3b080d16b7755e85:0xfa6994daacfc687!8m2!3d10.0009074!4d76.3012592!16s%2Fg%2F11hcytfsdc!19sChIJhV51txYNCDsRh8bPqk2Zpg8?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 3.9,
+          "reviews": null,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Global Appliances & Spares",
+          "cid": "10085849488440938050",
+          "placeId": "ChIJ4ZaLy0cNCDsRQs6TMKwi-Is",
+          "href": "https://www.google.com/maps/place/Global+Appliances+%26+Spares/data=!4m7!3m6!1s0x3b080d47cb8b96e1:0x8bf822ac3093ce42!8m2!3d10.00003!4d76.284023!16s%2Fg%2F11tt649rkf!19sChIJ4ZaLy0cNCDsRQs6TMKwi-Is?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.3,
+          "reviews": 57,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Fixsora Service Center",
+          "cid": "16616132468860872617",
+          "placeId": "ChIJy4kJlYANCDsRqWdJw3FcmOY",
+          "href": "https://www.google.com/maps/place/Fixsora+Service+Center/data=!4m7!3m6!1s0x3b080d80950989cb:0xe6985c71c34967a9!8m2!3d10.0147169!4d76.322762!16s%2Fg%2F11yx475wtn!19sChIJy4kJlYANCDsRqWdJw3FcmOY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "Essen Techs",
+          "cid": "10422584105156359141",
+          "placeId": "ChIJ4QsLTosNCDsR5TN6vQV1pJA",
+          "href": "https://www.google.com/maps/place/Essen+Techs/data=!4m7!3m6!1s0x3b080d8b4e0b0be1:0x90a47505bd7a33e5!8m2!3d10.014182!4d76.326185!16s%2Fg%2F11yhfp8473!19sChIJ4QsLTosNCDsR5TN6vQV1pJA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 426,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "RepairTec Home Appliance Repair Service",
+          "cid": "3398445534839512353",
+          "placeId": "ChIJi_9NjXNzCDsRIR2fTDW0KS8",
+          "href": "https://www.google.com/maps/place/RepairTec+Home+Appliance+Repair+Service/data=!4m7!3m6!1s0x3b0873738d4dff8b:0x2f29b4354c9f1d21!8m2!3d9.9680356!4d76.318823!16s%2Fg%2F11ybq898js!19sChIJi_9NjXNzCDsRIR2fTDW0KS8?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": 78,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "Cangen Tech",
+          "cid": "16357294582324940152",
+          "placeId": "ChIJ5fMX0HsNCDsReE3mCcLIAOM",
+          "href": "https://www.google.com/maps/place/Cangen+Tech/data=!4m7!3m6!1s0x3b080d7bd017f3e5:0xe300c8c209e64d78!8m2!3d10.0151325!4d76.3422718!16s%2Fg%2F11vqt2l89w!19sChIJ5fMX0HsNCDsReE3mCcLIAOM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": 577,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "Smart Tech",
+          "cid": "9154645996671157766",
+          "placeId": "ChIJoRLniUENCDsRBkYJ1AfWC38",
+          "href": "https://www.google.com/maps/place/Smart+Tech/data=!4m7!3m6!1s0x3b080d4189e712a1:0x7f0bd607d4094606!8m2!3d10.0165819!4d76.3230012!16s%2Fg%2F11rkg81b_k!19sChIJoRLniUENCDsRBkYJ1AfWC38?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T07:51:34.959Z"
+    }
+  ]
+}

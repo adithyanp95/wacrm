@@ -1,0 +1,2193 @@
+{
+  "keyword": "massage spa",
+  "zoom": 13,
+  "provider": "rank-worker",
+  "device": "desktop",
+  "status": "ok",
+  "target": {
+    "cid": "9572544303205532181",
+    "name": "Lavish Wellness Spa & Salon",
+    "placeId": null
+  },
+  "grid": {
+    "lat": 11.2682673,
+    "lng": 75.7786584,
+    "size": 3,
+    "spacingKm": 1.5
+  },
+  "startedAt": "2026-12-01T06:17:46.629Z",
+  "finishedAt": "2026-12-01T06:22:48.103Z",
+  "durationS": 301,
+  "searches": 9,
+  "summary": {
+    "found": 0,
+    "inTop3": 0,
+    "averageRank": null,
+    "total": 9,
+    "parseErrors": 0,
+    "blocked": 0,
+    "skipped": 0
+  },
+  "cells": [
+    {
+      "row": 0,
+      "col": 0,
+      "lat": 11.281742,
+      "lng": 75.764919,
+      "status": "ok",
+      "mapsRank": null,
+      "mapsTop": [
+        "ChIJPRzioVpbpjsRWZ675KrUL10",
+        "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+        "ChIJkQe7RXBdpjsRLyqsa8w82T4"
+      ],
+      "ads": [
+        "Triphala spa",
+        "Yooma Wellness Spa"
+      ],
+      "listings": [
+        {
+          "name": "Triphala spa",
+          "cid": "11212250456014836071",
+          "placeId": "ChIJJdwNx3BZpjsRZ9F5e2LqmZs",
+          "href": "https://www.google.com/maps/place/Triphala+spa/data=!4m7!3m6!1s0x3ba65970c70ddc25:0x9b99ea627b79d167!8m2!3d11.256885!4d75.804932!16s%2Fg%2F11vjnv4gx4!19sChIJJdwNx3BZpjsRZ9F5e2LqmZs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Yooma Wellness Spa",
+          "cid": "1329576454077968988",
+          "placeId": "ChIJT_zg3JhZpjsRXHIKl72acxI",
+          "href": "https://www.google.com/maps/place/Yooma+Wellness+Spa/data=!4m7!3m6!1s0x3ba65998dce0fc4f:0x12739abd970a725c!8m2!3d11.255283!4d75.800102!16s%2Fg%2F11xrdt4jtd!19sChIJT_zg3JhZpjsRXHIKl72acxI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Top Ten Massage Center And Spa",
+          "cid": "6714819399879728729",
+          "placeId": "ChIJPRzioVpbpjsRWZ675KrUL10",
+          "href": "https://www.google.com/maps/place/Top+Ten+Massage+Center+And+Spa/data=!4m7!3m6!1s0x3ba65b5aa1e21c3d:0x5d2fd4aae4bb9e59!8m2!3d11.2698608!4d75.8266118!16s%2Fg%2F11xycrbvpx!19sChIJPRzioVpbpjsRWZ675KrUL10?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Ayurvitha Wellness SPA",
+          "cid": "9720909458364803656",
+          "placeId": "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+          "href": "https://www.google.com/maps/place/Ayurvitha+Wellness+SPA/data=!4m7!3m6!1s0x3ba65b93b10f8bab:0x86e79ba61791aa48!8m2!3d11.2683028!4d75.8209607!16s%2Fg%2F11n499b7sk!19sChIJq4sPsZNbpjsRSKqRF6ab54Y?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "Laavender Wellness & Herbal Spa",
+          "cid": "4528717748975184431",
+          "placeId": "ChIJkQe7RXBdpjsRLyqsa8w82T4",
+          "href": "https://www.google.com/maps/place/Laavender+Wellness+%26+Herbal+Spa/data=!4m7!3m6!1s0x3ba65d7045bb0791:0x3ed93ccc6bac2a2f!8m2!3d11.2714963!4d75.824897!16s%2Fg%2F11wqj7ncgp!19sChIJkQe7RXBdpjsRLyqsa8w82T4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "FLAUNT Styling Lounge & SPA",
+          "cid": "3247451436317902635",
+          "placeId": "ChIJ7eLSv_VbpjsRK4cPJ-BDES0",
+          "href": "https://www.google.com/maps/place/FLAUNT+Styling+Lounge+%26+SPA/data=!4m7!3m6!1s0x3ba65bf5bfd2e2ed:0x2d1143e0270f872b!8m2!3d11.2699423!4d75.8277733!16s%2Fg%2F11cn2mdw20!19sChIJ7eLSv_VbpjsRK4cPJ-BDES0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "House Of Tress (HoT) Unisex Salon",
+          "cid": "1839015431494498948",
+          "placeId": "ChIJS_N5ZABbpjsRhPqwmsp-hRk",
+          "href": "https://www.google.com/maps/place/House+Of+Tress+%28HoT%29+Unisex+Salon/data=!4m7!3m6!1s0x3ba65b006479f34b:0x19857eca9ab0fa84!8m2!3d11.2694869!4d75.8258752!16s%2Fg%2F11n4vc9nhr!19sChIJS_N5ZABbpjsRhPqwmsp-hRk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "Riverday Ayurvedic wellness and spa Chevayur Kozhikode",
+          "cid": "8661277831644649329",
+          "placeId": "ChIJeZRsw08_eIkRcRclaEwKM3g",
+          "href": "https://www.google.com/maps/place/Riverday+Ayurvedic+wellness+and+spa+Chevayur+Kozhikode/data=!4m7!3m6!1s0x89783f4fc36c9479:0x78330a4c68251771!8m2!3d11.2729363!4d75.8189981!16s%2Fg%2F11y6d5t3g6!19sChIJeZRsw08_eIkRcRclaEwKM3g?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "She Ayurveda Calicut",
+          "cid": "3510281586794739936",
+          "placeId": "ChIJF3wvoAtbpjsR4Lh-QoEGtzA",
+          "href": "https://www.google.com/maps/place/She+Ayurveda+Calicut/data=!4m7!3m6!1s0x3ba65b0ba02f7c17:0x30b70681427eb8e0!8m2!3d11.2694752!4d75.8247187!16s%2Fg%2F11g0h1lwmy!19sChIJF3wvoAtbpjsR4Lh-QoEGtzA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "VIbe Massage Center",
+          "cid": "6677349640033658572",
+          "placeId": "ChIJSWUVjOZbpjsRzOZJlx62qlw",
+          "href": "https://www.google.com/maps/place/VIbe+Massage+Center/data=!4m7!3m6!1s0x3ba65be68c156549:0x5caab61e9749e6cc!8m2!3d11.2703682!4d75.8299933!16s%2Fg%2F11srz4h6cx!19sChIJSWUVjOZbpjsRzOZJlx62qlw?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 3.3,
+          "reviews": null,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Wellness7 Spa and Salon",
+          "cid": "11774020669589846506",
+          "placeId": "ChIJx_Z_0XxdpjsR6nkC5Wq5ZaM",
+          "href": "https://www.google.com/maps/place/Wellness7+Spa+and+Salon/data=!4m7!3m6!1s0x3ba65d7cd17ff6c7:0xa365b96ae50279ea!8m2!3d11.2765988!4d75.808924!16s%2Fg%2F11mpszqk1y!19sChIJx_Z_0XxdpjsR6nkC5Wq5ZaM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "Beach Wellness Spa",
+          "cid": "3985724003700466112",
+          "placeId": "ChIJV2YmUhFZpjsRwGFQNd0iUDc",
+          "href": "https://www.google.com/maps/place/Beach+Wellness+Spa/data=!4m7!3m6!1s0x3ba6591152266657:0x375022dd355061c0!8m2!3d11.2481698!4d75.8005648!16s%2Fg%2F11mrzyn69b!19sChIJV2YmUhFZpjsRwGFQNd0iUDc?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "Coral Wellness Spa Calicut",
+          "cid": "11711326786269945227",
+          "placeId": "ChIJqcLGLg9bpjsRix0jsKn9hqI",
+          "href": "https://www.google.com/maps/place/Coral+Wellness+Spa+Calicut/data=!4m7!3m6!1s0x3ba65b0f2ec6c2a9:0xa286fda9b0231d8b!8m2!3d11.2457056!4d75.8367915!16s%2Fg%2F11z71xyfhx!19sChIJqcLGLg9bpjsRix0jsKn9hqI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Triphala spa",
+          "cid": "11212250456014836071",
+          "placeId": "ChIJJdwNx3BZpjsRZ9F5e2LqmZs",
+          "href": "https://www.google.com/maps/place/Triphala+spa/data=!4m7!3m6!1s0x3ba65970c70ddc25:0x9b99ea627b79d167!8m2!3d11.2568854!4d75.8049322!16s%2Fg%2F11vjnv4gx4!19sChIJJdwNx3BZpjsRZ9F5e2LqmZs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "Reva Wellness Spa In Calicut",
+          "cid": "14602107573105588151",
+          "placeId": "ChIJAbB2RgNfpjsRt_f_8ngbpco",
+          "href": "https://www.google.com/maps/place/Reva+Wellness+Spa+In+Calicut/data=!4m7!3m6!1s0x3ba65f034676b001:0xcaa51b78f2fff7b7!8m2!3d11.2867814!4d75.7958567!16s%2Fg%2F11z7rtj5wz!19sChIJAbB2RgNfpjsRt_f_8ngbpco?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "Dhara Wellness And Spa",
+          "cid": "5428351092779595701",
+          "placeId": "ChIJOVEAs_dbpjsRtTc76Y5gVUs",
+          "href": "https://www.google.com/maps/place/Dhara+Wellness+And+Spa/data=!4m7!3m6!1s0x3ba65bf7b3005139:0x4b55608ee93b37b5!8m2!3d11.2692184!4d75.8212917!16s%2Fg%2F11xrlv7zm8!19sChIJOVEAs_dbpjsRtTc76Y5gVUs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": null,
+          "reviews": null,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Ayur spa , Thondayad",
+          "cid": "8365035312699821719",
+          "placeId": "ChIJpaN3-ZBbpjsRl04SC0yTFnQ",
+          "href": "https://www.google.com/maps/place/Ayur+spa+,+Thondayad/data=!4m7!3m6!1s0x3ba65b90f977a3a5:0x7416934c0b124e97!8m2!3d11.2656095!4d75.8143819!16s%2Fg%2F11sf5kcy9g!19sChIJpaN3-ZBbpjsRl04SC0yTFnQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Vaiga Massage SPA",
+          "cid": "4949254214498740465",
+          "placeId": "ChIJ34DUGgBZpjsR8WhNXnxIr0Q",
+          "href": "https://www.google.com/maps/place/Vaiga+Massage+SPA/data=!4m7!3m6!1s0x3ba659001ad480df:0x44af487c5e4d68f1!8m2!3d11.2686111!4d75.7899498!16s%2Fg%2F11vywhmkc_!19sChIJ34DUGgBZpjsR8WhNXnxIr0Q?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "Beauty Spot Wellness Spa",
+          "cid": "3083192930486357894",
+          "placeId": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+          "href": "https://www.google.com/maps/place/Beauty+Spot+Wellness+Spa/data=!4m7!3m6!1s0x3ba65940b486c627:0x2ac9b3a283a28f86!8m2!3d11.2425358!4d75.80158!16s%2Fg%2F11sdz3p5cm!19sChIJJ8aGtEBZpjsRho-ig6KzySo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "Orange Wellness Spa & Salon Calicut",
+          "cid": "11159185174176833925",
+          "placeId": "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo",
+          "href": "https://www.google.com/maps/place/Orange+Wellness+Spa+%26+Salon+Calicut/data=!4m7!3m6!1s0x3ba6596647a0111f:0x9add63cac19da185!8m2!3d11.2715304!4d75.7835134!16s%2Fg%2F11fmz9cc1k!19sChIJHxGgR2ZZpjsRhaGdwcpj3Zo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "SATWIK SPA",
+          "cid": "12668234122745575563",
+          "placeId": "ChIJqbHbV5ZbpjsRi3i7wdCbzq8",
+          "href": "https://www.google.com/maps/place/SATWIK+SPA/data=!4m7!3m6!1s0x3ba65b9657dbb1a9:0xafce9bd0c1bb788b!8m2!3d11.2529321!4d75.8293464!16s%2Fg%2F11vclw65dp!19sChIJqbHbV5ZbpjsRi3i7wdCbzq8?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "Angels Beauty Parlour & Makeup Artist",
+          "cid": "17787317770587209853",
+          "placeId": "ChIJqY2SuPVbpjsRfQDYZkU_2fY",
+          "href": "https://www.google.com/maps/place/Angels+Beauty+Parlour+%26+Makeup+Artist/data=!4m7!3m6!1s0x3ba65bf5b8928da9:0xf6d93f4566d8007d!8m2!3d11.2701774!4d75.8263667!16s%2Fg%2F11b6brf3b3!19sChIJqY2SuPVbpjsRfQDYZkU_2fY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T06:17:56.700Z"
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "lat": 11.281742,
+      "lng": 75.778658,
+      "status": "ok",
+      "mapsRank": null,
+      "mapsTop": [
+        "ChIJPRzioVpbpjsRWZ675KrUL10",
+        "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+        "ChIJkQe7RXBdpjsRLyqsa8w82T4"
+      ],
+      "ads": [
+        "Triphala spa",
+        "Ayurvitha Wellness SPA"
+      ],
+      "listings": [
+        {
+          "name": "Triphala spa",
+          "cid": "11212250456014836071",
+          "placeId": "ChIJJdwNx3BZpjsRZ9F5e2LqmZs",
+          "href": "https://www.google.com/maps/place/Triphala+spa/data=!4m7!3m6!1s0x3ba65970c70ddc25:0x9b99ea627b79d167!8m2!3d11.256885!4d75.804932!16s%2Fg%2F11vjnv4gx4!19sChIJJdwNx3BZpjsRZ9F5e2LqmZs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Ayurvitha Wellness SPA",
+          "cid": "9720909458364803656",
+          "placeId": "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+          "href": "https://www.google.com/maps/place/Ayurvitha+Wellness+SPA/data=!4m7!3m6!1s0x3ba65b93b10f8bab:0x86e79ba61791aa48!8m2!3d11.268303!4d75.820961!16s%2Fg%2F11n499b7sk!19sChIJq4sPsZNbpjsRSKqRF6ab54Y?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Top Ten Massage Center And Spa",
+          "cid": "6714819399879728729",
+          "placeId": "ChIJPRzioVpbpjsRWZ675KrUL10",
+          "href": "https://www.google.com/maps/place/Top+Ten+Massage+Center+And+Spa/data=!4m7!3m6!1s0x3ba65b5aa1e21c3d:0x5d2fd4aae4bb9e59!8m2!3d11.2698608!4d75.8266118!16s%2Fg%2F11xycrbvpx!19sChIJPRzioVpbpjsRWZ675KrUL10?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Ayurvitha Wellness SPA",
+          "cid": "9720909458364803656",
+          "placeId": "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+          "href": "https://www.google.com/maps/place/Ayurvitha+Wellness+SPA/data=!4m7!3m6!1s0x3ba65b93b10f8bab:0x86e79ba61791aa48!8m2!3d11.2683028!4d75.8209607!16s%2Fg%2F11n499b7sk!19sChIJq4sPsZNbpjsRSKqRF6ab54Y?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "Laavender Wellness & Herbal Spa",
+          "cid": "4528717748975184431",
+          "placeId": "ChIJkQe7RXBdpjsRLyqsa8w82T4",
+          "href": "https://www.google.com/maps/place/Laavender+Wellness+%26+Herbal+Spa/data=!4m7!3m6!1s0x3ba65d7045bb0791:0x3ed93ccc6bac2a2f!8m2!3d11.2714963!4d75.824897!16s%2Fg%2F11wqj7ncgp!19sChIJkQe7RXBdpjsRLyqsa8w82T4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "FLAUNT Styling Lounge & SPA",
+          "cid": "3247451436317902635",
+          "placeId": "ChIJ7eLSv_VbpjsRK4cPJ-BDES0",
+          "href": "https://www.google.com/maps/place/FLAUNT+Styling+Lounge+%26+SPA/data=!4m7!3m6!1s0x3ba65bf5bfd2e2ed:0x2d1143e0270f872b!8m2!3d11.2699423!4d75.8277733!16s%2Fg%2F11cn2mdw20!19sChIJ7eLSv_VbpjsRK4cPJ-BDES0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "House Of Tress (HoT) Unisex Salon",
+          "cid": "1839015431494498948",
+          "placeId": "ChIJS_N5ZABbpjsRhPqwmsp-hRk",
+          "href": "https://www.google.com/maps/place/House+Of+Tress+%28HoT%29+Unisex+Salon/data=!4m7!3m6!1s0x3ba65b006479f34b:0x19857eca9ab0fa84!8m2!3d11.2694869!4d75.8258752!16s%2Fg%2F11n4vc9nhr!19sChIJS_N5ZABbpjsRhPqwmsp-hRk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "Riverday Ayurvedic wellness and spa Chevayur Kozhikode",
+          "cid": "8661277831644649329",
+          "placeId": "ChIJeZRsw08_eIkRcRclaEwKM3g",
+          "href": "https://www.google.com/maps/place/Riverday+Ayurvedic+wellness+and+spa+Chevayur+Kozhikode/data=!4m7!3m6!1s0x89783f4fc36c9479:0x78330a4c68251771!8m2!3d11.2729363!4d75.8189981!16s%2Fg%2F11y6d5t3g6!19sChIJeZRsw08_eIkRcRclaEwKM3g?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "She Ayurveda Calicut",
+          "cid": "3510281586794739936",
+          "placeId": "ChIJF3wvoAtbpjsR4Lh-QoEGtzA",
+          "href": "https://www.google.com/maps/place/She+Ayurveda+Calicut/data=!4m7!3m6!1s0x3ba65b0ba02f7c17:0x30b70681427eb8e0!8m2!3d11.2694752!4d75.8247187!16s%2Fg%2F11g0h1lwmy!19sChIJF3wvoAtbpjsR4Lh-QoEGtzA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "VIbe Massage Center",
+          "cid": "6677349640033658572",
+          "placeId": "ChIJSWUVjOZbpjsRzOZJlx62qlw",
+          "href": "https://www.google.com/maps/place/VIbe+Massage+Center/data=!4m7!3m6!1s0x3ba65be68c156549:0x5caab61e9749e6cc!8m2!3d11.2703682!4d75.8299933!16s%2Fg%2F11srz4h6cx!19sChIJSWUVjOZbpjsRzOZJlx62qlw?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 3.3,
+          "reviews": null,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Wellness7 Spa and Salon",
+          "cid": "11774020669589846506",
+          "placeId": "ChIJx_Z_0XxdpjsR6nkC5Wq5ZaM",
+          "href": "https://www.google.com/maps/place/Wellness7+Spa+and+Salon/data=!4m7!3m6!1s0x3ba65d7cd17ff6c7:0xa365b96ae50279ea!8m2!3d11.2765988!4d75.808924!16s%2Fg%2F11mpszqk1y!19sChIJx_Z_0XxdpjsR6nkC5Wq5ZaM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "Beach Wellness Spa",
+          "cid": "3985724003700466112",
+          "placeId": "ChIJV2YmUhFZpjsRwGFQNd0iUDc",
+          "href": "https://www.google.com/maps/place/Beach+Wellness+Spa/data=!4m7!3m6!1s0x3ba6591152266657:0x375022dd355061c0!8m2!3d11.2481698!4d75.8005648!16s%2Fg%2F11mrzyn69b!19sChIJV2YmUhFZpjsRwGFQNd0iUDc?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "Coral Wellness Spa Calicut",
+          "cid": "11711326786269945227",
+          "placeId": "ChIJqcLGLg9bpjsRix0jsKn9hqI",
+          "href": "https://www.google.com/maps/place/Coral+Wellness+Spa+Calicut/data=!4m7!3m6!1s0x3ba65b0f2ec6c2a9:0xa286fda9b0231d8b!8m2!3d11.2457056!4d75.8367915!16s%2Fg%2F11z71xyfhx!19sChIJqcLGLg9bpjsRix0jsKn9hqI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Triphala spa",
+          "cid": "11212250456014836071",
+          "placeId": "ChIJJdwNx3BZpjsRZ9F5e2LqmZs",
+          "href": "https://www.google.com/maps/place/Triphala+spa/data=!4m7!3m6!1s0x3ba65970c70ddc25:0x9b99ea627b79d167!8m2!3d11.2568854!4d75.8049322!16s%2Fg%2F11vjnv4gx4!19sChIJJdwNx3BZpjsRZ9F5e2LqmZs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "Reva Wellness Spa In Calicut",
+          "cid": "14602107573105588151",
+          "placeId": "ChIJAbB2RgNfpjsRt_f_8ngbpco",
+          "href": "https://www.google.com/maps/place/Reva+Wellness+Spa+In+Calicut/data=!4m7!3m6!1s0x3ba65f034676b001:0xcaa51b78f2fff7b7!8m2!3d11.2867814!4d75.7958567!16s%2Fg%2F11z7rtj5wz!19sChIJAbB2RgNfpjsRt_f_8ngbpco?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "Dhara Wellness And Spa",
+          "cid": "5428351092779595701",
+          "placeId": "ChIJOVEAs_dbpjsRtTc76Y5gVUs",
+          "href": "https://www.google.com/maps/place/Dhara+Wellness+And+Spa/data=!4m7!3m6!1s0x3ba65bf7b3005139:0x4b55608ee93b37b5!8m2!3d11.2692184!4d75.8212917!16s%2Fg%2F11xrlv7zm8!19sChIJOVEAs_dbpjsRtTc76Y5gVUs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": null,
+          "reviews": null,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Ayur spa , Thondayad",
+          "cid": "8365035312699821719",
+          "placeId": "ChIJpaN3-ZBbpjsRl04SC0yTFnQ",
+          "href": "https://www.google.com/maps/place/Ayur+spa+,+Thondayad/data=!4m7!3m6!1s0x3ba65b90f977a3a5:0x7416934c0b124e97!8m2!3d11.2656095!4d75.8143819!16s%2Fg%2F11sf5kcy9g!19sChIJpaN3-ZBbpjsRl04SC0yTFnQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Vaiga Massage SPA",
+          "cid": "4949254214498740465",
+          "placeId": "ChIJ34DUGgBZpjsR8WhNXnxIr0Q",
+          "href": "https://www.google.com/maps/place/Vaiga+Massage+SPA/data=!4m7!3m6!1s0x3ba659001ad480df:0x44af487c5e4d68f1!8m2!3d11.2686111!4d75.7899498!16s%2Fg%2F11vywhmkc_!19sChIJ34DUGgBZpjsR8WhNXnxIr0Q?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "Beauty Spot Wellness Spa",
+          "cid": "3083192930486357894",
+          "placeId": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+          "href": "https://www.google.com/maps/place/Beauty+Spot+Wellness+Spa/data=!4m7!3m6!1s0x3ba65940b486c627:0x2ac9b3a283a28f86!8m2!3d11.2425358!4d75.80158!16s%2Fg%2F11sdz3p5cm!19sChIJJ8aGtEBZpjsRho-ig6KzySo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "Orange Wellness Spa & Salon Calicut",
+          "cid": "11159185174176833925",
+          "placeId": "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo",
+          "href": "https://www.google.com/maps/place/Orange+Wellness+Spa+%26+Salon+Calicut/data=!4m7!3m6!1s0x3ba6596647a0111f:0x9add63cac19da185!8m2!3d11.2715304!4d75.7835134!16s%2Fg%2F11fmz9cc1k!19sChIJHxGgR2ZZpjsRhaGdwcpj3Zo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "SATWIK SPA",
+          "cid": "12668234122745575563",
+          "placeId": "ChIJqbHbV5ZbpjsRi3i7wdCbzq8",
+          "href": "https://www.google.com/maps/place/SATWIK+SPA/data=!4m7!3m6!1s0x3ba65b9657dbb1a9:0xafce9bd0c1bb788b!8m2!3d11.2529321!4d75.8293464!16s%2Fg%2F11vclw65dp!19sChIJqbHbV5ZbpjsRi3i7wdCbzq8?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "Angels Beauty Parlour & Makeup Artist",
+          "cid": "17787317770587209853",
+          "placeId": "ChIJqY2SuPVbpjsRfQDYZkU_2fY",
+          "href": "https://www.google.com/maps/place/Angels+Beauty+Parlour+%26+Makeup+Artist/data=!4m7!3m6!1s0x3ba65bf5b8928da9:0xf6d93f4566d8007d!8m2!3d11.2701774!4d75.8263667!16s%2Fg%2F11b6brf3b3!19sChIJqY2SuPVbpjsRfQDYZkU_2fY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T06:18:29.418Z"
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "lat": 11.281742,
+      "lng": 75.792398,
+      "status": "ok",
+      "mapsRank": null,
+      "mapsTop": [
+        "ChIJPRzioVpbpjsRWZ675KrUL10",
+        "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+        "ChIJkQe7RXBdpjsRLyqsa8w82T4"
+      ],
+      "ads": [
+        "Ayurvitha Wellness SPA",
+        "Triphala spa"
+      ],
+      "listings": [
+        {
+          "name": "Ayurvitha Wellness SPA",
+          "cid": "9720909458364803656",
+          "placeId": "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+          "href": "https://www.google.com/maps/place/Ayurvitha+Wellness+SPA/data=!4m7!3m6!1s0x3ba65b93b10f8bab:0x86e79ba61791aa48!8m2!3d11.268303!4d75.820961!16s%2Fg%2F11n499b7sk!19sChIJq4sPsZNbpjsRSKqRF6ab54Y?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Triphala spa",
+          "cid": "11212250456014836071",
+          "placeId": "ChIJJdwNx3BZpjsRZ9F5e2LqmZs",
+          "href": "https://www.google.com/maps/place/Triphala+spa/data=!4m7!3m6!1s0x3ba65970c70ddc25:0x9b99ea627b79d167!8m2!3d11.256885!4d75.804932!16s%2Fg%2F11vjnv4gx4!19sChIJJdwNx3BZpjsRZ9F5e2LqmZs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Top Ten Massage Center And Spa",
+          "cid": "6714819399879728729",
+          "placeId": "ChIJPRzioVpbpjsRWZ675KrUL10",
+          "href": "https://www.google.com/maps/place/Top+Ten+Massage+Center+And+Spa/data=!4m7!3m6!1s0x3ba65b5aa1e21c3d:0x5d2fd4aae4bb9e59!8m2!3d11.2698608!4d75.8266118!16s%2Fg%2F11xycrbvpx!19sChIJPRzioVpbpjsRWZ675KrUL10?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Ayurvitha Wellness SPA",
+          "cid": "9720909458364803656",
+          "placeId": "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+          "href": "https://www.google.com/maps/place/Ayurvitha+Wellness+SPA/data=!4m7!3m6!1s0x3ba65b93b10f8bab:0x86e79ba61791aa48!8m2!3d11.2683028!4d75.8209607!16s%2Fg%2F11n499b7sk!19sChIJq4sPsZNbpjsRSKqRF6ab54Y?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "Laavender Wellness & Herbal Spa",
+          "cid": "4528717748975184431",
+          "placeId": "ChIJkQe7RXBdpjsRLyqsa8w82T4",
+          "href": "https://www.google.com/maps/place/Laavender+Wellness+%26+Herbal+Spa/data=!4m7!3m6!1s0x3ba65d7045bb0791:0x3ed93ccc6bac2a2f!8m2!3d11.2714963!4d75.824897!16s%2Fg%2F11wqj7ncgp!19sChIJkQe7RXBdpjsRLyqsa8w82T4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "FLAUNT Styling Lounge & SPA",
+          "cid": "3247451436317902635",
+          "placeId": "ChIJ7eLSv_VbpjsRK4cPJ-BDES0",
+          "href": "https://www.google.com/maps/place/FLAUNT+Styling+Lounge+%26+SPA/data=!4m7!3m6!1s0x3ba65bf5bfd2e2ed:0x2d1143e0270f872b!8m2!3d11.2699423!4d75.8277733!16s%2Fg%2F11cn2mdw20!19sChIJ7eLSv_VbpjsRK4cPJ-BDES0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "House Of Tress (HoT) Unisex Salon",
+          "cid": "1839015431494498948",
+          "placeId": "ChIJS_N5ZABbpjsRhPqwmsp-hRk",
+          "href": "https://www.google.com/maps/place/House+Of+Tress+%28HoT%29+Unisex+Salon/data=!4m7!3m6!1s0x3ba65b006479f34b:0x19857eca9ab0fa84!8m2!3d11.2694869!4d75.8258752!16s%2Fg%2F11n4vc9nhr!19sChIJS_N5ZABbpjsRhPqwmsp-hRk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "Riverday Ayurvedic wellness and spa Chevayur Kozhikode",
+          "cid": "8661277831644649329",
+          "placeId": "ChIJeZRsw08_eIkRcRclaEwKM3g",
+          "href": "https://www.google.com/maps/place/Riverday+Ayurvedic+wellness+and+spa+Chevayur+Kozhikode/data=!4m7!3m6!1s0x89783f4fc36c9479:0x78330a4c68251771!8m2!3d11.2729363!4d75.8189981!16s%2Fg%2F11y6d5t3g6!19sChIJeZRsw08_eIkRcRclaEwKM3g?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "She Ayurveda Calicut",
+          "cid": "3510281586794739936",
+          "placeId": "ChIJF3wvoAtbpjsR4Lh-QoEGtzA",
+          "href": "https://www.google.com/maps/place/She+Ayurveda+Calicut/data=!4m7!3m6!1s0x3ba65b0ba02f7c17:0x30b70681427eb8e0!8m2!3d11.2694752!4d75.8247187!16s%2Fg%2F11g0h1lwmy!19sChIJF3wvoAtbpjsR4Lh-QoEGtzA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "VIbe Massage Center",
+          "cid": "6677349640033658572",
+          "placeId": "ChIJSWUVjOZbpjsRzOZJlx62qlw",
+          "href": "https://www.google.com/maps/place/VIbe+Massage+Center/data=!4m7!3m6!1s0x3ba65be68c156549:0x5caab61e9749e6cc!8m2!3d11.2703682!4d75.8299933!16s%2Fg%2F11srz4h6cx!19sChIJSWUVjOZbpjsRzOZJlx62qlw?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 3.3,
+          "reviews": null,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Wellness7 Spa and Salon",
+          "cid": "11774020669589846506",
+          "placeId": "ChIJx_Z_0XxdpjsR6nkC5Wq5ZaM",
+          "href": "https://www.google.com/maps/place/Wellness7+Spa+and+Salon/data=!4m7!3m6!1s0x3ba65d7cd17ff6c7:0xa365b96ae50279ea!8m2!3d11.2765988!4d75.808924!16s%2Fg%2F11mpszqk1y!19sChIJx_Z_0XxdpjsR6nkC5Wq5ZaM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "Beach Wellness Spa",
+          "cid": "3985724003700466112",
+          "placeId": "ChIJV2YmUhFZpjsRwGFQNd0iUDc",
+          "href": "https://www.google.com/maps/place/Beach+Wellness+Spa/data=!4m7!3m6!1s0x3ba6591152266657:0x375022dd355061c0!8m2!3d11.2481698!4d75.8005648!16s%2Fg%2F11mrzyn69b!19sChIJV2YmUhFZpjsRwGFQNd0iUDc?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "Coral Wellness Spa Calicut",
+          "cid": "11711326786269945227",
+          "placeId": "ChIJqcLGLg9bpjsRix0jsKn9hqI",
+          "href": "https://www.google.com/maps/place/Coral+Wellness+Spa+Calicut/data=!4m7!3m6!1s0x3ba65b0f2ec6c2a9:0xa286fda9b0231d8b!8m2!3d11.2457056!4d75.8367915!16s%2Fg%2F11z71xyfhx!19sChIJqcLGLg9bpjsRix0jsKn9hqI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Triphala spa",
+          "cid": "11212250456014836071",
+          "placeId": "ChIJJdwNx3BZpjsRZ9F5e2LqmZs",
+          "href": "https://www.google.com/maps/place/Triphala+spa/data=!4m7!3m6!1s0x3ba65970c70ddc25:0x9b99ea627b79d167!8m2!3d11.2568854!4d75.8049322!16s%2Fg%2F11vjnv4gx4!19sChIJJdwNx3BZpjsRZ9F5e2LqmZs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "Reva Wellness Spa In Calicut",
+          "cid": "14602107573105588151",
+          "placeId": "ChIJAbB2RgNfpjsRt_f_8ngbpco",
+          "href": "https://www.google.com/maps/place/Reva+Wellness+Spa+In+Calicut/data=!4m7!3m6!1s0x3ba65f034676b001:0xcaa51b78f2fff7b7!8m2!3d11.2867814!4d75.7958567!16s%2Fg%2F11z7rtj5wz!19sChIJAbB2RgNfpjsRt_f_8ngbpco?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "Dhara Wellness And Spa",
+          "cid": "5428351092779595701",
+          "placeId": "ChIJOVEAs_dbpjsRtTc76Y5gVUs",
+          "href": "https://www.google.com/maps/place/Dhara+Wellness+And+Spa/data=!4m7!3m6!1s0x3ba65bf7b3005139:0x4b55608ee93b37b5!8m2!3d11.2692184!4d75.8212917!16s%2Fg%2F11xrlv7zm8!19sChIJOVEAs_dbpjsRtTc76Y5gVUs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": null,
+          "reviews": null,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Ayur spa , Thondayad",
+          "cid": "8365035312699821719",
+          "placeId": "ChIJpaN3-ZBbpjsRl04SC0yTFnQ",
+          "href": "https://www.google.com/maps/place/Ayur+spa+,+Thondayad/data=!4m7!3m6!1s0x3ba65b90f977a3a5:0x7416934c0b124e97!8m2!3d11.2656095!4d75.8143819!16s%2Fg%2F11sf5kcy9g!19sChIJpaN3-ZBbpjsRl04SC0yTFnQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Vaiga Massage SPA",
+          "cid": "4949254214498740465",
+          "placeId": "ChIJ34DUGgBZpjsR8WhNXnxIr0Q",
+          "href": "https://www.google.com/maps/place/Vaiga+Massage+SPA/data=!4m7!3m6!1s0x3ba659001ad480df:0x44af487c5e4d68f1!8m2!3d11.2686111!4d75.7899498!16s%2Fg%2F11vywhmkc_!19sChIJ34DUGgBZpjsR8WhNXnxIr0Q?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "Beauty Spot Wellness Spa",
+          "cid": "3083192930486357894",
+          "placeId": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+          "href": "https://www.google.com/maps/place/Beauty+Spot+Wellness+Spa/data=!4m7!3m6!1s0x3ba65940b486c627:0x2ac9b3a283a28f86!8m2!3d11.2425358!4d75.80158!16s%2Fg%2F11sdz3p5cm!19sChIJJ8aGtEBZpjsRho-ig6KzySo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "Orange Wellness Spa & Salon Calicut",
+          "cid": "11159185174176833925",
+          "placeId": "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo",
+          "href": "https://www.google.com/maps/place/Orange+Wellness+Spa+%26+Salon+Calicut/data=!4m7!3m6!1s0x3ba6596647a0111f:0x9add63cac19da185!8m2!3d11.2715304!4d75.7835134!16s%2Fg%2F11fmz9cc1k!19sChIJHxGgR2ZZpjsRhaGdwcpj3Zo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "SATWIK SPA",
+          "cid": "12668234122745575563",
+          "placeId": "ChIJqbHbV5ZbpjsRi3i7wdCbzq8",
+          "href": "https://www.google.com/maps/place/SATWIK+SPA/data=!4m7!3m6!1s0x3ba65b9657dbb1a9:0xafce9bd0c1bb788b!8m2!3d11.2529321!4d75.8293464!16s%2Fg%2F11vclw65dp!19sChIJqbHbV5ZbpjsRi3i7wdCbzq8?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "Angels Beauty Parlour & Makeup Artist",
+          "cid": "17787317770587209853",
+          "placeId": "ChIJqY2SuPVbpjsRfQDYZkU_2fY",
+          "href": "https://www.google.com/maps/place/Angels+Beauty+Parlour+%26+Makeup+Artist/data=!4m7!3m6!1s0x3ba65bf5b8928da9:0xf6d93f4566d8007d!8m2!3d11.2701774!4d75.8263667!16s%2Fg%2F11b6brf3b3!19sChIJqY2SuPVbpjsRfQDYZkU_2fY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T06:19:21.435Z"
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "lat": 11.268267,
+      "lng": 75.764919,
+      "status": "ok",
+      "mapsRank": null,
+      "mapsTop": [
+        "ChIJPRzioVpbpjsRWZ675KrUL10",
+        "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+        "ChIJkQe7RXBdpjsRLyqsa8w82T4"
+      ],
+      "ads": [
+        "Triphala spa",
+        "Yooma Wellness Spa"
+      ],
+      "listings": [
+        {
+          "name": "Triphala spa",
+          "cid": "11212250456014836071",
+          "placeId": "ChIJJdwNx3BZpjsRZ9F5e2LqmZs",
+          "href": "https://www.google.com/maps/place/Triphala+spa/data=!4m7!3m6!1s0x3ba65970c70ddc25:0x9b99ea627b79d167!8m2!3d11.256885!4d75.804932!16s%2Fg%2F11vjnv4gx4!19sChIJJdwNx3BZpjsRZ9F5e2LqmZs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Yooma Wellness Spa",
+          "cid": "1329576454077968988",
+          "placeId": "ChIJT_zg3JhZpjsRXHIKl72acxI",
+          "href": "https://www.google.com/maps/place/Yooma+Wellness+Spa/data=!4m7!3m6!1s0x3ba65998dce0fc4f:0x12739abd970a725c!8m2!3d11.255283!4d75.800102!16s%2Fg%2F11xrdt4jtd!19sChIJT_zg3JhZpjsRXHIKl72acxI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Top Ten Massage Center And Spa",
+          "cid": "6714819399879728729",
+          "placeId": "ChIJPRzioVpbpjsRWZ675KrUL10",
+          "href": "https://www.google.com/maps/place/Top+Ten+Massage+Center+And+Spa/data=!4m7!3m6!1s0x3ba65b5aa1e21c3d:0x5d2fd4aae4bb9e59!8m2!3d11.2698608!4d75.8266118!16s%2Fg%2F11xycrbvpx!19sChIJPRzioVpbpjsRWZ675KrUL10?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Ayurvitha Wellness SPA",
+          "cid": "9720909458364803656",
+          "placeId": "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+          "href": "https://www.google.com/maps/place/Ayurvitha+Wellness+SPA/data=!4m7!3m6!1s0x3ba65b93b10f8bab:0x86e79ba61791aa48!8m2!3d11.2683028!4d75.8209607!16s%2Fg%2F11n499b7sk!19sChIJq4sPsZNbpjsRSKqRF6ab54Y?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "Laavender Wellness & Herbal Spa",
+          "cid": "4528717748975184431",
+          "placeId": "ChIJkQe7RXBdpjsRLyqsa8w82T4",
+          "href": "https://www.google.com/maps/place/Laavender+Wellness+%26+Herbal+Spa/data=!4m7!3m6!1s0x3ba65d7045bb0791:0x3ed93ccc6bac2a2f!8m2!3d11.2714963!4d75.824897!16s%2Fg%2F11wqj7ncgp!19sChIJkQe7RXBdpjsRLyqsa8w82T4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "FLAUNT Styling Lounge & SPA",
+          "cid": "3247451436317902635",
+          "placeId": "ChIJ7eLSv_VbpjsRK4cPJ-BDES0",
+          "href": "https://www.google.com/maps/place/FLAUNT+Styling+Lounge+%26+SPA/data=!4m7!3m6!1s0x3ba65bf5bfd2e2ed:0x2d1143e0270f872b!8m2!3d11.2699423!4d75.8277733!16s%2Fg%2F11cn2mdw20!19sChIJ7eLSv_VbpjsRK4cPJ-BDES0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "House Of Tress (HoT) Unisex Salon",
+          "cid": "1839015431494498948",
+          "placeId": "ChIJS_N5ZABbpjsRhPqwmsp-hRk",
+          "href": "https://www.google.com/maps/place/House+Of+Tress+%28HoT%29+Unisex+Salon/data=!4m7!3m6!1s0x3ba65b006479f34b:0x19857eca9ab0fa84!8m2!3d11.2694869!4d75.8258752!16s%2Fg%2F11n4vc9nhr!19sChIJS_N5ZABbpjsRhPqwmsp-hRk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "Riverday Ayurvedic wellness and spa Chevayur Kozhikode",
+          "cid": "8661277831644649329",
+          "placeId": "ChIJeZRsw08_eIkRcRclaEwKM3g",
+          "href": "https://www.google.com/maps/place/Riverday+Ayurvedic+wellness+and+spa+Chevayur+Kozhikode/data=!4m7!3m6!1s0x89783f4fc36c9479:0x78330a4c68251771!8m2!3d11.2729363!4d75.8189981!16s%2Fg%2F11y6d5t3g6!19sChIJeZRsw08_eIkRcRclaEwKM3g?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "She Ayurveda Calicut",
+          "cid": "3510281586794739936",
+          "placeId": "ChIJF3wvoAtbpjsR4Lh-QoEGtzA",
+          "href": "https://www.google.com/maps/place/She+Ayurveda+Calicut/data=!4m7!3m6!1s0x3ba65b0ba02f7c17:0x30b70681427eb8e0!8m2!3d11.2694752!4d75.8247187!16s%2Fg%2F11g0h1lwmy!19sChIJF3wvoAtbpjsR4Lh-QoEGtzA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "VIbe Massage Center",
+          "cid": "6677349640033658572",
+          "placeId": "ChIJSWUVjOZbpjsRzOZJlx62qlw",
+          "href": "https://www.google.com/maps/place/VIbe+Massage+Center/data=!4m7!3m6!1s0x3ba65be68c156549:0x5caab61e9749e6cc!8m2!3d11.2703682!4d75.8299933!16s%2Fg%2F11srz4h6cx!19sChIJSWUVjOZbpjsRzOZJlx62qlw?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 3.3,
+          "reviews": null,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Wellness7 Spa and Salon",
+          "cid": "11774020669589846506",
+          "placeId": "ChIJx_Z_0XxdpjsR6nkC5Wq5ZaM",
+          "href": "https://www.google.com/maps/place/Wellness7+Spa+and+Salon/data=!4m7!3m6!1s0x3ba65d7cd17ff6c7:0xa365b96ae50279ea!8m2!3d11.2765988!4d75.808924!16s%2Fg%2F11mpszqk1y!19sChIJx_Z_0XxdpjsR6nkC5Wq5ZaM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "Beach Wellness Spa",
+          "cid": "3985724003700466112",
+          "placeId": "ChIJV2YmUhFZpjsRwGFQNd0iUDc",
+          "href": "https://www.google.com/maps/place/Beach+Wellness+Spa/data=!4m7!3m6!1s0x3ba6591152266657:0x375022dd355061c0!8m2!3d11.2481698!4d75.8005648!16s%2Fg%2F11mrzyn69b!19sChIJV2YmUhFZpjsRwGFQNd0iUDc?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "Coral Wellness Spa Calicut",
+          "cid": "11711326786269945227",
+          "placeId": "ChIJqcLGLg9bpjsRix0jsKn9hqI",
+          "href": "https://www.google.com/maps/place/Coral+Wellness+Spa+Calicut/data=!4m7!3m6!1s0x3ba65b0f2ec6c2a9:0xa286fda9b0231d8b!8m2!3d11.2457056!4d75.8367915!16s%2Fg%2F11z71xyfhx!19sChIJqcLGLg9bpjsRix0jsKn9hqI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Triphala spa",
+          "cid": "11212250456014836071",
+          "placeId": "ChIJJdwNx3BZpjsRZ9F5e2LqmZs",
+          "href": "https://www.google.com/maps/place/Triphala+spa/data=!4m7!3m6!1s0x3ba65970c70ddc25:0x9b99ea627b79d167!8m2!3d11.2568854!4d75.8049322!16s%2Fg%2F11vjnv4gx4!19sChIJJdwNx3BZpjsRZ9F5e2LqmZs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "Reva Wellness Spa In Calicut",
+          "cid": "14602107573105588151",
+          "placeId": "ChIJAbB2RgNfpjsRt_f_8ngbpco",
+          "href": "https://www.google.com/maps/place/Reva+Wellness+Spa+In+Calicut/data=!4m7!3m6!1s0x3ba65f034676b001:0xcaa51b78f2fff7b7!8m2!3d11.2867814!4d75.7958567!16s%2Fg%2F11z7rtj5wz!19sChIJAbB2RgNfpjsRt_f_8ngbpco?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "Dhara Wellness And Spa",
+          "cid": "5428351092779595701",
+          "placeId": "ChIJOVEAs_dbpjsRtTc76Y5gVUs",
+          "href": "https://www.google.com/maps/place/Dhara+Wellness+And+Spa/data=!4m7!3m6!1s0x3ba65bf7b3005139:0x4b55608ee93b37b5!8m2!3d11.2692184!4d75.8212917!16s%2Fg%2F11xrlv7zm8!19sChIJOVEAs_dbpjsRtTc76Y5gVUs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": null,
+          "reviews": null,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Ayur spa , Thondayad",
+          "cid": "8365035312699821719",
+          "placeId": "ChIJpaN3-ZBbpjsRl04SC0yTFnQ",
+          "href": "https://www.google.com/maps/place/Ayur+spa+,+Thondayad/data=!4m7!3m6!1s0x3ba65b90f977a3a5:0x7416934c0b124e97!8m2!3d11.2656095!4d75.8143819!16s%2Fg%2F11sf5kcy9g!19sChIJpaN3-ZBbpjsRl04SC0yTFnQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Vaiga Massage SPA",
+          "cid": "4949254214498740465",
+          "placeId": "ChIJ34DUGgBZpjsR8WhNXnxIr0Q",
+          "href": "https://www.google.com/maps/place/Vaiga+Massage+SPA/data=!4m7!3m6!1s0x3ba659001ad480df:0x44af487c5e4d68f1!8m2!3d11.2686111!4d75.7899498!16s%2Fg%2F11vywhmkc_!19sChIJ34DUGgBZpjsR8WhNXnxIr0Q?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "Beauty Spot Wellness Spa",
+          "cid": "3083192930486357894",
+          "placeId": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+          "href": "https://www.google.com/maps/place/Beauty+Spot+Wellness+Spa/data=!4m7!3m6!1s0x3ba65940b486c627:0x2ac9b3a283a28f86!8m2!3d11.2425358!4d75.80158!16s%2Fg%2F11sdz3p5cm!19sChIJJ8aGtEBZpjsRho-ig6KzySo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "Orange Wellness Spa & Salon Calicut",
+          "cid": "11159185174176833925",
+          "placeId": "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo",
+          "href": "https://www.google.com/maps/place/Orange+Wellness+Spa+%26+Salon+Calicut/data=!4m7!3m6!1s0x3ba6596647a0111f:0x9add63cac19da185!8m2!3d11.2715304!4d75.7835134!16s%2Fg%2F11fmz9cc1k!19sChIJHxGgR2ZZpjsRhaGdwcpj3Zo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "SATWIK SPA",
+          "cid": "12668234122745575563",
+          "placeId": "ChIJqbHbV5ZbpjsRi3i7wdCbzq8",
+          "href": "https://www.google.com/maps/place/SATWIK+SPA/data=!4m7!3m6!1s0x3ba65b9657dbb1a9:0xafce9bd0c1bb788b!8m2!3d11.2529321!4d75.8293464!16s%2Fg%2F11vclw65dp!19sChIJqbHbV5ZbpjsRi3i7wdCbzq8?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "Angels Beauty Parlour & Makeup Artist",
+          "cid": "17787317770587209853",
+          "placeId": "ChIJqY2SuPVbpjsRfQDYZkU_2fY",
+          "href": "https://www.google.com/maps/place/Angels+Beauty+Parlour+%26+Makeup+Artist/data=!4m7!3m6!1s0x3ba65bf5b8928da9:0xf6d93f4566d8007d!8m2!3d11.2701774!4d75.8263667!16s%2Fg%2F11b6brf3b3!19sChIJqY2SuPVbpjsRfQDYZkU_2fY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T06:19:50.612Z"
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "lat": 11.268267,
+      "lng": 75.778658,
+      "status": "ok",
+      "mapsRank": null,
+      "mapsTop": [
+        "ChIJPRzioVpbpjsRWZ675KrUL10",
+        "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+        "ChIJkQe7RXBdpjsRLyqsa8w82T4"
+      ],
+      "ads": [
+        "Triphala spa",
+        "Ayurvitha Wellness SPA"
+      ],
+      "listings": [
+        {
+          "name": "Triphala spa",
+          "cid": "11212250456014836071",
+          "placeId": "ChIJJdwNx3BZpjsRZ9F5e2LqmZs",
+          "href": "https://www.google.com/maps/place/Triphala+spa/data=!4m7!3m6!1s0x3ba65970c70ddc25:0x9b99ea627b79d167!8m2!3d11.256885!4d75.804932!16s%2Fg%2F11vjnv4gx4!19sChIJJdwNx3BZpjsRZ9F5e2LqmZs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Ayurvitha Wellness SPA",
+          "cid": "9720909458364803656",
+          "placeId": "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+          "href": "https://www.google.com/maps/place/Ayurvitha+Wellness+SPA/data=!4m7!3m6!1s0x3ba65b93b10f8bab:0x86e79ba61791aa48!8m2!3d11.268303!4d75.820961!16s%2Fg%2F11n499b7sk!19sChIJq4sPsZNbpjsRSKqRF6ab54Y?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Top Ten Massage Center And Spa",
+          "cid": "6714819399879728729",
+          "placeId": "ChIJPRzioVpbpjsRWZ675KrUL10",
+          "href": "https://www.google.com/maps/place/Top+Ten+Massage+Center+And+Spa/data=!4m7!3m6!1s0x3ba65b5aa1e21c3d:0x5d2fd4aae4bb9e59!8m2!3d11.2698608!4d75.8266118!16s%2Fg%2F11xycrbvpx!19sChIJPRzioVpbpjsRWZ675KrUL10?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Ayurvitha Wellness SPA",
+          "cid": "9720909458364803656",
+          "placeId": "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+          "href": "https://www.google.com/maps/place/Ayurvitha+Wellness+SPA/data=!4m7!3m6!1s0x3ba65b93b10f8bab:0x86e79ba61791aa48!8m2!3d11.2683028!4d75.8209607!16s%2Fg%2F11n499b7sk!19sChIJq4sPsZNbpjsRSKqRF6ab54Y?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "Laavender Wellness & Herbal Spa",
+          "cid": "4528717748975184431",
+          "placeId": "ChIJkQe7RXBdpjsRLyqsa8w82T4",
+          "href": "https://www.google.com/maps/place/Laavender+Wellness+%26+Herbal+Spa/data=!4m7!3m6!1s0x3ba65d7045bb0791:0x3ed93ccc6bac2a2f!8m2!3d11.2714963!4d75.824897!16s%2Fg%2F11wqj7ncgp!19sChIJkQe7RXBdpjsRLyqsa8w82T4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "FLAUNT Styling Lounge & SPA",
+          "cid": "3247451436317902635",
+          "placeId": "ChIJ7eLSv_VbpjsRK4cPJ-BDES0",
+          "href": "https://www.google.com/maps/place/FLAUNT+Styling+Lounge+%26+SPA/data=!4m7!3m6!1s0x3ba65bf5bfd2e2ed:0x2d1143e0270f872b!8m2!3d11.2699423!4d75.8277733!16s%2Fg%2F11cn2mdw20!19sChIJ7eLSv_VbpjsRK4cPJ-BDES0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "House Of Tress (HoT) Unisex Salon",
+          "cid": "1839015431494498948",
+          "placeId": "ChIJS_N5ZABbpjsRhPqwmsp-hRk",
+          "href": "https://www.google.com/maps/place/House+Of+Tress+%28HoT%29+Unisex+Salon/data=!4m7!3m6!1s0x3ba65b006479f34b:0x19857eca9ab0fa84!8m2!3d11.2694869!4d75.8258752!16s%2Fg%2F11n4vc9nhr!19sChIJS_N5ZABbpjsRhPqwmsp-hRk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "Riverday Ayurvedic wellness and spa Chevayur Kozhikode",
+          "cid": "8661277831644649329",
+          "placeId": "ChIJeZRsw08_eIkRcRclaEwKM3g",
+          "href": "https://www.google.com/maps/place/Riverday+Ayurvedic+wellness+and+spa+Chevayur+Kozhikode/data=!4m7!3m6!1s0x89783f4fc36c9479:0x78330a4c68251771!8m2!3d11.2729363!4d75.8189981!16s%2Fg%2F11y6d5t3g6!19sChIJeZRsw08_eIkRcRclaEwKM3g?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "She Ayurveda Calicut",
+          "cid": "3510281586794739936",
+          "placeId": "ChIJF3wvoAtbpjsR4Lh-QoEGtzA",
+          "href": "https://www.google.com/maps/place/She+Ayurveda+Calicut/data=!4m7!3m6!1s0x3ba65b0ba02f7c17:0x30b70681427eb8e0!8m2!3d11.2694752!4d75.8247187!16s%2Fg%2F11g0h1lwmy!19sChIJF3wvoAtbpjsR4Lh-QoEGtzA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "VIbe Massage Center",
+          "cid": "6677349640033658572",
+          "placeId": "ChIJSWUVjOZbpjsRzOZJlx62qlw",
+          "href": "https://www.google.com/maps/place/VIbe+Massage+Center/data=!4m7!3m6!1s0x3ba65be68c156549:0x5caab61e9749e6cc!8m2!3d11.2703682!4d75.8299933!16s%2Fg%2F11srz4h6cx!19sChIJSWUVjOZbpjsRzOZJlx62qlw?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 3.3,
+          "reviews": null,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Wellness7 Spa and Salon",
+          "cid": "11774020669589846506",
+          "placeId": "ChIJx_Z_0XxdpjsR6nkC5Wq5ZaM",
+          "href": "https://www.google.com/maps/place/Wellness7+Spa+and+Salon/data=!4m7!3m6!1s0x3ba65d7cd17ff6c7:0xa365b96ae50279ea!8m2!3d11.2765988!4d75.808924!16s%2Fg%2F11mpszqk1y!19sChIJx_Z_0XxdpjsR6nkC5Wq5ZaM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "Beach Wellness Spa",
+          "cid": "3985724003700466112",
+          "placeId": "ChIJV2YmUhFZpjsRwGFQNd0iUDc",
+          "href": "https://www.google.com/maps/place/Beach+Wellness+Spa/data=!4m7!3m6!1s0x3ba6591152266657:0x375022dd355061c0!8m2!3d11.2481698!4d75.8005648!16s%2Fg%2F11mrzyn69b!19sChIJV2YmUhFZpjsRwGFQNd0iUDc?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "Coral Wellness Spa Calicut",
+          "cid": "11711326786269945227",
+          "placeId": "ChIJqcLGLg9bpjsRix0jsKn9hqI",
+          "href": "https://www.google.com/maps/place/Coral+Wellness+Spa+Calicut/data=!4m7!3m6!1s0x3ba65b0f2ec6c2a9:0xa286fda9b0231d8b!8m2!3d11.2457056!4d75.8367915!16s%2Fg%2F11z71xyfhx!19sChIJqcLGLg9bpjsRix0jsKn9hqI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Triphala spa",
+          "cid": "11212250456014836071",
+          "placeId": "ChIJJdwNx3BZpjsRZ9F5e2LqmZs",
+          "href": "https://www.google.com/maps/place/Triphala+spa/data=!4m7!3m6!1s0x3ba65970c70ddc25:0x9b99ea627b79d167!8m2!3d11.2568854!4d75.8049322!16s%2Fg%2F11vjnv4gx4!19sChIJJdwNx3BZpjsRZ9F5e2LqmZs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "Dhara Wellness And Spa",
+          "cid": "5428351092779595701",
+          "placeId": "ChIJOVEAs_dbpjsRtTc76Y5gVUs",
+          "href": "https://www.google.com/maps/place/Dhara+Wellness+And+Spa/data=!4m7!3m6!1s0x3ba65bf7b3005139:0x4b55608ee93b37b5!8m2!3d11.2692184!4d75.8212917!16s%2Fg%2F11xrlv7zm8!19sChIJOVEAs_dbpjsRtTc76Y5gVUs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": null,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "Reva Wellness Spa In Calicut",
+          "cid": "14602107573105588151",
+          "placeId": "ChIJAbB2RgNfpjsRt_f_8ngbpco",
+          "href": "https://www.google.com/maps/place/Reva+Wellness+Spa+In+Calicut/data=!4m7!3m6!1s0x3ba65f034676b001:0xcaa51b78f2fff7b7!8m2!3d11.2867814!4d75.7958567!16s%2Fg%2F11z7rtj5wz!19sChIJAbB2RgNfpjsRt_f_8ngbpco?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4,
+          "reviews": null,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Ayur spa , Thondayad",
+          "cid": "8365035312699821719",
+          "placeId": "ChIJpaN3-ZBbpjsRl04SC0yTFnQ",
+          "href": "https://www.google.com/maps/place/Ayur+spa+,+Thondayad/data=!4m7!3m6!1s0x3ba65b90f977a3a5:0x7416934c0b124e97!8m2!3d11.2656095!4d75.8143819!16s%2Fg%2F11sf5kcy9g!19sChIJpaN3-ZBbpjsRl04SC0yTFnQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Vaiga Massage SPA",
+          "cid": "4949254214498740465",
+          "placeId": "ChIJ34DUGgBZpjsR8WhNXnxIr0Q",
+          "href": "https://www.google.com/maps/place/Vaiga+Massage+SPA/data=!4m7!3m6!1s0x3ba659001ad480df:0x44af487c5e4d68f1!8m2!3d11.2686111!4d75.7899498!16s%2Fg%2F11vywhmkc_!19sChIJ34DUGgBZpjsR8WhNXnxIr0Q?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "Beauty Spot Wellness Spa",
+          "cid": "3083192930486357894",
+          "placeId": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+          "href": "https://www.google.com/maps/place/Beauty+Spot+Wellness+Spa/data=!4m7!3m6!1s0x3ba65940b486c627:0x2ac9b3a283a28f86!8m2!3d11.2425358!4d75.80158!16s%2Fg%2F11sdz3p5cm!19sChIJJ8aGtEBZpjsRho-ig6KzySo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "Orange Wellness Spa & Salon Calicut",
+          "cid": "11159185174176833925",
+          "placeId": "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo",
+          "href": "https://www.google.com/maps/place/Orange+Wellness+Spa+%26+Salon+Calicut/data=!4m7!3m6!1s0x3ba6596647a0111f:0x9add63cac19da185!8m2!3d11.2715304!4d75.7835134!16s%2Fg%2F11fmz9cc1k!19sChIJHxGgR2ZZpjsRhaGdwcpj3Zo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "SATWIK SPA",
+          "cid": "12668234122745575563",
+          "placeId": "ChIJqbHbV5ZbpjsRi3i7wdCbzq8",
+          "href": "https://www.google.com/maps/place/SATWIK+SPA/data=!4m7!3m6!1s0x3ba65b9657dbb1a9:0xafce9bd0c1bb788b!8m2!3d11.2529321!4d75.8293464!16s%2Fg%2F11vclw65dp!19sChIJqbHbV5ZbpjsRi3i7wdCbzq8?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "Angels Beauty Parlour & Makeup Artist",
+          "cid": "17787317770587209853",
+          "placeId": "ChIJqY2SuPVbpjsRfQDYZkU_2fY",
+          "href": "https://www.google.com/maps/place/Angels+Beauty+Parlour+%26+Makeup+Artist/data=!4m7!3m6!1s0x3ba65bf5b8928da9:0xf6d93f4566d8007d!8m2!3d11.2701774!4d75.8263667!16s%2Fg%2F11b6brf3b3!19sChIJqY2SuPVbpjsRfQDYZkU_2fY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T06:20:15.925Z"
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "lat": 11.268267,
+      "lng": 75.792398,
+      "status": "ok",
+      "mapsRank": null,
+      "mapsTop": [
+        "ChIJPRzioVpbpjsRWZ675KrUL10",
+        "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+        "ChIJkQe7RXBdpjsRLyqsa8w82T4"
+      ],
+      "ads": [
+        "Ayurvitha Wellness SPA",
+        "Triphala spa"
+      ],
+      "listings": [
+        {
+          "name": "Ayurvitha Wellness SPA",
+          "cid": "9720909458364803656",
+          "placeId": "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+          "href": "https://www.google.com/maps/place/Ayurvitha+Wellness+SPA/data=!4m7!3m6!1s0x3ba65b93b10f8bab:0x86e79ba61791aa48!8m2!3d11.268303!4d75.820961!16s%2Fg%2F11n499b7sk!19sChIJq4sPsZNbpjsRSKqRF6ab54Y?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Triphala spa",
+          "cid": "11212250456014836071",
+          "placeId": "ChIJJdwNx3BZpjsRZ9F5e2LqmZs",
+          "href": "https://www.google.com/maps/place/Triphala+spa/data=!4m7!3m6!1s0x3ba65970c70ddc25:0x9b99ea627b79d167!8m2!3d11.256885!4d75.804932!16s%2Fg%2F11vjnv4gx4!19sChIJJdwNx3BZpjsRZ9F5e2LqmZs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Top Ten Massage Center And Spa",
+          "cid": "6714819399879728729",
+          "placeId": "ChIJPRzioVpbpjsRWZ675KrUL10",
+          "href": "https://www.google.com/maps/place/Top+Ten+Massage+Center+And+Spa/data=!4m7!3m6!1s0x3ba65b5aa1e21c3d:0x5d2fd4aae4bb9e59!8m2!3d11.2698608!4d75.8266118!16s%2Fg%2F11xycrbvpx!19sChIJPRzioVpbpjsRWZ675KrUL10?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Ayurvitha Wellness SPA",
+          "cid": "9720909458364803656",
+          "placeId": "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+          "href": "https://www.google.com/maps/place/Ayurvitha+Wellness+SPA/data=!4m7!3m6!1s0x3ba65b93b10f8bab:0x86e79ba61791aa48!8m2!3d11.2683028!4d75.8209607!16s%2Fg%2F11n499b7sk!19sChIJq4sPsZNbpjsRSKqRF6ab54Y?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "Laavender Wellness & Herbal Spa",
+          "cid": "4528717748975184431",
+          "placeId": "ChIJkQe7RXBdpjsRLyqsa8w82T4",
+          "href": "https://www.google.com/maps/place/Laavender+Wellness+%26+Herbal+Spa/data=!4m7!3m6!1s0x3ba65d7045bb0791:0x3ed93ccc6bac2a2f!8m2!3d11.2714963!4d75.824897!16s%2Fg%2F11wqj7ncgp!19sChIJkQe7RXBdpjsRLyqsa8w82T4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "FLAUNT Styling Lounge & SPA",
+          "cid": "3247451436317902635",
+          "placeId": "ChIJ7eLSv_VbpjsRK4cPJ-BDES0",
+          "href": "https://www.google.com/maps/place/FLAUNT+Styling+Lounge+%26+SPA/data=!4m7!3m6!1s0x3ba65bf5bfd2e2ed:0x2d1143e0270f872b!8m2!3d11.2699423!4d75.8277733!16s%2Fg%2F11cn2mdw20!19sChIJ7eLSv_VbpjsRK4cPJ-BDES0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "House Of Tress (HoT) Unisex Salon",
+          "cid": "1839015431494498948",
+          "placeId": "ChIJS_N5ZABbpjsRhPqwmsp-hRk",
+          "href": "https://www.google.com/maps/place/House+Of+Tress+%28HoT%29+Unisex+Salon/data=!4m7!3m6!1s0x3ba65b006479f34b:0x19857eca9ab0fa84!8m2!3d11.2694869!4d75.8258752!16s%2Fg%2F11n4vc9nhr!19sChIJS_N5ZABbpjsRhPqwmsp-hRk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "Riverday Ayurvedic wellness and spa Chevayur Kozhikode",
+          "cid": "8661277831644649329",
+          "placeId": "ChIJeZRsw08_eIkRcRclaEwKM3g",
+          "href": "https://www.google.com/maps/place/Riverday+Ayurvedic+wellness+and+spa+Chevayur+Kozhikode/data=!4m7!3m6!1s0x89783f4fc36c9479:0x78330a4c68251771!8m2!3d11.2729363!4d75.8189981!16s%2Fg%2F11y6d5t3g6!19sChIJeZRsw08_eIkRcRclaEwKM3g?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "She Ayurveda Calicut",
+          "cid": "3510281586794739936",
+          "placeId": "ChIJF3wvoAtbpjsR4Lh-QoEGtzA",
+          "href": "https://www.google.com/maps/place/She+Ayurveda+Calicut/data=!4m7!3m6!1s0x3ba65b0ba02f7c17:0x30b70681427eb8e0!8m2!3d11.2694752!4d75.8247187!16s%2Fg%2F11g0h1lwmy!19sChIJF3wvoAtbpjsR4Lh-QoEGtzA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "VIbe Massage Center",
+          "cid": "6677349640033658572",
+          "placeId": "ChIJSWUVjOZbpjsRzOZJlx62qlw",
+          "href": "https://www.google.com/maps/place/VIbe+Massage+Center/data=!4m7!3m6!1s0x3ba65be68c156549:0x5caab61e9749e6cc!8m2!3d11.2703682!4d75.8299933!16s%2Fg%2F11srz4h6cx!19sChIJSWUVjOZbpjsRzOZJlx62qlw?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 3.3,
+          "reviews": null,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Wellness7 Spa and Salon",
+          "cid": "11774020669589846506",
+          "placeId": "ChIJx_Z_0XxdpjsR6nkC5Wq5ZaM",
+          "href": "https://www.google.com/maps/place/Wellness7+Spa+and+Salon/data=!4m7!3m6!1s0x3ba65d7cd17ff6c7:0xa365b96ae50279ea!8m2!3d11.2765988!4d75.808924!16s%2Fg%2F11mpszqk1y!19sChIJx_Z_0XxdpjsR6nkC5Wq5ZaM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "Beach Wellness Spa",
+          "cid": "3985724003700466112",
+          "placeId": "ChIJV2YmUhFZpjsRwGFQNd0iUDc",
+          "href": "https://www.google.com/maps/place/Beach+Wellness+Spa/data=!4m7!3m6!1s0x3ba6591152266657:0x375022dd355061c0!8m2!3d11.2481698!4d75.8005648!16s%2Fg%2F11mrzyn69b!19sChIJV2YmUhFZpjsRwGFQNd0iUDc?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "Coral Wellness Spa Calicut",
+          "cid": "11711326786269945227",
+          "placeId": "ChIJqcLGLg9bpjsRix0jsKn9hqI",
+          "href": "https://www.google.com/maps/place/Coral+Wellness+Spa+Calicut/data=!4m7!3m6!1s0x3ba65b0f2ec6c2a9:0xa286fda9b0231d8b!8m2!3d11.2457056!4d75.8367915!16s%2Fg%2F11z71xyfhx!19sChIJqcLGLg9bpjsRix0jsKn9hqI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Triphala spa",
+          "cid": "11212250456014836071",
+          "placeId": "ChIJJdwNx3BZpjsRZ9F5e2LqmZs",
+          "href": "https://www.google.com/maps/place/Triphala+spa/data=!4m7!3m6!1s0x3ba65970c70ddc25:0x9b99ea627b79d167!8m2!3d11.2568854!4d75.8049322!16s%2Fg%2F11vjnv4gx4!19sChIJJdwNx3BZpjsRZ9F5e2LqmZs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "Reva Wellness Spa In Calicut",
+          "cid": "14602107573105588151",
+          "placeId": "ChIJAbB2RgNfpjsRt_f_8ngbpco",
+          "href": "https://www.google.com/maps/place/Reva+Wellness+Spa+In+Calicut/data=!4m7!3m6!1s0x3ba65f034676b001:0xcaa51b78f2fff7b7!8m2!3d11.2867814!4d75.7958567!16s%2Fg%2F11z7rtj5wz!19sChIJAbB2RgNfpjsRt_f_8ngbpco?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "Dhara Wellness And Spa",
+          "cid": "5428351092779595701",
+          "placeId": "ChIJOVEAs_dbpjsRtTc76Y5gVUs",
+          "href": "https://www.google.com/maps/place/Dhara+Wellness+And+Spa/data=!4m7!3m6!1s0x3ba65bf7b3005139:0x4b55608ee93b37b5!8m2!3d11.2692184!4d75.8212917!16s%2Fg%2F11xrlv7zm8!19sChIJOVEAs_dbpjsRtTc76Y5gVUs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": null,
+          "reviews": null,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Ayur spa , Thondayad",
+          "cid": "8365035312699821719",
+          "placeId": "ChIJpaN3-ZBbpjsRl04SC0yTFnQ",
+          "href": "https://www.google.com/maps/place/Ayur+spa+,+Thondayad/data=!4m7!3m6!1s0x3ba65b90f977a3a5:0x7416934c0b124e97!8m2!3d11.2656095!4d75.8143819!16s%2Fg%2F11sf5kcy9g!19sChIJpaN3-ZBbpjsRl04SC0yTFnQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Vaiga Massage SPA",
+          "cid": "4949254214498740465",
+          "placeId": "ChIJ34DUGgBZpjsR8WhNXnxIr0Q",
+          "href": "https://www.google.com/maps/place/Vaiga+Massage+SPA/data=!4m7!3m6!1s0x3ba659001ad480df:0x44af487c5e4d68f1!8m2!3d11.2686111!4d75.7899498!16s%2Fg%2F11vywhmkc_!19sChIJ34DUGgBZpjsR8WhNXnxIr0Q?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "Beauty Spot Wellness Spa",
+          "cid": "3083192930486357894",
+          "placeId": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+          "href": "https://www.google.com/maps/place/Beauty+Spot+Wellness+Spa/data=!4m7!3m6!1s0x3ba65940b486c627:0x2ac9b3a283a28f86!8m2!3d11.2425358!4d75.80158!16s%2Fg%2F11sdz3p5cm!19sChIJJ8aGtEBZpjsRho-ig6KzySo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "Orange Wellness Spa & Salon Calicut",
+          "cid": "11159185174176833925",
+          "placeId": "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo",
+          "href": "https://www.google.com/maps/place/Orange+Wellness+Spa+%26+Salon+Calicut/data=!4m7!3m6!1s0x3ba6596647a0111f:0x9add63cac19da185!8m2!3d11.2715304!4d75.7835134!16s%2Fg%2F11fmz9cc1k!19sChIJHxGgR2ZZpjsRhaGdwcpj3Zo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "SATWIK SPA",
+          "cid": "12668234122745575563",
+          "placeId": "ChIJqbHbV5ZbpjsRi3i7wdCbzq8",
+          "href": "https://www.google.com/maps/place/SATWIK+SPA/data=!4m7!3m6!1s0x3ba65b9657dbb1a9:0xafce9bd0c1bb788b!8m2!3d11.2529321!4d75.8293464!16s%2Fg%2F11vclw65dp!19sChIJqbHbV5ZbpjsRi3i7wdCbzq8?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "Angels Beauty Parlour & Makeup Artist",
+          "cid": "17787317770587209853",
+          "placeId": "ChIJqY2SuPVbpjsRfQDYZkU_2fY",
+          "href": "https://www.google.com/maps/place/Angels+Beauty+Parlour+%26+Makeup+Artist/data=!4m7!3m6!1s0x3ba65bf5b8928da9:0xf6d93f4566d8007d!8m2!3d11.2701774!4d75.8263667!16s%2Fg%2F11b6brf3b3!19sChIJqY2SuPVbpjsRfQDYZkU_2fY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T06:20:47.380Z"
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "lat": 11.254793,
+      "lng": 75.764919,
+      "status": "ok",
+      "mapsRank": null,
+      "mapsTop": [
+        "ChIJPRzioVpbpjsRWZ675KrUL10",
+        "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+        "ChIJkQe7RXBdpjsRLyqsa8w82T4"
+      ],
+      "ads": [
+        "Triphala spa",
+        "Yooma Wellness Spa"
+      ],
+      "listings": [
+        {
+          "name": "Triphala spa",
+          "cid": "11212250456014836071",
+          "placeId": "ChIJJdwNx3BZpjsRZ9F5e2LqmZs",
+          "href": "https://www.google.com/maps/place/Triphala+spa/data=!4m7!3m6!1s0x3ba65970c70ddc25:0x9b99ea627b79d167!8m2!3d11.256885!4d75.804932!16s%2Fg%2F11vjnv4gx4!19sChIJJdwNx3BZpjsRZ9F5e2LqmZs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Yooma Wellness Spa",
+          "cid": "1329576454077968988",
+          "placeId": "ChIJT_zg3JhZpjsRXHIKl72acxI",
+          "href": "https://www.google.com/maps/place/Yooma+Wellness+Spa/data=!4m7!3m6!1s0x3ba65998dce0fc4f:0x12739abd970a725c!8m2!3d11.255283!4d75.800102!16s%2Fg%2F11xrdt4jtd!19sChIJT_zg3JhZpjsRXHIKl72acxI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Top Ten Massage Center And Spa",
+          "cid": "6714819399879728729",
+          "placeId": "ChIJPRzioVpbpjsRWZ675KrUL10",
+          "href": "https://www.google.com/maps/place/Top+Ten+Massage+Center+And+Spa/data=!4m7!3m6!1s0x3ba65b5aa1e21c3d:0x5d2fd4aae4bb9e59!8m2!3d11.2698608!4d75.8266118!16s%2Fg%2F11xycrbvpx!19sChIJPRzioVpbpjsRWZ675KrUL10?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Ayurvitha Wellness SPA",
+          "cid": "9720909458364803656",
+          "placeId": "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+          "href": "https://www.google.com/maps/place/Ayurvitha+Wellness+SPA/data=!4m7!3m6!1s0x3ba65b93b10f8bab:0x86e79ba61791aa48!8m2!3d11.2683028!4d75.8209607!16s%2Fg%2F11n499b7sk!19sChIJq4sPsZNbpjsRSKqRF6ab54Y?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "Laavender Wellness & Herbal Spa",
+          "cid": "4528717748975184431",
+          "placeId": "ChIJkQe7RXBdpjsRLyqsa8w82T4",
+          "href": "https://www.google.com/maps/place/Laavender+Wellness+%26+Herbal+Spa/data=!4m7!3m6!1s0x3ba65d7045bb0791:0x3ed93ccc6bac2a2f!8m2!3d11.2714963!4d75.824897!16s%2Fg%2F11wqj7ncgp!19sChIJkQe7RXBdpjsRLyqsa8w82T4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "FLAUNT Styling Lounge & SPA",
+          "cid": "3247451436317902635",
+          "placeId": "ChIJ7eLSv_VbpjsRK4cPJ-BDES0",
+          "href": "https://www.google.com/maps/place/FLAUNT+Styling+Lounge+%26+SPA/data=!4m7!3m6!1s0x3ba65bf5bfd2e2ed:0x2d1143e0270f872b!8m2!3d11.2699423!4d75.8277733!16s%2Fg%2F11cn2mdw20!19sChIJ7eLSv_VbpjsRK4cPJ-BDES0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "House Of Tress (HoT) Unisex Salon",
+          "cid": "1839015431494498948",
+          "placeId": "ChIJS_N5ZABbpjsRhPqwmsp-hRk",
+          "href": "https://www.google.com/maps/place/House+Of+Tress+%28HoT%29+Unisex+Salon/data=!4m7!3m6!1s0x3ba65b006479f34b:0x19857eca9ab0fa84!8m2!3d11.2694869!4d75.8258752!16s%2Fg%2F11n4vc9nhr!19sChIJS_N5ZABbpjsRhPqwmsp-hRk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "Riverday Ayurvedic wellness and spa Chevayur Kozhikode",
+          "cid": "8661277831644649329",
+          "placeId": "ChIJeZRsw08_eIkRcRclaEwKM3g",
+          "href": "https://www.google.com/maps/place/Riverday+Ayurvedic+wellness+and+spa+Chevayur+Kozhikode/data=!4m7!3m6!1s0x89783f4fc36c9479:0x78330a4c68251771!8m2!3d11.2729363!4d75.8189981!16s%2Fg%2F11y6d5t3g6!19sChIJeZRsw08_eIkRcRclaEwKM3g?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "She Ayurveda Calicut",
+          "cid": "3510281586794739936",
+          "placeId": "ChIJF3wvoAtbpjsR4Lh-QoEGtzA",
+          "href": "https://www.google.com/maps/place/She+Ayurveda+Calicut/data=!4m7!3m6!1s0x3ba65b0ba02f7c17:0x30b70681427eb8e0!8m2!3d11.2694752!4d75.8247187!16s%2Fg%2F11g0h1lwmy!19sChIJF3wvoAtbpjsR4Lh-QoEGtzA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "VIbe Massage Center",
+          "cid": "6677349640033658572",
+          "placeId": "ChIJSWUVjOZbpjsRzOZJlx62qlw",
+          "href": "https://www.google.com/maps/place/VIbe+Massage+Center/data=!4m7!3m6!1s0x3ba65be68c156549:0x5caab61e9749e6cc!8m2!3d11.2703682!4d75.8299933!16s%2Fg%2F11srz4h6cx!19sChIJSWUVjOZbpjsRzOZJlx62qlw?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 3.3,
+          "reviews": null,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Wellness7 Spa and Salon",
+          "cid": "11774020669589846506",
+          "placeId": "ChIJx_Z_0XxdpjsR6nkC5Wq5ZaM",
+          "href": "https://www.google.com/maps/place/Wellness7+Spa+and+Salon/data=!4m7!3m6!1s0x3ba65d7cd17ff6c7:0xa365b96ae50279ea!8m2!3d11.2765988!4d75.808924!16s%2Fg%2F11mpszqk1y!19sChIJx_Z_0XxdpjsR6nkC5Wq5ZaM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "Beach Wellness Spa",
+          "cid": "3985724003700466112",
+          "placeId": "ChIJV2YmUhFZpjsRwGFQNd0iUDc",
+          "href": "https://www.google.com/maps/place/Beach+Wellness+Spa/data=!4m7!3m6!1s0x3ba6591152266657:0x375022dd355061c0!8m2!3d11.2481698!4d75.8005648!16s%2Fg%2F11mrzyn69b!19sChIJV2YmUhFZpjsRwGFQNd0iUDc?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "Coral Wellness Spa Calicut",
+          "cid": "11711326786269945227",
+          "placeId": "ChIJqcLGLg9bpjsRix0jsKn9hqI",
+          "href": "https://www.google.com/maps/place/Coral+Wellness+Spa+Calicut/data=!4m7!3m6!1s0x3ba65b0f2ec6c2a9:0xa286fda9b0231d8b!8m2!3d11.2457056!4d75.8367915!16s%2Fg%2F11z71xyfhx!19sChIJqcLGLg9bpjsRix0jsKn9hqI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Triphala spa",
+          "cid": "11212250456014836071",
+          "placeId": "ChIJJdwNx3BZpjsRZ9F5e2LqmZs",
+          "href": "https://www.google.com/maps/place/Triphala+spa/data=!4m7!3m6!1s0x3ba65970c70ddc25:0x9b99ea627b79d167!8m2!3d11.2568854!4d75.8049322!16s%2Fg%2F11vjnv4gx4!19sChIJJdwNx3BZpjsRZ9F5e2LqmZs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "Reva Wellness Spa In Calicut",
+          "cid": "14602107573105588151",
+          "placeId": "ChIJAbB2RgNfpjsRt_f_8ngbpco",
+          "href": "https://www.google.com/maps/place/Reva+Wellness+Spa+In+Calicut/data=!4m7!3m6!1s0x3ba65f034676b001:0xcaa51b78f2fff7b7!8m2!3d11.2867814!4d75.7958567!16s%2Fg%2F11z7rtj5wz!19sChIJAbB2RgNfpjsRt_f_8ngbpco?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "Dhara Wellness And Spa",
+          "cid": "5428351092779595701",
+          "placeId": "ChIJOVEAs_dbpjsRtTc76Y5gVUs",
+          "href": "https://www.google.com/maps/place/Dhara+Wellness+And+Spa/data=!4m7!3m6!1s0x3ba65bf7b3005139:0x4b55608ee93b37b5!8m2!3d11.2692184!4d75.8212917!16s%2Fg%2F11xrlv7zm8!19sChIJOVEAs_dbpjsRtTc76Y5gVUs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": null,
+          "reviews": null,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Ayur spa , Thondayad",
+          "cid": "8365035312699821719",
+          "placeId": "ChIJpaN3-ZBbpjsRl04SC0yTFnQ",
+          "href": "https://www.google.com/maps/place/Ayur+spa+,+Thondayad/data=!4m7!3m6!1s0x3ba65b90f977a3a5:0x7416934c0b124e97!8m2!3d11.2656095!4d75.8143819!16s%2Fg%2F11sf5kcy9g!19sChIJpaN3-ZBbpjsRl04SC0yTFnQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Vaiga Massage SPA",
+          "cid": "4949254214498740465",
+          "placeId": "ChIJ34DUGgBZpjsR8WhNXnxIr0Q",
+          "href": "https://www.google.com/maps/place/Vaiga+Massage+SPA/data=!4m7!3m6!1s0x3ba659001ad480df:0x44af487c5e4d68f1!8m2!3d11.2686111!4d75.7899498!16s%2Fg%2F11vywhmkc_!19sChIJ34DUGgBZpjsR8WhNXnxIr0Q?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "Beauty Spot Wellness Spa",
+          "cid": "3083192930486357894",
+          "placeId": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+          "href": "https://www.google.com/maps/place/Beauty+Spot+Wellness+Spa/data=!4m7!3m6!1s0x3ba65940b486c627:0x2ac9b3a283a28f86!8m2!3d11.2425358!4d75.80158!16s%2Fg%2F11sdz3p5cm!19sChIJJ8aGtEBZpjsRho-ig6KzySo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "Orange Wellness Spa & Salon Calicut",
+          "cid": "11159185174176833925",
+          "placeId": "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo",
+          "href": "https://www.google.com/maps/place/Orange+Wellness+Spa+%26+Salon+Calicut/data=!4m7!3m6!1s0x3ba6596647a0111f:0x9add63cac19da185!8m2!3d11.2715304!4d75.7835134!16s%2Fg%2F11fmz9cc1k!19sChIJHxGgR2ZZpjsRhaGdwcpj3Zo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "SATWIK SPA",
+          "cid": "12668234122745575563",
+          "placeId": "ChIJqbHbV5ZbpjsRi3i7wdCbzq8",
+          "href": "https://www.google.com/maps/place/SATWIK+SPA/data=!4m7!3m6!1s0x3ba65b9657dbb1a9:0xafce9bd0c1bb788b!8m2!3d11.2529321!4d75.8293464!16s%2Fg%2F11vclw65dp!19sChIJqbHbV5ZbpjsRi3i7wdCbzq8?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "Angels Beauty Parlour & Makeup Artist",
+          "cid": "17787317770587209853",
+          "placeId": "ChIJqY2SuPVbpjsRfQDYZkU_2fY",
+          "href": "https://www.google.com/maps/place/Angels+Beauty+Parlour+%26+Makeup+Artist/data=!4m7!3m6!1s0x3ba65bf5b8928da9:0xf6d93f4566d8007d!8m2!3d11.2701774!4d75.8263667!16s%2Fg%2F11b6brf3b3!19sChIJqY2SuPVbpjsRfQDYZkU_2fY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T06:21:32.115Z"
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "lat": 11.254793,
+      "lng": 75.778658,
+      "status": "ok",
+      "mapsRank": null,
+      "mapsTop": [
+        "ChIJPRzioVpbpjsRWZ675KrUL10",
+        "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+        "ChIJkQe7RXBdpjsRLyqsa8w82T4"
+      ],
+      "ads": [
+        "Triphala spa",
+        "Ayurvitha Wellness SPA"
+      ],
+      "listings": [
+        {
+          "name": "Triphala spa",
+          "cid": "11212250456014836071",
+          "placeId": "ChIJJdwNx3BZpjsRZ9F5e2LqmZs",
+          "href": "https://www.google.com/maps/place/Triphala+spa/data=!4m7!3m6!1s0x3ba65970c70ddc25:0x9b99ea627b79d167!8m2!3d11.256885!4d75.804932!16s%2Fg%2F11vjnv4gx4!19sChIJJdwNx3BZpjsRZ9F5e2LqmZs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Ayurvitha Wellness SPA",
+          "cid": "9720909458364803656",
+          "placeId": "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+          "href": "https://www.google.com/maps/place/Ayurvitha+Wellness+SPA/data=!4m7!3m6!1s0x3ba65b93b10f8bab:0x86e79ba61791aa48!8m2!3d11.268303!4d75.820961!16s%2Fg%2F11n499b7sk!19sChIJq4sPsZNbpjsRSKqRF6ab54Y?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Top Ten Massage Center And Spa",
+          "cid": "6714819399879728729",
+          "placeId": "ChIJPRzioVpbpjsRWZ675KrUL10",
+          "href": "https://www.google.com/maps/place/Top+Ten+Massage+Center+And+Spa/data=!4m7!3m6!1s0x3ba65b5aa1e21c3d:0x5d2fd4aae4bb9e59!8m2!3d11.2698608!4d75.8266118!16s%2Fg%2F11xycrbvpx!19sChIJPRzioVpbpjsRWZ675KrUL10?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Ayurvitha Wellness SPA",
+          "cid": "9720909458364803656",
+          "placeId": "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+          "href": "https://www.google.com/maps/place/Ayurvitha+Wellness+SPA/data=!4m7!3m6!1s0x3ba65b93b10f8bab:0x86e79ba61791aa48!8m2!3d11.2683028!4d75.8209607!16s%2Fg%2F11n499b7sk!19sChIJq4sPsZNbpjsRSKqRF6ab54Y?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "Laavender Wellness & Herbal Spa",
+          "cid": "4528717748975184431",
+          "placeId": "ChIJkQe7RXBdpjsRLyqsa8w82T4",
+          "href": "https://www.google.com/maps/place/Laavender+Wellness+%26+Herbal+Spa/data=!4m7!3m6!1s0x3ba65d7045bb0791:0x3ed93ccc6bac2a2f!8m2!3d11.2714963!4d75.824897!16s%2Fg%2F11wqj7ncgp!19sChIJkQe7RXBdpjsRLyqsa8w82T4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "FLAUNT Styling Lounge & SPA",
+          "cid": "3247451436317902635",
+          "placeId": "ChIJ7eLSv_VbpjsRK4cPJ-BDES0",
+          "href": "https://www.google.com/maps/place/FLAUNT+Styling+Lounge+%26+SPA/data=!4m7!3m6!1s0x3ba65bf5bfd2e2ed:0x2d1143e0270f872b!8m2!3d11.2699423!4d75.8277733!16s%2Fg%2F11cn2mdw20!19sChIJ7eLSv_VbpjsRK4cPJ-BDES0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "House Of Tress (HoT) Unisex Salon",
+          "cid": "1839015431494498948",
+          "placeId": "ChIJS_N5ZABbpjsRhPqwmsp-hRk",
+          "href": "https://www.google.com/maps/place/House+Of+Tress+%28HoT%29+Unisex+Salon/data=!4m7!3m6!1s0x3ba65b006479f34b:0x19857eca9ab0fa84!8m2!3d11.2694869!4d75.8258752!16s%2Fg%2F11n4vc9nhr!19sChIJS_N5ZABbpjsRhPqwmsp-hRk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "Riverday Ayurvedic wellness and spa Chevayur Kozhikode",
+          "cid": "8661277831644649329",
+          "placeId": "ChIJeZRsw08_eIkRcRclaEwKM3g",
+          "href": "https://www.google.com/maps/place/Riverday+Ayurvedic+wellness+and+spa+Chevayur+Kozhikode/data=!4m7!3m6!1s0x89783f4fc36c9479:0x78330a4c68251771!8m2!3d11.2729363!4d75.8189981!16s%2Fg%2F11y6d5t3g6!19sChIJeZRsw08_eIkRcRclaEwKM3g?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "She Ayurveda Calicut",
+          "cid": "3510281586794739936",
+          "placeId": "ChIJF3wvoAtbpjsR4Lh-QoEGtzA",
+          "href": "https://www.google.com/maps/place/She+Ayurveda+Calicut/data=!4m7!3m6!1s0x3ba65b0ba02f7c17:0x30b70681427eb8e0!8m2!3d11.2694752!4d75.8247187!16s%2Fg%2F11g0h1lwmy!19sChIJF3wvoAtbpjsR4Lh-QoEGtzA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "VIbe Massage Center",
+          "cid": "6677349640033658572",
+          "placeId": "ChIJSWUVjOZbpjsRzOZJlx62qlw",
+          "href": "https://www.google.com/maps/place/VIbe+Massage+Center/data=!4m7!3m6!1s0x3ba65be68c156549:0x5caab61e9749e6cc!8m2!3d11.2703682!4d75.8299933!16s%2Fg%2F11srz4h6cx!19sChIJSWUVjOZbpjsRzOZJlx62qlw?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 3.3,
+          "reviews": null,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Wellness7 Spa and Salon",
+          "cid": "11774020669589846506",
+          "placeId": "ChIJx_Z_0XxdpjsR6nkC5Wq5ZaM",
+          "href": "https://www.google.com/maps/place/Wellness7+Spa+and+Salon/data=!4m7!3m6!1s0x3ba65d7cd17ff6c7:0xa365b96ae50279ea!8m2!3d11.2765988!4d75.808924!16s%2Fg%2F11mpszqk1y!19sChIJx_Z_0XxdpjsR6nkC5Wq5ZaM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "Beach Wellness Spa",
+          "cid": "3985724003700466112",
+          "placeId": "ChIJV2YmUhFZpjsRwGFQNd0iUDc",
+          "href": "https://www.google.com/maps/place/Beach+Wellness+Spa/data=!4m7!3m6!1s0x3ba6591152266657:0x375022dd355061c0!8m2!3d11.2481698!4d75.8005648!16s%2Fg%2F11mrzyn69b!19sChIJV2YmUhFZpjsRwGFQNd0iUDc?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "Coral Wellness Spa Calicut",
+          "cid": "11711326786269945227",
+          "placeId": "ChIJqcLGLg9bpjsRix0jsKn9hqI",
+          "href": "https://www.google.com/maps/place/Coral+Wellness+Spa+Calicut/data=!4m7!3m6!1s0x3ba65b0f2ec6c2a9:0xa286fda9b0231d8b!8m2!3d11.2457056!4d75.8367915!16s%2Fg%2F11z71xyfhx!19sChIJqcLGLg9bpjsRix0jsKn9hqI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Triphala spa",
+          "cid": "11212250456014836071",
+          "placeId": "ChIJJdwNx3BZpjsRZ9F5e2LqmZs",
+          "href": "https://www.google.com/maps/place/Triphala+spa/data=!4m7!3m6!1s0x3ba65970c70ddc25:0x9b99ea627b79d167!8m2!3d11.2568854!4d75.8049322!16s%2Fg%2F11vjnv4gx4!19sChIJJdwNx3BZpjsRZ9F5e2LqmZs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "Reva Wellness Spa In Calicut",
+          "cid": "14602107573105588151",
+          "placeId": "ChIJAbB2RgNfpjsRt_f_8ngbpco",
+          "href": "https://www.google.com/maps/place/Reva+Wellness+Spa+In+Calicut/data=!4m7!3m6!1s0x3ba65f034676b001:0xcaa51b78f2fff7b7!8m2!3d11.2867814!4d75.7958567!16s%2Fg%2F11z7rtj5wz!19sChIJAbB2RgNfpjsRt_f_8ngbpco?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "Dhara Wellness And Spa",
+          "cid": "5428351092779595701",
+          "placeId": "ChIJOVEAs_dbpjsRtTc76Y5gVUs",
+          "href": "https://www.google.com/maps/place/Dhara+Wellness+And+Spa/data=!4m7!3m6!1s0x3ba65bf7b3005139:0x4b55608ee93b37b5!8m2!3d11.2692184!4d75.8212917!16s%2Fg%2F11xrlv7zm8!19sChIJOVEAs_dbpjsRtTc76Y5gVUs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": null,
+          "reviews": null,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Ayur spa , Thondayad",
+          "cid": "8365035312699821719",
+          "placeId": "ChIJpaN3-ZBbpjsRl04SC0yTFnQ",
+          "href": "https://www.google.com/maps/place/Ayur+spa+,+Thondayad/data=!4m7!3m6!1s0x3ba65b90f977a3a5:0x7416934c0b124e97!8m2!3d11.2656095!4d75.8143819!16s%2Fg%2F11sf5kcy9g!19sChIJpaN3-ZBbpjsRl04SC0yTFnQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Vaiga Massage SPA",
+          "cid": "4949254214498740465",
+          "placeId": "ChIJ34DUGgBZpjsR8WhNXnxIr0Q",
+          "href": "https://www.google.com/maps/place/Vaiga+Massage+SPA/data=!4m7!3m6!1s0x3ba659001ad480df:0x44af487c5e4d68f1!8m2!3d11.2686111!4d75.7899498!16s%2Fg%2F11vywhmkc_!19sChIJ34DUGgBZpjsR8WhNXnxIr0Q?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "Beauty Spot Wellness Spa",
+          "cid": "3083192930486357894",
+          "placeId": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+          "href": "https://www.google.com/maps/place/Beauty+Spot+Wellness+Spa/data=!4m7!3m6!1s0x3ba65940b486c627:0x2ac9b3a283a28f86!8m2!3d11.2425358!4d75.80158!16s%2Fg%2F11sdz3p5cm!19sChIJJ8aGtEBZpjsRho-ig6KzySo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "Orange Wellness Spa & Salon Calicut",
+          "cid": "11159185174176833925",
+          "placeId": "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo",
+          "href": "https://www.google.com/maps/place/Orange+Wellness+Spa+%26+Salon+Calicut/data=!4m7!3m6!1s0x3ba6596647a0111f:0x9add63cac19da185!8m2!3d11.2715304!4d75.7835134!16s%2Fg%2F11fmz9cc1k!19sChIJHxGgR2ZZpjsRhaGdwcpj3Zo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "SATWIK SPA",
+          "cid": "12668234122745575563",
+          "placeId": "ChIJqbHbV5ZbpjsRi3i7wdCbzq8",
+          "href": "https://www.google.com/maps/place/SATWIK+SPA/data=!4m7!3m6!1s0x3ba65b9657dbb1a9:0xafce9bd0c1bb788b!8m2!3d11.2529321!4d75.8293464!16s%2Fg%2F11vclw65dp!19sChIJqbHbV5ZbpjsRi3i7wdCbzq8?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "Angels Beauty Parlour & Makeup Artist",
+          "cid": "17787317770587209853",
+          "placeId": "ChIJqY2SuPVbpjsRfQDYZkU_2fY",
+          "href": "https://www.google.com/maps/place/Angels+Beauty+Parlour+%26+Makeup+Artist/data=!4m7!3m6!1s0x3ba65bf5b8928da9:0xf6d93f4566d8007d!8m2!3d11.2701774!4d75.8263667!16s%2Fg%2F11b6brf3b3!19sChIJqY2SuPVbpjsRfQDYZkU_2fY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T06:21:58.292Z"
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "lat": 11.254793,
+      "lng": 75.792398,
+      "status": "ok",
+      "mapsRank": null,
+      "mapsTop": [
+        "ChIJPRzioVpbpjsRWZ675KrUL10",
+        "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+        "ChIJkQe7RXBdpjsRLyqsa8w82T4"
+      ],
+      "ads": [
+        "Triphala spa",
+        "Yooma Wellness Spa"
+      ],
+      "listings": [
+        {
+          "name": "Triphala spa",
+          "cid": "11212250456014836071",
+          "placeId": "ChIJJdwNx3BZpjsRZ9F5e2LqmZs",
+          "href": "https://www.google.com/maps/place/Triphala+spa/data=!4m7!3m6!1s0x3ba65970c70ddc25:0x9b99ea627b79d167!8m2!3d11.256885!4d75.804932!16s%2Fg%2F11vjnv4gx4!19sChIJJdwNx3BZpjsRZ9F5e2LqmZs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Yooma Wellness Spa",
+          "cid": "1329576454077968988",
+          "placeId": "ChIJT_zg3JhZpjsRXHIKl72acxI",
+          "href": "https://www.google.com/maps/place/Yooma+Wellness+Spa/data=!4m7!3m6!1s0x3ba65998dce0fc4f:0x12739abd970a725c!8m2!3d11.255283!4d75.800102!16s%2Fg%2F11xrdt4jtd!19sChIJT_zg3JhZpjsRXHIKl72acxI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": null,
+          "sponsored": true
+        },
+        {
+          "name": "Top Ten Massage Center And Spa",
+          "cid": "6714819399879728729",
+          "placeId": "ChIJPRzioVpbpjsRWZ675KrUL10",
+          "href": "https://www.google.com/maps/place/Top+Ten+Massage+Center+And+Spa/data=!4m7!3m6!1s0x3ba65b5aa1e21c3d:0x5d2fd4aae4bb9e59!8m2!3d11.2698608!4d75.8266118!16s%2Fg%2F11xycrbvpx!19sChIJPRzioVpbpjsRWZ675KrUL10?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 1,
+          "sponsored": false
+        },
+        {
+          "name": "Ayurvitha Wellness SPA",
+          "cid": "9720909458364803656",
+          "placeId": "ChIJq4sPsZNbpjsRSKqRF6ab54Y",
+          "href": "https://www.google.com/maps/place/Ayurvitha+Wellness+SPA/data=!4m7!3m6!1s0x3ba65b93b10f8bab:0x86e79ba61791aa48!8m2!3d11.2683028!4d75.8209607!16s%2Fg%2F11n499b7sk!19sChIJq4sPsZNbpjsRSKqRF6ab54Y?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 2,
+          "sponsored": false
+        },
+        {
+          "name": "Laavender Wellness & Herbal Spa",
+          "cid": "4528717748975184431",
+          "placeId": "ChIJkQe7RXBdpjsRLyqsa8w82T4",
+          "href": "https://www.google.com/maps/place/Laavender+Wellness+%26+Herbal+Spa/data=!4m7!3m6!1s0x3ba65d7045bb0791:0x3ed93ccc6bac2a2f!8m2!3d11.2714963!4d75.824897!16s%2Fg%2F11wqj7ncgp!19sChIJkQe7RXBdpjsRLyqsa8w82T4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 3,
+          "sponsored": false
+        },
+        {
+          "name": "FLAUNT Styling Lounge & SPA",
+          "cid": "3247451436317902635",
+          "placeId": "ChIJ7eLSv_VbpjsRK4cPJ-BDES0",
+          "href": "https://www.google.com/maps/place/FLAUNT+Styling+Lounge+%26+SPA/data=!4m7!3m6!1s0x3ba65bf5bfd2e2ed:0x2d1143e0270f872b!8m2!3d11.2699423!4d75.8277733!16s%2Fg%2F11cn2mdw20!19sChIJ7eLSv_VbpjsRK4cPJ-BDES0?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 4,
+          "sponsored": false
+        },
+        {
+          "name": "House Of Tress (HoT) Unisex Salon",
+          "cid": "1839015431494498948",
+          "placeId": "ChIJS_N5ZABbpjsRhPqwmsp-hRk",
+          "href": "https://www.google.com/maps/place/House+Of+Tress+%28HoT%29+Unisex+Salon/data=!4m7!3m6!1s0x3ba65b006479f34b:0x19857eca9ab0fa84!8m2!3d11.2694869!4d75.8258752!16s%2Fg%2F11n4vc9nhr!19sChIJS_N5ZABbpjsRhPqwmsp-hRk?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.6,
+          "reviews": null,
+          "rank": 5,
+          "sponsored": false
+        },
+        {
+          "name": "Riverday Ayurvedic wellness and spa Chevayur Kozhikode",
+          "cid": "8661277831644649329",
+          "placeId": "ChIJeZRsw08_eIkRcRclaEwKM3g",
+          "href": "https://www.google.com/maps/place/Riverday+Ayurvedic+wellness+and+spa+Chevayur+Kozhikode/data=!4m7!3m6!1s0x89783f4fc36c9479:0x78330a4c68251771!8m2!3d11.2729363!4d75.8189981!16s%2Fg%2F11y6d5t3g6!19sChIJeZRsw08_eIkRcRclaEwKM3g?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 6,
+          "sponsored": false
+        },
+        {
+          "name": "She Ayurveda Calicut",
+          "cid": "3510281586794739936",
+          "placeId": "ChIJF3wvoAtbpjsR4Lh-QoEGtzA",
+          "href": "https://www.google.com/maps/place/She+Ayurveda+Calicut/data=!4m7!3m6!1s0x3ba65b0ba02f7c17:0x30b70681427eb8e0!8m2!3d11.2694752!4d75.8247187!16s%2Fg%2F11g0h1lwmy!19sChIJF3wvoAtbpjsR4Lh-QoEGtzA?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 7,
+          "sponsored": false
+        },
+        {
+          "name": "VIbe Massage Center",
+          "cid": "6677349640033658572",
+          "placeId": "ChIJSWUVjOZbpjsRzOZJlx62qlw",
+          "href": "https://www.google.com/maps/place/VIbe+Massage+Center/data=!4m7!3m6!1s0x3ba65be68c156549:0x5caab61e9749e6cc!8m2!3d11.2703682!4d75.8299933!16s%2Fg%2F11srz4h6cx!19sChIJSWUVjOZbpjsRzOZJlx62qlw?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 3.3,
+          "reviews": null,
+          "rank": 8,
+          "sponsored": false
+        },
+        {
+          "name": "Wellness7 Spa and Salon",
+          "cid": "11774020669589846506",
+          "placeId": "ChIJx_Z_0XxdpjsR6nkC5Wq5ZaM",
+          "href": "https://www.google.com/maps/place/Wellness7+Spa+and+Salon/data=!4m7!3m6!1s0x3ba65d7cd17ff6c7:0xa365b96ae50279ea!8m2!3d11.2765988!4d75.808924!16s%2Fg%2F11mpszqk1y!19sChIJx_Z_0XxdpjsR6nkC5Wq5ZaM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.7,
+          "reviews": null,
+          "rank": 9,
+          "sponsored": false
+        },
+        {
+          "name": "Beach Wellness Spa",
+          "cid": "3985724003700466112",
+          "placeId": "ChIJV2YmUhFZpjsRwGFQNd0iUDc",
+          "href": "https://www.google.com/maps/place/Beach+Wellness+Spa/data=!4m7!3m6!1s0x3ba6591152266657:0x375022dd355061c0!8m2!3d11.2481698!4d75.8005648!16s%2Fg%2F11mrzyn69b!19sChIJV2YmUhFZpjsRwGFQNd0iUDc?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 10,
+          "sponsored": false
+        },
+        {
+          "name": "Coral Wellness Spa Calicut",
+          "cid": "11711326786269945227",
+          "placeId": "ChIJqcLGLg9bpjsRix0jsKn9hqI",
+          "href": "https://www.google.com/maps/place/Coral+Wellness+Spa+Calicut/data=!4m7!3m6!1s0x3ba65b0f2ec6c2a9:0xa286fda9b0231d8b!8m2!3d11.2457056!4d75.8367915!16s%2Fg%2F11z71xyfhx!19sChIJqcLGLg9bpjsRix0jsKn9hqI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": 11,
+          "sponsored": false
+        },
+        {
+          "name": "Triphala spa",
+          "cid": "11212250456014836071",
+          "placeId": "ChIJJdwNx3BZpjsRZ9F5e2LqmZs",
+          "href": "https://www.google.com/maps/place/Triphala+spa/data=!4m7!3m6!1s0x3ba65970c70ddc25:0x9b99ea627b79d167!8m2!3d11.2568854!4d75.8049322!16s%2Fg%2F11vjnv4gx4!19sChIJJdwNx3BZpjsRZ9F5e2LqmZs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.4,
+          "reviews": null,
+          "rank": 12,
+          "sponsored": false
+        },
+        {
+          "name": "Dhara Wellness And Spa",
+          "cid": "5428351092779595701",
+          "placeId": "ChIJOVEAs_dbpjsRtTc76Y5gVUs",
+          "href": "https://www.google.com/maps/place/Dhara+Wellness+And+Spa/data=!4m7!3m6!1s0x3ba65bf7b3005139:0x4b55608ee93b37b5!8m2!3d11.2692184!4d75.8212917!16s%2Fg%2F11xrlv7zm8!19sChIJOVEAs_dbpjsRtTc76Y5gVUs?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": null,
+          "reviews": null,
+          "rank": 13,
+          "sponsored": false
+        },
+        {
+          "name": "Reva Wellness Spa In Calicut",
+          "cid": "14602107573105588151",
+          "placeId": "ChIJAbB2RgNfpjsRt_f_8ngbpco",
+          "href": "https://www.google.com/maps/place/Reva+Wellness+Spa+In+Calicut/data=!4m7!3m6!1s0x3ba65f034676b001:0xcaa51b78f2fff7b7!8m2!3d11.2867814!4d75.7958567!16s%2Fg%2F11z7rtj5wz!19sChIJAbB2RgNfpjsRt_f_8ngbpco?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4,
+          "reviews": null,
+          "rank": 14,
+          "sponsored": false
+        },
+        {
+          "name": "Ayur spa , Thondayad",
+          "cid": "8365035312699821719",
+          "placeId": "ChIJpaN3-ZBbpjsRl04SC0yTFnQ",
+          "href": "https://www.google.com/maps/place/Ayur+spa+,+Thondayad/data=!4m7!3m6!1s0x3ba65b90f977a3a5:0x7416934c0b124e97!8m2!3d11.2656095!4d75.8143819!16s%2Fg%2F11sf5kcy9g!19sChIJpaN3-ZBbpjsRl04SC0yTFnQ?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 5,
+          "reviews": null,
+          "rank": 15,
+          "sponsored": false
+        },
+        {
+          "name": "Vaiga Massage SPA",
+          "cid": "4949254214498740465",
+          "placeId": "ChIJ34DUGgBZpjsR8WhNXnxIr0Q",
+          "href": "https://www.google.com/maps/place/Vaiga+Massage+SPA/data=!4m7!3m6!1s0x3ba659001ad480df:0x44af487c5e4d68f1!8m2!3d11.2686111!4d75.7899498!16s%2Fg%2F11vywhmkc_!19sChIJ34DUGgBZpjsR8WhNXnxIr0Q?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 16,
+          "sponsored": false
+        },
+        {
+          "name": "Beauty Spot Wellness Spa",
+          "cid": "3083192930486357894",
+          "placeId": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+          "href": "https://www.google.com/maps/place/Beauty+Spot+Wellness+Spa/data=!4m7!3m6!1s0x3ba65940b486c627:0x2ac9b3a283a28f86!8m2!3d11.2425358!4d75.80158!16s%2Fg%2F11sdz3p5cm!19sChIJJ8aGtEBZpjsRho-ig6KzySo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.5,
+          "reviews": null,
+          "rank": 17,
+          "sponsored": false
+        },
+        {
+          "name": "Orange Wellness Spa & Salon Calicut",
+          "cid": "11159185174176833925",
+          "placeId": "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo",
+          "href": "https://www.google.com/maps/place/Orange+Wellness+Spa+%26+Salon+Calicut/data=!4m7!3m6!1s0x3ba6596647a0111f:0x9add63cac19da185!8m2!3d11.2715304!4d75.7835134!16s%2Fg%2F11fmz9cc1k!19sChIJHxGgR2ZZpjsRhaGdwcpj3Zo?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.8,
+          "reviews": null,
+          "rank": 18,
+          "sponsored": false
+        },
+        {
+          "name": "SATWIK SPA",
+          "cid": "12668234122745575563",
+          "placeId": "ChIJqbHbV5ZbpjsRi3i7wdCbzq8",
+          "href": "https://www.google.com/maps/place/SATWIK+SPA/data=!4m7!3m6!1s0x3ba65b9657dbb1a9:0xafce9bd0c1bb788b!8m2!3d11.2529321!4d75.8293464!16s%2Fg%2F11vclw65dp!19sChIJqbHbV5ZbpjsRi3i7wdCbzq8?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 19,
+          "sponsored": false
+        },
+        {
+          "name": "Angels Beauty Parlour & Makeup Artist",
+          "cid": "17787317770587209853",
+          "placeId": "ChIJqY2SuPVbpjsRfQDYZkU_2fY",
+          "href": "https://www.google.com/maps/place/Angels+Beauty+Parlour+%26+Makeup+Artist/data=!4m7!3m6!1s0x3ba65bf5b8928da9:0xf6d93f4566d8007d!8m2!3d11.2701774!4d75.8263667!16s%2Fg%2F11b6brf3b3!19sChIJqY2SuPVbpjsRfQDYZkU_2fY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+          "rating": 4.9,
+          "reviews": null,
+          "rank": 20,
+          "sponsored": false
+        }
+      ],
+      "searchedAt": "2026-12-01T06:22:48.103Z"
+    }
+  ]
+}

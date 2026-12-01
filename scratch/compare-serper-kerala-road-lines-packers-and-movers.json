@@ -1,0 +1,194 @@
+{
+  "keyword": "packers and movers",
+  "zoom": 13,
+  "provider": "serper",
+  "summary": {
+    "cells": 9,
+    "sameRank": 2,
+    "withinOne": 6,
+    "foundByOneOnly": 0,
+    "meanRankGap": 1.2,
+    "meanTop3Overlap": 1.1,
+    "cellsWithAds": 0
+  },
+  "cells": [
+    {
+      "row": 0,
+      "col": 0,
+      "lat": 11.33387,
+      "lng": 75.743749,
+      "placesRank": 2,
+      "mapsRank": 1,
+      "placesTop": [
+        "ChIJIyXfRJ9ZpjsRt-3l9dAMgoY",
+        "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+        "ChIJhys1VDZZpjsRaGKNquK67MQ"
+      ],
+      "mapsTop": [
+        "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+        "ChIJo4JIXwBdpjsRMuRhwCfSw00"
+      ],
+      "top3Overlap": 1,
+      "ads": []
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "lat": 11.33387,
+      "lng": 75.757491,
+      "placesRank": 1,
+      "mapsRank": 1,
+      "placesTop": [
+        "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+        "ChIJIyXfRJ9ZpjsRt-3l9dAMgoY",
+        "ChIJhys1VDZZpjsRaGKNquK67MQ"
+      ],
+      "mapsTop": [
+        "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+        "ChIJo4JIXwBdpjsRMuRhwCfSw00"
+      ],
+      "top3Overlap": 1,
+      "ads": []
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "lat": 11.33387,
+      "lng": 75.771233,
+      "placesRank": 3,
+      "mapsRank": 1,
+      "placesTop": [
+        "ChIJIyXfRJ9ZpjsRt-3l9dAMgoY",
+        "ChIJhys1VDZZpjsRaGKNquK67MQ",
+        "ChIJy-FgxkRfpjsR9B--iyOuEWI"
+      ],
+      "mapsTop": [
+        "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+        "ChIJo4JIXwBdpjsRMuRhwCfSw00"
+      ],
+      "top3Overlap": 1,
+      "ads": []
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "lat": 11.320396,
+      "lng": 75.743749,
+      "placesRank": 2,
+      "mapsRank": 1,
+      "placesTop": [
+        "ChIJIyXfRJ9ZpjsRt-3l9dAMgoY",
+        "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+        "ChIJhys1VDZZpjsRaGKNquK67MQ"
+      ],
+      "mapsTop": [
+        "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+        "ChIJ98ZHWiNbpjsRb5cvHHQ8lIE",
+        "ChIJybtB8jZbpjsRbRh9BdM16s8"
+      ],
+      "top3Overlap": 1,
+      "ads": []
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "lat": 11.320396,
+      "lng": 75.757491,
+      "placesRank": 1,
+      "mapsRank": 2,
+      "placesTop": [
+        "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+        "ChIJIyXfRJ9ZpjsRt-3l9dAMgoY",
+        "ChIJhys1VDZZpjsRaGKNquK67MQ"
+      ],
+      "mapsTop": [
+        "ChIJ98ZHWiNbpjsRb5cvHHQ8lIE",
+        "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+        "ChIJo4JIXwBdpjsRMuRhwCfSw00"
+      ],
+      "top3Overlap": 1,
+      "ads": []
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "lat": 11.320396,
+      "lng": 75.771233,
+      "placesRank": 2,
+      "mapsRank": 2,
+      "placesTop": [
+        "ChIJIyXfRJ9ZpjsRt-3l9dAMgoY",
+        "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+        "ChIJhys1VDZZpjsRaGKNquK67MQ"
+      ],
+      "mapsTop": [
+        "ChIJ98ZHWiNbpjsRb5cvHHQ8lIE",
+        "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+        "ChIJYcy9-FBbpjsRXSvnBxs_-A0"
+      ],
+      "top3Overlap": 1,
+      "ads": []
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "lat": 11.306921,
+      "lng": 75.743749,
+      "placesRank": 3,
+      "mapsRank": 5,
+      "placesTop": [
+        "ChIJIyXfRJ9ZpjsRt-3l9dAMgoY",
+        "ChIJhys1VDZZpjsRaGKNquK67MQ",
+        "ChIJy-FgxkRfpjsR9B--iyOuEWI"
+      ],
+      "mapsTop": [
+        "ChIJmyjmpCpZpjsRVe08qet77DA",
+        "ChIJGzk451tfpjsRtFN0f_Z-1Ac",
+        "ChIJhys1VDZZpjsRaGKNquK67MQ"
+      ],
+      "top3Overlap": 1,
+      "ads": []
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "lat": 11.306921,
+      "lng": 75.757491,
+      "placesRank": 3,
+      "mapsRank": 6,
+      "placesTop": [
+        "ChIJIyXfRJ9ZpjsRt-3l9dAMgoY",
+        "ChIJhys1VDZZpjsRaGKNquK67MQ",
+        "ChIJy-FgxkRfpjsR9B--iyOuEWI"
+      ],
+      "mapsTop": [
+        "ChIJmyjmpCpZpjsRVe08qet77DA",
+        "ChIJGzk451tfpjsRtFN0f_Z-1Ac",
+        "ChIJhys1VDZZpjsRaGKNquK67MQ"
+      ],
+      "top3Overlap": 1,
+      "ads": []
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "lat": 11.306921,
+      "lng": 75.771233,
+      "placesRank": 5,
+      "mapsRank": 6,
+      "placesTop": [
+        "ChIJIyXfRJ9ZpjsRt-3l9dAMgoY",
+        "ChIJhys1VDZZpjsRaGKNquK67MQ",
+        "ChIJmyjmpCpZpjsRVe08qet77DA"
+      ],
+      "mapsTop": [
+        "ChIJmyjmpCpZpjsRVe08qet77DA",
+        "ChIJGzk451tfpjsRtFN0f_Z-1Ac",
+        "ChIJhys1VDZZpjsRaGKNquK67MQ"
+      ],
+      "top3Overlap": 2,
+      "ads": []
+    }
+  ],
+  "cost": "27 Serper credits"
+}

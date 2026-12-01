@@ -1,0 +1,583 @@
+{
+  "research": {
+    "depth": "deep",
+    "at": "2026-12-01T09:28:52.916Z",
+    "input": {
+      "mapsLink": "https://share.google/wdjUVONRNin8KoE0K",
+      "website": null,
+      "name": null,
+      "businessType": "spa"
+    },
+    "business": {
+      "placeId": "ChIJI78NfNBZpjsRFUJBhVOC2IQ",
+      "cid": "9572544303205532181",
+      "name": "Lavish Wellness Spa & Salon",
+      "category": "Massage spa",
+      "types": [
+        "massage_spa",
+        "spa",
+        "massage",
+        "service",
+        "point_of_interest",
+        "establishment"
+      ],
+      "area": "Nadakkave",
+      "address": "Neeloth Plaza, Holy Cross IMT Road, 2nd Floor, Wayanad Rd, opp. Malayala Manorama, East Nadakkave, Nadakkave, Kozhikode, Keralam 673006",
+      "lat": 11.2682673,
+      "lng": 75.7786584,
+      "rating": 4.6,
+      "reviews": 58,
+      "photos": 10,
+      "website": "http://www.lavishspacalicut.in/",
+      "phone": "080860 48300",
+      "hoursSet": true,
+      "status": "OPERATIONAL",
+      "mapsUri": "https://maps.google.com/?cid=9572544303205532181&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    },
+    "match": {
+      "sure": true,
+      "how": "first search result (unverified), confirmed by its Google Maps id"
+    },
+    "keyword": "massage spa",
+    "position": 9,
+    "resultsCount": 20,
+    "top3": [
+      {
+        "name": "Reva Wellness Spa In Calicut",
+        "cid": "14602107573105588151",
+        "placeId": "ChIJAbB2RgNfpjsRt_f_8ngbpco",
+        "rating": 4,
+        "reviews": 42,
+        "category": "Massage spa",
+        "domain": "revawellnessspakozhikode.co.in",
+        "distanceKm": 2.8
+      },
+      {
+        "name": "Beauty Spot Wellness Spa",
+        "cid": "3083192930486357894",
+        "placeId": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+        "rating": 4.5,
+        "reviews": 229,
+        "category": "Spa",
+        "domain": "beautyspotwellnesscalicut.in",
+        "distanceKm": 3.8
+      },
+      {
+        "name": "Orange Wellness Spa & Salon Calicut",
+        "cid": "11159185174176833925",
+        "placeId": "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo",
+        "rating": 4.8,
+        "reviews": 596,
+        "category": "Wellness center",
+        "domain": "orangewellnessspaandsalon.dialndial.com",
+        "distanceKm": 0.6
+      }
+    ],
+    "gaps": [
+      {
+        "key": "not_top3",
+        "text": "When people near you search \"massage spa\" on Google Maps, you show 9th. The first 3 are Reva Wellness Spa In Calicut, Beauty Spot Wellness Spa, Orange Wellness Spa & Salon Calicut."
+      },
+      {
+        "key": "fewer_reviews",
+        "text": "You have 58 Google reviews; the places shown first have 42, 229, 596."
+      }
+    ],
+    "strengths": [
+      "Your website opens securely and is set up for phones."
+    ],
+    "credits": 54,
+    "placesUsd": 0.057,
+    "warnings": [
+      "The link has only a name (no map pin), so the first Google result was used; check the name and address below.",
+      "Keyword picking failed, used the category: OpenAI HTTP 400: {\n  \"error\": {\n    \"message\": \"'messages' must contain the word 'json' in some form, to use 'response_format' of type 'json_object'.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": \"messages\",\n    \"code\": null\n  }\n}"
+    ],
+    "tookMs": 21133,
+    "keywords": [
+      {
+        "keyword": "massage spa",
+        "cells": [
+          {
+            "row": 0,
+            "col": 0,
+            "lat": 11.281742,
+            "lng": 75.764919,
+            "position": 8,
+            "top": [
+              {
+                "name": "Reva Wellness Spa In Calicut",
+                "key": "cid:14602107573105588151"
+              },
+              {
+                "name": "Beauty Spot Wellness Spa",
+                "key": "cid:3083192930486357894"
+              },
+              {
+                "name": "Beach Wellness Spa",
+                "key": "cid:3985724003700466112"
+              }
+            ]
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "lat": 11.281742,
+            "lng": 75.778658,
+            "position": 7,
+            "top": [
+              {
+                "name": "Reva Wellness Spa In Calicut",
+                "key": "cid:14602107573105588151"
+              },
+              {
+                "name": "Beach Wellness Spa",
+                "key": "cid:3985724003700466112"
+              },
+              {
+                "name": "Beauty Spot Wellness Spa",
+                "key": "cid:3083192930486357894"
+              }
+            ]
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "lat": 11.281742,
+            "lng": 75.792398,
+            "position": 10,
+            "top": [
+              {
+                "name": "Reva Wellness Spa In Calicut",
+                "key": "cid:14602107573105588151"
+              },
+              {
+                "name": "Beach Wellness Spa",
+                "key": "cid:3985724003700466112"
+              },
+              {
+                "name": "Beauty Spot Wellness Spa",
+                "key": "cid:3083192930486357894"
+              }
+            ]
+          },
+          {
+            "row": 1,
+            "col": 0,
+            "lat": 11.268267,
+            "lng": 75.764919,
+            "position": 11,
+            "top": [
+              {
+                "name": "Reva Wellness Spa In Calicut",
+                "key": "cid:14602107573105588151"
+              },
+              {
+                "name": "Beauty Spot Wellness Spa",
+                "key": "cid:3083192930486357894"
+              },
+              {
+                "name": "Beach Wellness Spa",
+                "key": "cid:3985724003700466112"
+              }
+            ]
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "lat": 11.268267,
+            "lng": 75.778658,
+            "position": 9,
+            "top": [
+              {
+                "name": "Reva Wellness Spa In Calicut",
+                "key": "cid:14602107573105588151"
+              },
+              {
+                "name": "Beauty Spot Wellness Spa",
+                "key": "cid:3083192930486357894"
+              },
+              {
+                "name": "Orange Wellness Spa & Salon Calicut",
+                "key": "cid:11159185174176833925"
+              }
+            ]
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "lat": 11.268267,
+            "lng": 75.792398,
+            "position": 10,
+            "top": [
+              {
+                "name": "Reva Wellness Spa In Calicut",
+                "key": "cid:14602107573105588151"
+              },
+              {
+                "name": "Beauty Spot Wellness Spa",
+                "key": "cid:3083192930486357894"
+              },
+              {
+                "name": "Ayurvitha Wellness SPA",
+                "key": "cid:9720909458364803656"
+              }
+            ]
+          },
+          {
+            "row": 2,
+            "col": 0,
+            "lat": 11.254793,
+            "lng": 75.764919,
+            "position": 10,
+            "top": [
+              {
+                "name": "Reva Wellness Spa In Calicut",
+                "key": "cid:14602107573105588151"
+              },
+              {
+                "name": "Beach Wellness Spa",
+                "key": "cid:3985724003700466112"
+              },
+              {
+                "name": "Beauty Spot Wellness Spa",
+                "key": "cid:3083192930486357894"
+              }
+            ]
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "lat": 11.254793,
+            "lng": 75.778658,
+            "position": 9,
+            "top": [
+              {
+                "name": "Beauty Spot Wellness Spa",
+                "key": "cid:3083192930486357894"
+              },
+              {
+                "name": "Reva Wellness Spa In Calicut",
+                "key": "cid:14602107573105588151"
+              },
+              {
+                "name": "Beach Wellness Spa",
+                "key": "cid:3985724003700466112"
+              }
+            ]
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "lat": 11.254793,
+            "lng": 75.792398,
+            "position": 9,
+            "top": [
+              {
+                "name": "Beach Wellness Spa",
+                "key": "cid:3985724003700466112"
+              },
+              {
+                "name": "Ayurvitha Wellness SPA",
+                "key": "cid:9720909458364803656"
+              },
+              {
+                "name": "Elena Wellness Spa",
+                "key": "cid:17093049106204639622"
+              }
+            ]
+          }
+        ],
+        "summary": {
+          "found": 9,
+          "inTop3": 0,
+          "averageRank": 9.2,
+          "total": 9
+        }
+      },
+      {
+        "keyword": "spa",
+        "cells": [
+          {
+            "row": 0,
+            "col": 0,
+            "lat": 11.281742,
+            "lng": 75.764919,
+            "position": 17,
+            "top": [
+              {
+                "name": "Beauty Spot Wellness Spa",
+                "key": "cid:3083192930486357894"
+              },
+              {
+                "name": "Beach Wellness Spa",
+                "key": "cid:3985724003700466112"
+              },
+              {
+                "name": "Reva Wellness Spa In Calicut",
+                "key": "cid:14602107573105588151"
+              }
+            ]
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "lat": 11.281742,
+            "lng": 75.778658,
+            "position": 10,
+            "top": [
+              {
+                "name": "Beach Wellness Spa",
+                "key": "cid:3985724003700466112"
+              },
+              {
+                "name": "Beauty Spot Wellness Spa",
+                "key": "cid:3083192930486357894"
+              },
+              {
+                "name": "Reva Wellness Spa In Calicut",
+                "key": "cid:14602107573105588151"
+              }
+            ]
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "lat": 11.281742,
+            "lng": 75.792398,
+            "position": 14,
+            "top": [
+              {
+                "name": "Beauty Spot Wellness Spa",
+                "key": "cid:3083192930486357894"
+              },
+              {
+                "name": "Beach Wellness Spa",
+                "key": "cid:3985724003700466112"
+              },
+              {
+                "name": "Reva Wellness Spa In Calicut",
+                "key": "cid:14602107573105588151"
+              }
+            ]
+          },
+          {
+            "row": 1,
+            "col": 0,
+            "lat": 11.268267,
+            "lng": 75.764919,
+            "position": 9,
+            "top": [
+              {
+                "name": "Beauty Spot Wellness Spa",
+                "key": "cid:3083192930486357894"
+              },
+              {
+                "name": "Beach Wellness Spa",
+                "key": "cid:3985724003700466112"
+              },
+              {
+                "name": "Reva Wellness Spa In Calicut",
+                "key": "cid:14602107573105588151"
+              }
+            ]
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "lat": 11.268267,
+            "lng": 75.778658,
+            "position": 14,
+            "top": [
+              {
+                "name": "Beach Wellness Spa",
+                "key": "cid:3985724003700466112"
+              },
+              {
+                "name": "Beauty Spot Wellness Spa",
+                "key": "cid:3083192930486357894"
+              },
+              {
+                "name": "Reva Wellness Spa In Calicut",
+                "key": "cid:14602107573105588151"
+              }
+            ]
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "lat": 11.268267,
+            "lng": 75.792398,
+            "position": 9,
+            "top": [
+              {
+                "name": "Beach Wellness Spa",
+                "key": "cid:3985724003700466112"
+              },
+              {
+                "name": "Beauty Spot Wellness Spa",
+                "key": "cid:3083192930486357894"
+              },
+              {
+                "name": "Reva Wellness Spa In Calicut",
+                "key": "cid:14602107573105588151"
+              }
+            ]
+          },
+          {
+            "row": 2,
+            "col": 0,
+            "lat": 11.254793,
+            "lng": 75.764919,
+            "position": 14,
+            "top": [
+              {
+                "name": "Beauty Spot Wellness Spa",
+                "key": "cid:3083192930486357894"
+              },
+              {
+                "name": "Beach Wellness Spa",
+                "key": "cid:3985724003700466112"
+              },
+              {
+                "name": "Reva Wellness Spa In Calicut",
+                "key": "cid:14602107573105588151"
+              }
+            ]
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "lat": 11.254793,
+            "lng": 75.778658,
+            "position": 11,
+            "top": [
+              {
+                "name": "Beauty Spot Wellness Spa",
+                "key": "cid:3083192930486357894"
+              },
+              {
+                "name": "Beach Wellness Spa",
+                "key": "cid:3985724003700466112"
+              },
+              {
+                "name": "Reva Wellness Spa In Calicut",
+                "key": "cid:14602107573105588151"
+              }
+            ]
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "lat": 11.254793,
+            "lng": 75.792398,
+            "position": 10,
+            "top": [
+              {
+                "name": "Beach Wellness Spa",
+                "key": "cid:3985724003700466112"
+              },
+              {
+                "name": "Beauty Spot Wellness Spa",
+                "key": "cid:3083192930486357894"
+              },
+              {
+                "name": "Reva Wellness Spa In Calicut",
+                "key": "cid:14602107573105588151"
+              }
+            ]
+          }
+        ],
+        "summary": {
+          "found": 9,
+          "inTop3": 0,
+          "averageRank": 12,
+          "total": 9
+        }
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Beauty Spot Wellness Spa",
+        "cid": "3083192930486357894",
+        "placeId": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+        "rating": 4.5,
+        "reviews": 229,
+        "category": "Spa",
+        "domain": "beautyspotwellnesscalicut.in",
+        "distanceKm": 3.8,
+        "cellsInTop3": 17,
+        "keywords": [
+          "massage spa",
+          "spa"
+        ]
+      },
+      {
+        "name": "Beach Wellness Spa",
+        "cid": "3985724003700466112",
+        "placeId": "ChIJV2YmUhFZpjsRwGFQNd0iUDc",
+        "rating": 4.8,
+        "reviews": 88,
+        "category": "Spa",
+        "domain": null,
+        "distanceKm": 3.3,
+        "cellsInTop3": 16,
+        "keywords": [
+          "massage spa",
+          "spa"
+        ]
+      },
+      {
+        "name": "Reva Wellness Spa In Calicut",
+        "cid": "14602107573105588151",
+        "placeId": "ChIJAbB2RgNfpjsRt_f_8ngbpco",
+        "rating": 4,
+        "reviews": 42,
+        "category": "Massage spa",
+        "domain": "revawellnessspakozhikode.co.in",
+        "distanceKm": 2.8,
+        "cellsInTop3": 17,
+        "keywords": [
+          "massage spa",
+          "spa"
+        ]
+      }
+    ],
+    "website": {
+      "url": "http://www.lavishspacalicut.in/",
+      "finalUrl": "https://www.lavishspacalicut.in/",
+      "reachable": true,
+      "https": true,
+      "status": 200,
+      "loadMs": 306,
+      "title": "Lavish Wellness Spa & Salon",
+      "description": "Lavish Wellness Spa & Salon in Calicut — a cosy, countryside-inspired haven for massages, aromatherapy and hair spa treatments.",
+      "h1": "Escape into blissful Serenity",
+      "mobileViewport": true,
+      "localSchema": false,
+      "phoneOnPage": true,
+      "mobileSpeed": null,
+      "error": null
+    },
+    "grid": {
+      "spacingKm": 1.5,
+      "size": 3,
+      "zoom": 13
+    }
+  },
+  "text": {
+    "headline": "Good reviews and a website, but Maps visibility is low",
+    "findings": [
+      "You have 58 Google reviews and a 4.6 rating, which helps people trust your spa.",
+      "When people near Nadakkave search \"massage spa\" on Google Maps, you show 9th, so many nearby customers may not see you first.",
+      "The places shown first have 42, 229, and 596 reviews, so your review count is not the strongest in this area.",
+      "Your website opens securely and works on phones, which is good for people who want to check you quickly before visiting."
+    ],
+    "nextSteps": [
+      "Ask happy customers to leave more Google reviews.",
+      "Share your Google Maps link with recent visitors.",
+      "Check your photos and add more if they look outdated."
+    ],
+    "voiceScript": "നിങ്ങളുടെ Lavish Wellness Spa & Salon-ന് Google-ൽ നാല് പോയിന്റ് ആറ് റേറ്റിംഗും അമ്പത്തിയെട്ട് reviews ഉം ഉണ്ട്; ഇത് വിശ്വാസം കൂട്ടുന്ന നല്ല കാര്യമാണ്. പക്ഷേ Nadakkave ഭാഗത്ത് ആരെങ്കിലും \"massage spa\" എന്ന് search ചെയ്യുമ്പോൾ നിങ്ങൾ ഒൻപതാമത് ആണ്, അതിനാൽ പലർക്കും ആദ്യം കാണാൻ കഴിയാതെ പോകാം. മുകളിലെ ചില places-ന് കൂടുതൽ reviews ഉണ്ട്. നിങ്ങളുടെ website secure ആയി തുറക്കുന്നതും phone-ൽ ശരിയായി കാണുന്നതും നല്ലതാണ്. വിശദാംശങ്ങൾ PDF-ൽ ഉണ്ട്.",
+    "writtenBy": "model"
+  }
+}

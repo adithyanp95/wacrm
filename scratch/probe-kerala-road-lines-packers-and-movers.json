@@ -1,0 +1,558 @@
+{
+  "input": {
+    "mapsLink": "https://maps.app.goo.gl/Kg7t6sD6c3gTnZ1g7",
+    "keywords": [
+      "packers and movers",
+      "moving service"
+    ]
+  },
+  "resolvedMapsUrl": "https://www.google.com/maps/place/Kerala+Road+Lines+Packers+And+Movers/@11.3203958,75.7384367,15z/data=!4m7!3m6!1s0x3ba65f44c660e1cb:0x6211ae238bbe1ff4!8m2!3d11.3203958!4d75.7574911!15sChpwYWNrZXJzIGFuZCBtb3ZlcnMgY2FsaWN1dFocIhpwYWNrZXJzIGFuZCBtb3ZlcnMgY2FsaWN1dJIBDm1vdmluZ19jb21wYW554AEA!16s%2Fg%2F11wbygr7_d?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=7dbb2831-2db4-49ae-bfc8-ca870b36d507",
+  "link": {
+    "name": "Kerala Road Lines Packers And Movers",
+    "lat": 11.3203958,
+    "lng": 75.7574911,
+    "exactPin": true,
+    "cid": "7066620758012600308",
+    "placeId": null
+  },
+  "matchedBy": "cid match",
+  "place": {
+    "id": "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+    "name": "Kerala Road Lines Packers And Movers",
+    "category": "Moving service",
+    "types": [
+      "moving_company",
+      "manufacturer",
+      "transportation_service",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "address": "Ground floor 3/1837 B T T S Building Andy Road Elathur, Thalakulathur, Kozhikode, Keralam 673303",
+    "area": "Thalakulathur",
+    "lat": 11.3203958,
+    "lng": 75.7574911,
+    "rating": 4.9,
+    "reviews": 153,
+    "photos": 10,
+    "website": "https://keralaroadlines.com/",
+    "phone": "085928 17878",
+    "hours": [
+      "Monday: 7:00 AM – 9:00 PM",
+      "Tuesday: 7:00 AM – 9:00 PM",
+      "Wednesday: 7:00 AM – 9:00 PM",
+      "Thursday: 7:00 AM – 9:00 PM",
+      "Friday: 7:00 AM – 9:00 PM",
+      "Saturday: 7:00 AM – 9:00 PM",
+      "Sunday: 7:00 AM – 9:00 PM"
+    ],
+    "status": "OPERATIONAL",
+    "description": null,
+    "mapsUri": "https://maps.google.com/?cid=7066620758012600308&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "latestReviews": [
+      {
+        "rating": 5,
+        "when": "3 months ago",
+        "text": "Excellent service and highly recommended!\nI had a very good experience with Kerala Road Lines Packers and Movers. The entire process was smooth and hassle-free, from packing and loading to transportation and delivery. The staff were professional, punctual, and handled everything carefully. The commu"
+      },
+      {
+        "rating": 5,
+        "when": "2 months ago",
+        "text": "Exceptional service. Prompt pick up and hassle free delivery. The packers who came got the packing done in short time properly and loaded everything smoothly. Even though we were not at the delivery site they coordinated well with the appartment care taker.\nDefinitely recommend\nAnd the shifting char"
+      },
+      {
+        "rating": 5,
+        "when": "5 months ago",
+        "text": "Excellent service...compare to other pakers and movers kerala Road Lines Packers and movers are exceptional in all the aspects. Good quality vehicle, container vehicle that to new , good driver. fast delivery no damage to items, vehicle is traceable and driver is giving update each day. Comfortable "
+      },
+      {
+        "rating": 5,
+        "when": "a month ago",
+        "text": "Really happy with the service. The team was friendly , professional and very punctual. Delivered my belongings within the stipulated time safe and sound. This is the third time I have availed their service and everytime it was excellent. Definitely recommend to anyone planning to move. Kudos to the "
+      },
+      {
+        "rating": 5,
+        "when": "a month ago",
+        "text": "Excellent and dedicated services…….\nI recently hired Kerala Road Lines Packers and Movers for shifting my household items from Kozhikode to Koyilandy. The team was extremely punctual, professional, and handled all goods with utmost care. Everything arrived safely without a single scratch. If you are"
+      }
+    ]
+  },
+  "grid": {
+    "spacingKm": 1.5,
+    "size": 3,
+    "radiusM": 1000
+  },
+  "keywords": [
+    {
+      "keyword": "packers and movers",
+      "cells": [
+        {
+          "row": 0,
+          "col": 0,
+          "lat": 11.33387,
+          "lng": 75.743749,
+          "rank": 2,
+          "top": [
+            {
+              "id": "ChIJIyXfRJ9ZpjsRt-3l9dAMgoY",
+              "name": "KPM Packers & Movers"
+            },
+            {
+              "id": "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+              "name": "Kerala Road Lines Packers And Movers"
+            },
+            {
+              "id": "ChIJhys1VDZZpjsRaGKNquK67MQ",
+              "name": "Packmen Packers & Movers"
+            }
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "lat": 11.33387,
+          "lng": 75.757491,
+          "rank": 1,
+          "top": [
+            {
+              "id": "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+              "name": "Kerala Road Lines Packers And Movers"
+            },
+            {
+              "id": "ChIJIyXfRJ9ZpjsRt-3l9dAMgoY",
+              "name": "KPM Packers & Movers"
+            },
+            {
+              "id": "ChIJhys1VDZZpjsRaGKNquK67MQ",
+              "name": "Packmen Packers & Movers"
+            }
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "lat": 11.33387,
+          "lng": 75.771233,
+          "rank": 3,
+          "top": [
+            {
+              "id": "ChIJIyXfRJ9ZpjsRt-3l9dAMgoY",
+              "name": "KPM Packers & Movers"
+            },
+            {
+              "id": "ChIJhys1VDZZpjsRaGKNquK67MQ",
+              "name": "Packmen Packers & Movers"
+            },
+            {
+              "id": "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+              "name": "Kerala Road Lines Packers And Movers"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 0,
+          "lat": 11.320396,
+          "lng": 75.743749,
+          "rank": 2,
+          "top": [
+            {
+              "id": "ChIJIyXfRJ9ZpjsRt-3l9dAMgoY",
+              "name": "KPM Packers & Movers"
+            },
+            {
+              "id": "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+              "name": "Kerala Road Lines Packers And Movers"
+            },
+            {
+              "id": "ChIJhys1VDZZpjsRaGKNquK67MQ",
+              "name": "Packmen Packers & Movers"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "lat": 11.320396,
+          "lng": 75.757491,
+          "rank": 1,
+          "top": [
+            {
+              "id": "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+              "name": "Kerala Road Lines Packers And Movers"
+            },
+            {
+              "id": "ChIJIyXfRJ9ZpjsRt-3l9dAMgoY",
+              "name": "KPM Packers & Movers"
+            },
+            {
+              "id": "ChIJhys1VDZZpjsRaGKNquK67MQ",
+              "name": "Packmen Packers & Movers"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "lat": 11.320396,
+          "lng": 75.771233,
+          "rank": 2,
+          "top": [
+            {
+              "id": "ChIJIyXfRJ9ZpjsRt-3l9dAMgoY",
+              "name": "KPM Packers & Movers"
+            },
+            {
+              "id": "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+              "name": "Kerala Road Lines Packers And Movers"
+            },
+            {
+              "id": "ChIJhys1VDZZpjsRaGKNquK67MQ",
+              "name": "Packmen Packers & Movers"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 0,
+          "lat": 11.306921,
+          "lng": 75.743749,
+          "rank": 3,
+          "top": [
+            {
+              "id": "ChIJIyXfRJ9ZpjsRt-3l9dAMgoY",
+              "name": "KPM Packers & Movers"
+            },
+            {
+              "id": "ChIJhys1VDZZpjsRaGKNquK67MQ",
+              "name": "Packmen Packers & Movers"
+            },
+            {
+              "id": "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+              "name": "Kerala Road Lines Packers And Movers"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "lat": 11.306921,
+          "lng": 75.757491,
+          "rank": 3,
+          "top": [
+            {
+              "id": "ChIJIyXfRJ9ZpjsRt-3l9dAMgoY",
+              "name": "KPM Packers & Movers"
+            },
+            {
+              "id": "ChIJhys1VDZZpjsRaGKNquK67MQ",
+              "name": "Packmen Packers & Movers"
+            },
+            {
+              "id": "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+              "name": "Kerala Road Lines Packers And Movers"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "lat": 11.306921,
+          "lng": 75.771233,
+          "rank": 5,
+          "top": [
+            {
+              "id": "ChIJIyXfRJ9ZpjsRt-3l9dAMgoY",
+              "name": "KPM Packers & Movers"
+            },
+            {
+              "id": "ChIJhys1VDZZpjsRaGKNquK67MQ",
+              "name": "Packmen Packers & Movers"
+            },
+            {
+              "id": "ChIJmyjmpCpZpjsRVe08qet77DA",
+              "name": "KPM Packers And Movers Calicut"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "found": 9,
+        "inTop3": 8,
+        "averageRank": 2.4,
+        "total": 9
+      }
+    },
+    {
+      "keyword": "moving service",
+      "cells": [
+        {
+          "row": 0,
+          "col": 0,
+          "lat": 11.33387,
+          "lng": 75.743749,
+          "rank": 1,
+          "top": [
+            {
+              "id": "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+              "name": "Kerala Road Lines Packers And Movers"
+            },
+            {
+              "id": "ChIJhys1VDZZpjsRaGKNquK67MQ",
+              "name": "Packmen Packers & Movers"
+            },
+            {
+              "id": "ChIJYcy9-FBbpjsRXSvnBxs_-A0",
+              "name": "Easy Load"
+            }
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "lat": 11.33387,
+          "lng": 75.757491,
+          "rank": 1,
+          "top": [
+            {
+              "id": "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+              "name": "Kerala Road Lines Packers And Movers"
+            },
+            {
+              "id": "ChIJhys1VDZZpjsRaGKNquK67MQ",
+              "name": "Packmen Packers & Movers"
+            },
+            {
+              "id": "ChIJYcy9-FBbpjsRXSvnBxs_-A0",
+              "name": "Easy Load"
+            }
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "lat": 11.33387,
+          "lng": 75.771233,
+          "rank": 3,
+          "top": [
+            {
+              "id": "ChIJYcy9-FBbpjsRXSvnBxs_-A0",
+              "name": "Easy Load"
+            },
+            {
+              "id": "ChIJhys1VDZZpjsRaGKNquK67MQ",
+              "name": "Packmen Packers & Movers"
+            },
+            {
+              "id": "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+              "name": "Kerala Road Lines Packers And Movers"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 0,
+          "lat": 11.320396,
+          "lng": 75.743749,
+          "rank": 2,
+          "top": [
+            {
+              "id": "ChIJhys1VDZZpjsRaGKNquK67MQ",
+              "name": "Packmen Packers & Movers"
+            },
+            {
+              "id": "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+              "name": "Kerala Road Lines Packers And Movers"
+            },
+            {
+              "id": "ChIJIyXfRJ9ZpjsRt-3l9dAMgoY",
+              "name": "KPM Packers & Movers"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "lat": 11.320396,
+          "lng": 75.757491,
+          "rank": 1,
+          "top": [
+            {
+              "id": "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+              "name": "Kerala Road Lines Packers And Movers"
+            },
+            {
+              "id": "ChIJhys1VDZZpjsRaGKNquK67MQ",
+              "name": "Packmen Packers & Movers"
+            },
+            {
+              "id": "ChIJIyXfRJ9ZpjsRt-3l9dAMgoY",
+              "name": "KPM Packers & Movers"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "lat": 11.320396,
+          "lng": 75.771233,
+          "rank": 2,
+          "top": [
+            {
+              "id": "ChIJhys1VDZZpjsRaGKNquK67MQ",
+              "name": "Packmen Packers & Movers"
+            },
+            {
+              "id": "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+              "name": "Kerala Road Lines Packers And Movers"
+            },
+            {
+              "id": "ChIJYcy9-FBbpjsRXSvnBxs_-A0",
+              "name": "Easy Load"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 0,
+          "lat": 11.306921,
+          "lng": 75.743749,
+          "rank": 2,
+          "top": [
+            {
+              "id": "ChIJhys1VDZZpjsRaGKNquK67MQ",
+              "name": "Packmen Packers & Movers"
+            },
+            {
+              "id": "ChIJy-FgxkRfpjsR9B--iyOuEWI",
+              "name": "Kerala Road Lines Packers And Movers"
+            },
+            {
+              "id": "ChIJIyXfRJ9ZpjsRt-3l9dAMgoY",
+              "name": "KPM Packers & Movers"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "lat": 11.306921,
+          "lng": 75.757491,
+          "rank": 4,
+          "top": [
+            {
+              "id": "ChIJhys1VDZZpjsRaGKNquK67MQ",
+              "name": "Packmen Packers & Movers"
+            },
+            {
+              "id": "ChIJIyXfRJ9ZpjsRt-3l9dAMgoY",
+              "name": "KPM Packers & Movers"
+            },
+            {
+              "id": "ChIJYcy9-FBbpjsRXSvnBxs_-A0",
+              "name": "Easy Load"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "lat": 11.306921,
+          "lng": 75.771233,
+          "rank": 6,
+          "top": [
+            {
+              "id": "ChIJhys1VDZZpjsRaGKNquK67MQ",
+              "name": "Packmen Packers & Movers"
+            },
+            {
+              "id": "ChIJIyXfRJ9ZpjsRt-3l9dAMgoY",
+              "name": "KPM Packers & Movers"
+            },
+            {
+              "id": "ChIJYcy9-FBbpjsRXSvnBxs_-A0",
+              "name": "Easy Load"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "found": 9,
+        "inTop3": 7,
+        "averageRank": 2.4,
+        "total": 9
+      }
+    }
+  ],
+  "competitors": [
+    {
+      "id": "ChIJIyXfRJ9ZpjsRt-3l9dAMgoY",
+      "name": "KPM Packers & Movers",
+      "category": "Manufacturer",
+      "rating": 4.9,
+      "reviews": 186,
+      "photos": 10,
+      "website": "http://kpmpackers.in/",
+      "mapsUri": "https://maps.google.com/?cid=9692323439672946103&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "distanceKm": 8.3,
+      "keywords": [
+        "packers and movers",
+        "moving service"
+      ]
+    },
+    {
+      "id": "ChIJhys1VDZZpjsRaGKNquK67MQ",
+      "name": "Packmen Packers & Movers",
+      "category": "Transportation service",
+      "rating": 4.9,
+      "reviews": 117,
+      "photos": 10,
+      "website": "http://www.packmenpackers.com/",
+      "mapsUri": "https://maps.google.com/?cid=14189922008624357992&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "distanceKm": 7.1,
+      "keywords": [
+        "packers and movers",
+        "moving service"
+      ]
+    },
+    {
+      "id": "ChIJmyjmpCpZpjsRVe08qet77DA",
+      "name": "KPM Packers And Movers Calicut",
+      "category": "Transportation service",
+      "rating": 5,
+      "reviews": 15,
+      "photos": 10,
+      "website": "https://kpmpackers.in/",
+      "mapsUri": "https://maps.google.com/?cid=3525328860411129173&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "distanceKm": 8.3,
+      "keywords": [
+        "packers and movers"
+      ]
+    },
+    {
+      "id": "ChIJYcy9-FBbpjsRXSvnBxs_-A0",
+      "name": "Easy Load",
+      "category": "Moving service",
+      "rating": 4.7,
+      "reviews": 66,
+      "photos": 6,
+      "website": null,
+      "mapsUri": "https://maps.google.com/?cid=1006623902046563165&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "distanceKm": 12.4,
+      "keywords": [
+        "moving service"
+      ]
+    }
+  ],
+  "cost": {
+    "calls": {
+      "search:pro": 1,
+      "details:atmosphere": 1,
+      "search:ids": 18,
+      "details:enterprise": 4
+    },
+    "estimateUsd": 0.137
+  },
+  "warnings": [],
+  "tookMs": 3958
+}

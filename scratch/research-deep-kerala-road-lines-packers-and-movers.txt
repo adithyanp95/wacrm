@@ -1,0 +1,20 @@
+== What the sales agent reads ("Business on Google") ==
+- Profile: Kerala Road Lines Packers And Movers (Moving service, Thalakulathur); rating 4.9 from 153 reviews; 10+ photos; website yes; opening hours yes.
+- Searching "moving service" on Google Maps at their own shop: they show 3 of 20.
+- Shown first there: Easy Load, 4.7★, 66 reviews, 12.4 km away | Quick movers, 4.8★, 30 reviews, 11.8 km away | Kerala Road Lines Packers And Movers, 4.9★, 153 reviews, 0 km away
+- "moving service" from 9 spots up to 1.5 km around them: in the first 3 at 6, listed at all at 9, average position 3.
+- Most often shown above them: Easy Load, 4.7★, 66 reviews, 12.4 km away (first 3 at 4 spots) | asr alpaha kozhikode, 4.9★, 44 reviews, 9.7 km away (first 3 at 5 spots) | Quick movers, 4.8★, 30 reviews, 11.8 km away (first 3 at 6 spots)
+- Website: opens securely; phone-friendly yes; phone number on home page yes.
+- Strengths: You show 3rd when people right near you search "moving service" on Google Maps. You have more Google reviews (153) than the places shown first. Your rating (4.9) is as good as or better than the places shown first. Your website opens securely and is set up for phones.
+- How to use: mention at most 1–2 of these per message, as an observation or question tied to what the lead wants. Use only these numbers. Never call it an audit or report unless the lead asks.
+
+== Report text (template) ==
+Headline: Kerala Road Lines Packers And Movers shows in the first 3 for "moving service" near you
+- You show 3rd when people right near you search "moving service" on Google Maps.
+- You have more Google reviews (153) than the places shown first.
+- Your rating (4.9) is as good as or better than the places shown first.
+- Your website opens securely and is set up for phones.
+Next steps:
+
+== Malayalam voice script ==
+(none: no OpenAI key or no usable script)

@@ -1,0 +1,17 @@
+== What the sales agent reads ("Business on Google") ==
+- Profile: Lavish Wellness Spa & Salon (Massage spa, Nadakkave); rating 4.6 from 58 reviews; 10+ photos; website yes; opening hours yes.
+- Searching "massage spa" on Google Maps at their own shop: they show 9 of 20.
+- Shown first there: Reva Wellness Spa In Calicut, 4★, 42 reviews, 2.8 km away | Beauty Spot Wellness Spa, 4.5★, 229 reviews, 3.8 km away | Beach Wellness Spa, 4.8★, 88 reviews, 3.3 km away
+- Gaps: When people near you search "massage spa" on Google Maps, you show 9th. The first 3 are Reva Wellness Spa In Calicut, Beauty Spot Wellness Spa, Beach Wellness Spa. You have 58 Google reviews; the places shown first have 42, 229, 88.
+- How to use: mention at most 1–2 of these per message, as an observation or question tied to what the lead wants. Use only these numbers. Never call it an audit or report unless the lead asks.
+
+== Report text (template) ==
+Headline: Lavish Wellness Spa & Salon shows 9th for "massage spa" near you
+- When people near you search "massage spa" on Google Maps, you show 9th. The first 3 are Reva Wellness Spa In Calicut, Beauty Spot Wellness Spa, Beach Wellness Spa.
+- You have 58 Google reviews; the places shown first have 42, 229, 88.
+Next steps:
+1. Work on your Google profile and local reviews to move into the first 3.
+2. Ask every happy customer for a Google review, a few every week.
+
+== Malayalam voice script ==
+(none: no OpenAI key or no usable script)

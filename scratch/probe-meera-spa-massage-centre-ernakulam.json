@@ -1,0 +1,569 @@
+{
+  "input": {
+    "mapsLink": "https://maps.app.goo.gl/hY1JWiktXfaWTK8w6"
+  },
+  "resolvedMapsUrl": "https://www.google.com/maps/place/Meera+Spa+-+Massage+Centre+Ernakulam/@9.991032,76.2071044,12z/data=!4m7!3m6!1s0x3b080d9980180987:0x7edabfc28b8d6437!8m2!3d10.0126028!4d76.303194!15sChRtYXNzYWdlIHNwYSBpbiBrb2NoaVoWIhRtYXNzYWdlIHNwYSBpbiBrb2NoaZIBC21hc3NhZ2Vfc3Bh4AEA!16s%2Fg%2F11h7fzmvvj?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=1569f0c9-7e0c-4815-8d05-f1a125d1d14a",
+  "link": {
+    "name": "Meera Spa - Massage Centre Ernakulam",
+    "lat": 10.0126028,
+    "lng": 76.303194,
+    "exactPin": true,
+    "cid": "9140829235987702839",
+    "placeId": null
+  },
+  "matchedBy": "cid match",
+  "place": {
+    "id": "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+    "name": "Meera Spa - Massage Centre Ernakulam",
+    "category": "Massage spa",
+    "types": [
+      "massage_spa",
+      "massage",
+      "spa",
+      "health",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "address": "3rd floor, Vebal House, kalabhavan road, Edappally, Ernakulam, Kochi, Keralam 682025",
+    "area": "Edappally",
+    "lat": 10.0126028,
+    "lng": 76.30319399999999,
+    "rating": 4.6,
+    "reviews": 372,
+    "photos": 10,
+    "website": "https://meeraspa.in/",
+    "phone": "094009 12624",
+    "hours": [
+      "Monday: 7:30 AM – 8:30 PM",
+      "Tuesday: 7:30 AM – 8:30 PM",
+      "Wednesday: 7:30 AM – 8:30 PM",
+      "Thursday: 7:30 AM – 8:30 PM",
+      "Friday: 7:30 AM – 8:30 PM",
+      "Saturday: 7:30 AM – 8:30 PM",
+      "Sunday: 7:30 AM – 8:30 PM"
+    ],
+    "status": "OPERATIONAL",
+    "description": null,
+    "mapsUri": "https://maps.google.com/?cid=9140829235987702839&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "latestReviews": [
+      {
+        "rating": 1,
+        "when": "a year ago",
+        "text": "One of the worst.  The place itself is run down. Overpromise and under delivery. Overpriced and an hour massage only lasted for 30 minutes. Looks like they are only interested in the money. Very disappointing.  Please don't waste your time and money visiting this place. Most good reviews here seem f"
+      },
+      {
+        "rating": 5,
+        "when": "2 years ago",
+        "text": "I recently visited and had an exceptional experience. From the moment I arrived, the serene ambiance and welcoming staff set the tone for a truly relaxing visit. The massage was expertly tailored to my needs, melting away stress and tension. The facilities were pristine, and the complimentary amenit"
+      },
+      {
+        "rating": 5,
+        "when": "3 years ago",
+        "text": "\"Meera Spa is a true oasis of relaxation! The service provided is exceptional, and the spa\nmassage is heavenly. The spa takes hygiene seriously, ensuring a clean and safe environment.\nThe therapists are friendly and engage in delightful conversation. The steam bath is a must-try!\""
+      },
+      {
+        "rating": 5,
+        "when": "2 years ago",
+        "text": "Meera Massage Spa is a must-visit in Kochi! The service is outstanding and the massages are heavenly. The staff pays attention to every detail to ensure your comfort. Can't wait to go back!\""
+      },
+      {
+        "rating": 5,
+        "when": "2 years ago",
+        "text": "Had an amazing experience at Meera Massage Spa! The service was exceptional, and the massage was so relaxing. The staff went above and beyond to ensure I had a wonderful experience. Can't wait to return for another session"
+      }
+    ]
+  },
+  "grid": {
+    "spacingKm": 1.5,
+    "size": 3,
+    "radiusM": 1000
+  },
+  "keywords": [
+    {
+      "keyword": "massage spa",
+      "cells": [
+        {
+          "row": 0,
+          "col": 0,
+          "lat": 10.026077,
+          "lng": 76.289511,
+          "rank": 1,
+          "top": [
+            {
+              "id": "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+              "name": "Meera Spa - Massage Centre Ernakulam"
+            },
+            {
+              "id": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+              "name": "Bali Day Spa"
+            },
+            {
+              "id": "ChIJo8Kz8AwNCDsRUs1nz0fKY20",
+              "name": "Omeya Wellness Spa"
+            }
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "lat": 10.026077,
+          "lng": 76.303194,
+          "rank": 1,
+          "top": [
+            {
+              "id": "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+              "name": "Meera Spa - Massage Centre Ernakulam"
+            },
+            {
+              "id": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+              "name": "Bali Day Spa"
+            },
+            {
+              "id": "ChIJ7ayV6o0NCDsRern-5JbaqUQ",
+              "name": "Protone Day Spa, Edapally"
+            }
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "lat": 10.026077,
+          "lng": 76.316877,
+          "rank": 1,
+          "top": [
+            {
+              "id": "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+              "name": "Meera Spa - Massage Centre Ernakulam"
+            },
+            {
+              "id": "ChIJZ4tFwFYNCDsRbWC5NpLGjus",
+              "name": "Rabbit Spa, Edappally, Kochi"
+            },
+            {
+              "id": "ChIJ7ayV6o0NCDsRern-5JbaqUQ",
+              "name": "Protone Day Spa, Edapally"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 0,
+          "lat": 10.012603,
+          "lng": 76.289511,
+          "rank": 1,
+          "top": [
+            {
+              "id": "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+              "name": "Meera Spa - Massage Centre Ernakulam"
+            },
+            {
+              "id": "ChIJ51iBN38NCDsRLbvpAhypPhY",
+              "name": "Iris Wellness Spa and Massage Center in Kochi"
+            },
+            {
+              "id": "ChIJsdb07VENCDsR6pj65-KMHNI",
+              "name": "Rangeela Spa & Massage Center in Palarivattom"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "lat": 10.012603,
+          "lng": 76.303194,
+          "rank": 1,
+          "top": [
+            {
+              "id": "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+              "name": "Meera Spa - Massage Centre Ernakulam"
+            },
+            {
+              "id": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+              "name": "Bali Day Spa"
+            },
+            {
+              "id": "ChIJo8Kz8AwNCDsRUs1nz0fKY20",
+              "name": "Omeya Wellness Spa"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "lat": 10.012603,
+          "lng": 76.316877,
+          "rank": 1,
+          "top": [
+            {
+              "id": "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+              "name": "Meera Spa - Massage Centre Ernakulam"
+            },
+            {
+              "id": "ChIJVwAD5sUprmgRIesavYCTe_8",
+              "name": "Zenberry spa"
+            },
+            {
+              "id": "ChIJc4ULlKMNCDsRe6bx2GkKAOQ",
+              "name": "Soul & Senses Wellness spa and salon"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 0,
+          "lat": 9.999128,
+          "lng": 76.289511,
+          "rank": 1,
+          "top": [
+            {
+              "id": "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+              "name": "Meera Spa - Massage Centre Ernakulam"
+            },
+            {
+              "id": "ChIJu_Wb0lENCDsRUE5xpk5X7hM",
+              "name": "Lotus Wellness Spa - Kaloor"
+            },
+            {
+              "id": "ChIJ51iBN38NCDsRLbvpAhypPhY",
+              "name": "Iris Wellness Spa and Massage Center in Kochi"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "lat": 9.999128,
+          "lng": 76.303194,
+          "rank": 1,
+          "top": [
+            {
+              "id": "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+              "name": "Meera Spa - Massage Centre Ernakulam"
+            },
+            {
+              "id": "ChIJ51iBN38NCDsRLbvpAhypPhY",
+              "name": "Iris Wellness Spa and Massage Center in Kochi"
+            },
+            {
+              "id": "ChIJjf0xirUNCDsRdjb3XpFGWbs",
+              "name": "Jameela Spa"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "lat": 9.999128,
+          "lng": 76.316877,
+          "rank": 4,
+          "top": [
+            {
+              "id": "ChIJsdb07VENCDsR6pj65-KMHNI",
+              "name": "Rangeela Spa & Massage Center in Palarivattom"
+            },
+            {
+              "id": "ChIJjf0xirUNCDsRdjb3XpFGWbs",
+              "name": "Jameela Spa"
+            },
+            {
+              "id": "ChIJKXuVg7ANCDsRsbGjdoUiM6A",
+              "name": "Bliss Cubicle Wellness Spa"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "found": 9,
+        "inTop3": 8,
+        "averageRank": 1.3,
+        "total": 9
+      }
+    },
+    {
+      "keyword": "massage spa in Edappally",
+      "cells": [
+        {
+          "row": 0,
+          "col": 0,
+          "lat": 10.026077,
+          "lng": 76.289511,
+          "rank": 3,
+          "top": [
+            {
+              "id": "ChIJZ4tFwFYNCDsRbWC5NpLGjus",
+              "name": "Rabbit Spa, Edappally, Kochi"
+            },
+            {
+              "id": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+              "name": "Bali Day Spa"
+            },
+            {
+              "id": "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+              "name": "Meera Spa - Massage Centre Ernakulam"
+            }
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "lat": 10.026077,
+          "lng": 76.303194,
+          "rank": 4,
+          "top": [
+            {
+              "id": "ChIJZ4tFwFYNCDsRbWC5NpLGjus",
+              "name": "Rabbit Spa, Edappally, Kochi"
+            },
+            {
+              "id": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+              "name": "Bali Day Spa"
+            },
+            {
+              "id": "ChIJo8Kz8AwNCDsRUs1nz0fKY20",
+              "name": "Omeya Wellness Spa"
+            }
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "lat": 10.026077,
+          "lng": 76.316877,
+          "rank": 4,
+          "top": [
+            {
+              "id": "ChIJZ4tFwFYNCDsRbWC5NpLGjus",
+              "name": "Rabbit Spa, Edappally, Kochi"
+            },
+            {
+              "id": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+              "name": "Bali Day Spa"
+            },
+            {
+              "id": "ChIJc4ULlKMNCDsRe6bx2GkKAOQ",
+              "name": "Soul & Senses Wellness spa and salon"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 0,
+          "lat": 10.012603,
+          "lng": 76.289511,
+          "rank": 3,
+          "top": [
+            {
+              "id": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+              "name": "Bali Day Spa"
+            },
+            {
+              "id": "ChIJZ4tFwFYNCDsRbWC5NpLGjus",
+              "name": "Rabbit Spa, Edappally, Kochi"
+            },
+            {
+              "id": "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+              "name": "Meera Spa - Massage Centre Ernakulam"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "lat": 10.012603,
+          "lng": 76.303194,
+          "rank": 5,
+          "top": [
+            {
+              "id": "ChIJZ4tFwFYNCDsRbWC5NpLGjus",
+              "name": "Rabbit Spa, Edappally, Kochi"
+            },
+            {
+              "id": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+              "name": "Bali Day Spa"
+            },
+            {
+              "id": "ChIJo8Kz8AwNCDsRUs1nz0fKY20",
+              "name": "Omeya Wellness Spa"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "lat": 10.012603,
+          "lng": 76.316877,
+          "rank": 4,
+          "top": [
+            {
+              "id": "ChIJZ4tFwFYNCDsRbWC5NpLGjus",
+              "name": "Rabbit Spa, Edappally, Kochi"
+            },
+            {
+              "id": "ChIJc4ULlKMNCDsRe6bx2GkKAOQ",
+              "name": "Soul & Senses Wellness spa and salon"
+            },
+            {
+              "id": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+              "name": "Bali Day Spa"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 0,
+          "lat": 9.999128,
+          "lng": 76.289511,
+          "rank": 3,
+          "top": [
+            {
+              "id": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+              "name": "Bali Day Spa"
+            },
+            {
+              "id": "ChIJc4ULlKMNCDsRe6bx2GkKAOQ",
+              "name": "Soul & Senses Wellness spa and salon"
+            },
+            {
+              "id": "ChIJhwkYgJkNCDsRN2SNi8K_2n4",
+              "name": "Meera Spa - Massage Centre Ernakulam"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "lat": 9.999128,
+          "lng": 76.303194,
+          "rank": 4,
+          "top": [
+            {
+              "id": "ChIJc4ULlKMNCDsRe6bx2GkKAOQ",
+              "name": "Soul & Senses Wellness spa and salon"
+            },
+            {
+              "id": "ChIJZ4tFwFYNCDsRbWC5NpLGjus",
+              "name": "Rabbit Spa, Edappally, Kochi"
+            },
+            {
+              "id": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+              "name": "Bali Day Spa"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "lat": 9.999128,
+          "lng": 76.316877,
+          "rank": 4,
+          "top": [
+            {
+              "id": "ChIJc4ULlKMNCDsRe6bx2GkKAOQ",
+              "name": "Soul & Senses Wellness spa and salon"
+            },
+            {
+              "id": "ChIJZ4tFwFYNCDsRbWC5NpLGjus",
+              "name": "Rabbit Spa, Edappally, Kochi"
+            },
+            {
+              "id": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+              "name": "Bali Day Spa"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "found": 9,
+        "inTop3": 3,
+        "averageRank": 3.8,
+        "total": 9
+      }
+    }
+  ],
+  "competitors": [
+    {
+      "id": "ChIJV2uf3J8NCDsRAbCnZIkwxQk",
+      "name": "Bali Day Spa",
+      "category": "Spa",
+      "rating": 4.7,
+      "reviews": 437,
+      "photos": 10,
+      "website": "https://thebalispa.in/",
+      "mapsUri": "https://maps.google.com/?cid=704022283410714625&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "distanceKm": 0.9,
+      "keywords": [
+        "massage spa",
+        "massage spa in Edappally"
+      ]
+    },
+    {
+      "id": "ChIJ51iBN38NCDsRLbvpAhypPhY",
+      "name": "Iris Wellness Spa and Massage Center in Kochi",
+      "category": "Massage spa",
+      "rating": 4.6,
+      "reviews": 107,
+      "photos": 10,
+      "website": "https://iriswellnessspa.in/",
+      "mapsUri": "https://maps.google.com/?cid=1602904455163525933&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "distanceKm": 1.2,
+      "keywords": [
+        "massage spa"
+      ]
+    },
+    {
+      "id": "ChIJsdb07VENCDsR6pj65-KMHNI",
+      "name": "Rangeela Spa & Massage Center in Palarivattom",
+      "category": "Massage spa",
+      "rating": 4.6,
+      "reviews": 133,
+      "photos": 10,
+      "website": "https://rangeelaspa.in/",
+      "mapsUri": "https://maps.google.com/?cid=15140130953495222506&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "distanceKm": 1.7,
+      "keywords": [
+        "massage spa"
+      ]
+    },
+    {
+      "id": "ChIJZ4tFwFYNCDsRbWC5NpLGjus",
+      "name": "Rabbit Spa, Edappally, Kochi",
+      "category": "Massage spa",
+      "rating": 5,
+      "reviews": 20,
+      "photos": 10,
+      "website": "https://rabbitspa.in/",
+      "mapsUri": "https://maps.google.com/?cid=16973722376891621485&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "distanceKm": 2,
+      "keywords": [
+        "massage spa in Edappally"
+      ]
+    },
+    {
+      "id": "ChIJc4ULlKMNCDsRe6bx2GkKAOQ",
+      "name": "Soul & Senses Wellness spa and salon",
+      "category": "Spa",
+      "rating": 4.8,
+      "reviews": 238,
+      "photos": 10,
+      "website": "https://soulsenses.in/",
+      "mapsUri": "https://maps.google.com/?cid=16429142890375128699&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "distanceKm": 1.5,
+      "keywords": [
+        "massage spa in Edappally"
+      ]
+    }
+  ],
+  "cost": {
+    "calls": {
+      "search:pro": 1,
+      "details:atmosphere": 1,
+      "search:ids": 18,
+      "details:enterprise": 5,
+      "details:pro": 6
+    },
+    "estimateUsd": 0.259
+  },
+  "warnings": [],
+  "tookMs": 5667
+}

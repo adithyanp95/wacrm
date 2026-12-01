@@ -1,0 +1,553 @@
+{
+  "input": {
+    "mapsLink": "https://www.google.com/maps/place/beauty+spot+wellness+spa/data=!4m2!3m1!1s0x3ba65940b486c627:0x2ac9b3a283a28f86?sa=X&ved=1t:242&ictx=111"
+  },
+  "resolvedMapsUrl": "https://www.google.com/maps/place/beauty+spot+wellness+spa/data=!4m2!3m1!1s0x3ba65940b486c627:0x2ac9b3a283a28f86?sa=X&ved=1t:242&ictx=111",
+  "link": {
+    "name": "beauty spot wellness spa",
+    "lat": null,
+    "lng": null,
+    "exactPin": false,
+    "cid": "3083192930486357894",
+    "placeId": null
+  },
+  "matchedBy": "cid match",
+  "place": {
+    "id": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+    "name": "Beauty Spot Wellness Spa",
+    "category": "Spa",
+    "types": [
+      "spa",
+      "point_of_interest",
+      "establishment"
+    ],
+    "address": "2nd Floor, Malika Building, Used Bike Showroom, above Cee Pee Suzuki, Mankave, Kozhikode, Keralam 673007",
+    "area": "Mankave",
+    "lat": 11.242535799999999,
+    "lng": 75.80158,
+    "rating": 4.5,
+    "reviews": 229,
+    "photos": 10,
+    "website": "https://beautyspotwellnesscalicut.in/",
+    "phone": "074128 59859",
+    "hours": [
+      "Monday: 8:00 AM – 11:00 PM",
+      "Tuesday: 8:00 AM – 11:00 PM",
+      "Wednesday: 8:00 AM – 11:00 PM",
+      "Thursday: 8:00 AM – 11:00 PM",
+      "Friday: 8:00 AM – 11:00 PM",
+      "Saturday: 8:00 AM – 11:00 PM",
+      "Sunday: 8:00 AM – 11:00 PM"
+    ],
+    "status": "OPERATIONAL",
+    "description": null,
+    "mapsUri": "https://maps.google.com/?cid=3083192930486357894&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "latestReviews": [
+      {
+        "rating": 1,
+        "when": "4 months ago",
+        "text": "The massage itself was extremely disappointing. It was neither relaxing nor pleasurable, and the therapist did not seem dedicated to providing a proper massage. The session felt rushed, and it ended well before the duration I had paid for. Overall, the quality of the massage was far below what I exp"
+      },
+      {
+        "rating": 1,
+        "when": "8 months ago",
+        "text": "​This was easily one of the rudest spa experiences I have ever had. From the moment I arrived, the attitude of the staff was incredibly unprofessional and unwelcoming. Instead of a relaxing environment, I was met with hostility and a complete lack of basic hospitality.\n​I’ve visited many spas, but t"
+      },
+      {
+        "rating": 5,
+        "when": "3 months ago",
+        "text": "Had a nice experience, Took therapist vaishnavi she is really good ,ambiance was really good"
+      },
+      {
+        "rating": 1,
+        "when": "3 months ago",
+        "text": "I had service frm here ,very bad service , malavika malu is the therapist, she is very bad she is arasing me , very bad experience , its not worth for moneyyy .😡😡😡"
+      },
+      {
+        "rating": 5,
+        "when": "4 months ago",
+        "text": "Had an amazing massage,therapist Vaishnavi was really good ,Beautiful ambiance"
+      }
+    ]
+  },
+  "grid": {
+    "spacingKm": 1.5,
+    "size": 3,
+    "radiusM": 1000
+  },
+  "keywords": [
+    {
+      "keyword": "spa",
+      "cells": [
+        {
+          "row": 0,
+          "col": 0,
+          "lat": 11.25601,
+          "lng": 75.787842,
+          "rank": 8,
+          "top": [
+            {
+              "id": "ChIJnwUOnMpZpjsRcqH_IcpPFo0",
+              "name": "New Heaven Wellness Spa"
+            },
+            {
+              "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+              "name": "Elena Wellness Spa"
+            },
+            {
+              "id": "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo",
+              "name": "Orange Wellness Spa & Salon Calicut"
+            }
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "lat": 11.25601,
+          "lng": 75.80158,
+          "rank": 8,
+          "top": [
+            {
+              "id": "ChIJnwUOnMpZpjsRcqH_IcpPFo0",
+              "name": "New Heaven Wellness Spa"
+            },
+            {
+              "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+              "name": "Elena Wellness Spa"
+            },
+            {
+              "id": "ChIJV2YmUhFZpjsRwGFQNd0iUDc",
+              "name": "Beach Wellness Spa"
+            }
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "lat": 11.25601,
+          "lng": 75.815318,
+          "rank": 6,
+          "top": [
+            {
+              "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+              "name": "Elena Wellness Spa"
+            },
+            {
+              "id": "ChIJV2YmUhFZpjsRwGFQNd0iUDc",
+              "name": "Beach Wellness Spa"
+            },
+            {
+              "id": "ChIJqbHbV5ZbpjsRi3i7wdCbzq8",
+              "name": "SATWIK SPA"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 0,
+          "lat": 11.242536,
+          "lng": 75.787842,
+          "rank": 5,
+          "top": [
+            {
+              "id": "ChIJnwUOnMpZpjsRcqH_IcpPFo0",
+              "name": "New Heaven Wellness Spa"
+            },
+            {
+              "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+              "name": "Elena Wellness Spa"
+            },
+            {
+              "id": "ChIJb0MLb9lZpjsRGEedXxdYf3M",
+              "name": "Royal Lotus Luxury Spa"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "lat": 11.242536,
+          "lng": 75.80158,
+          "rank": 1,
+          "top": [
+            {
+              "id": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+              "name": "Beauty Spot Wellness Spa"
+            },
+            {
+              "id": "ChIJRaRO4ARZpjsRa5TzOiU0vjc",
+              "name": "Glow Shore Wellness Spa"
+            },
+            {
+              "id": "ChIJV2YmUhFZpjsRwGFQNd0iUDc",
+              "name": "Beach Wellness Spa"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "lat": 11.242536,
+          "lng": 75.815318,
+          "rank": 1,
+          "top": [
+            {
+              "id": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+              "name": "Beauty Spot Wellness Spa"
+            },
+            {
+              "id": "ChIJV2YmUhFZpjsRwGFQNd0iUDc",
+              "name": "Beach Wellness Spa"
+            },
+            {
+              "id": "ChIJHxGgR2ZZpjsRhaGdwcpj3Zo",
+              "name": "Orange Wellness Spa & Salon Calicut"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 0,
+          "lat": 11.229061,
+          "lng": 75.787842,
+          "rank": 4,
+          "top": [
+            {
+              "id": "ChIJnwUOnMpZpjsRcqH_IcpPFo0",
+              "name": "New Heaven Wellness Spa"
+            },
+            {
+              "id": "ChIJRaRO4ARZpjsRa5TzOiU0vjc",
+              "name": "Glow Shore Wellness Spa"
+            },
+            {
+              "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+              "name": "Elena Wellness Spa"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "lat": 11.229061,
+          "lng": 75.80158,
+          "rank": 2,
+          "top": [
+            {
+              "id": "ChIJRaRO4ARZpjsRa5TzOiU0vjc",
+              "name": "Glow Shore Wellness Spa"
+            },
+            {
+              "id": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+              "name": "Beauty Spot Wellness Spa"
+            },
+            {
+              "id": "ChIJnwUOnMpZpjsRcqH_IcpPFo0",
+              "name": "New Heaven Wellness Spa"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "lat": 11.229061,
+          "lng": 75.815318,
+          "rank": 2,
+          "top": [
+            {
+              "id": "ChIJRaRO4ARZpjsRa5TzOiU0vjc",
+              "name": "Glow Shore Wellness Spa"
+            },
+            {
+              "id": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+              "name": "Beauty Spot Wellness Spa"
+            },
+            {
+              "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+              "name": "Elena Wellness Spa"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "found": 9,
+        "inTop3": 4,
+        "averageRank": 4.1,
+        "total": 9
+      }
+    },
+    {
+      "keyword": "spa in Mankave",
+      "cells": [
+        {
+          "row": 0,
+          "col": 0,
+          "lat": 11.25601,
+          "lng": 75.787842,
+          "rank": 1,
+          "top": [
+            {
+              "id": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+              "name": "Beauty Spot Wellness Spa"
+            },
+            {
+              "id": "ChIJRaRO4ARZpjsRa5TzOiU0vjc",
+              "name": "Glow Shore Wellness Spa"
+            },
+            {
+              "id": "ChIJmcyoWa5ZpjsR-bvZWElHIKk",
+              "name": "Earth Veda Spa & Salon"
+            }
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "lat": 11.25601,
+          "lng": 75.80158,
+          "rank": 1,
+          "top": [
+            {
+              "id": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+              "name": "Beauty Spot Wellness Spa"
+            },
+            {
+              "id": "ChIJRaRO4ARZpjsRa5TzOiU0vjc",
+              "name": "Glow Shore Wellness Spa"
+            },
+            {
+              "id": "ChIJmcyoWa5ZpjsR-bvZWElHIKk",
+              "name": "Earth Veda Spa & Salon"
+            }
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "lat": 11.25601,
+          "lng": 75.815318,
+          "rank": 1,
+          "top": [
+            {
+              "id": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+              "name": "Beauty Spot Wellness Spa"
+            },
+            {
+              "id": "ChIJmcyoWa5ZpjsR-bvZWElHIKk",
+              "name": "Earth Veda Spa & Salon"
+            },
+            {
+              "id": "ChIJRaRO4ARZpjsRa5TzOiU0vjc",
+              "name": "Glow Shore Wellness Spa"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 0,
+          "lat": 11.242536,
+          "lng": 75.787842,
+          "rank": 1,
+          "top": [
+            {
+              "id": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+              "name": "Beauty Spot Wellness Spa"
+            },
+            {
+              "id": "ChIJRaRO4ARZpjsRa5TzOiU0vjc",
+              "name": "Glow Shore Wellness Spa"
+            },
+            {
+              "id": "ChIJmcyoWa5ZpjsR-bvZWElHIKk",
+              "name": "Earth Veda Spa & Salon"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "lat": 11.242536,
+          "lng": 75.80158,
+          "rank": 1,
+          "top": [
+            {
+              "id": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+              "name": "Beauty Spot Wellness Spa"
+            },
+            {
+              "id": "ChIJRaRO4ARZpjsRa5TzOiU0vjc",
+              "name": "Glow Shore Wellness Spa"
+            },
+            {
+              "id": "ChIJmcyoWa5ZpjsR-bvZWElHIKk",
+              "name": "Earth Veda Spa & Salon"
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "lat": 11.242536,
+          "lng": 75.815318,
+          "rank": 1,
+          "top": [
+            {
+              "id": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+              "name": "Beauty Spot Wellness Spa"
+            },
+            {
+              "id": "ChIJRaRO4ARZpjsRa5TzOiU0vjc",
+              "name": "Glow Shore Wellness Spa"
+            },
+            {
+              "id": "ChIJmcyoWa5ZpjsR-bvZWElHIKk",
+              "name": "Earth Veda Spa & Salon"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 0,
+          "lat": 11.229061,
+          "lng": 75.787842,
+          "rank": 1,
+          "top": [
+            {
+              "id": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+              "name": "Beauty Spot Wellness Spa"
+            },
+            {
+              "id": "ChIJRaRO4ARZpjsRa5TzOiU0vjc",
+              "name": "Glow Shore Wellness Spa"
+            },
+            {
+              "id": "ChIJmcyoWa5ZpjsR-bvZWElHIKk",
+              "name": "Earth Veda Spa & Salon"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "lat": 11.229061,
+          "lng": 75.80158,
+          "rank": 1,
+          "top": [
+            {
+              "id": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+              "name": "Beauty Spot Wellness Spa"
+            },
+            {
+              "id": "ChIJRaRO4ARZpjsRa5TzOiU0vjc",
+              "name": "Glow Shore Wellness Spa"
+            },
+            {
+              "id": "ChIJmcyoWa5ZpjsR-bvZWElHIKk",
+              "name": "Earth Veda Spa & Salon"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "lat": 11.229061,
+          "lng": 75.815318,
+          "rank": 1,
+          "top": [
+            {
+              "id": "ChIJJ8aGtEBZpjsRho-ig6KzySo",
+              "name": "Beauty Spot Wellness Spa"
+            },
+            {
+              "id": "ChIJRaRO4ARZpjsRa5TzOiU0vjc",
+              "name": "Glow Shore Wellness Spa"
+            },
+            {
+              "id": "ChIJmcyoWa5ZpjsR-bvZWElHIKk",
+              "name": "Earth Veda Spa & Salon"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "found": 9,
+        "inTop3": 9,
+        "averageRank": 1,
+        "total": 9
+      }
+    }
+  ],
+  "competitors": [
+    {
+      "id": "ChIJnwUOnMpZpjsRcqH_IcpPFo0",
+      "name": "New Heaven Wellness Spa",
+      "category": "Spa",
+      "rating": 5,
+      "reviews": 4,
+      "photos": 3,
+      "website": null,
+      "mapsUri": "https://maps.google.com/?cid=10166400938407862642&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "distanceKm": 2.1,
+      "keywords": [
+        "spa"
+      ]
+    },
+    {
+      "id": "ChIJbWbPBNBfpjsRhsGiZ5m1Nu0",
+      "name": "Elena Wellness Spa",
+      "category": "Massage spa",
+      "rating": 4.8,
+      "reviews": 19,
+      "photos": 10,
+      "website": "https://elenawellnessspa.com/",
+      "mapsUri": "https://maps.google.com/?cid=17093049106204639622&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "distanceKm": 4.2,
+      "keywords": [
+        "spa"
+      ]
+    },
+    {
+      "id": "ChIJRaRO4ARZpjsRa5TzOiU0vjc",
+      "name": "Glow Shore Wellness Spa",
+      "category": "Spa",
+      "rating": 4.7,
+      "reviews": 56,
+      "photos": 10,
+      "website": "https://www.glowshorewellness.in/",
+      "mapsUri": "https://maps.google.com/?cid=4016705252168537195&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "distanceKm": 0.6,
+      "keywords": [
+        "spa",
+        "spa in Mankave"
+      ]
+    },
+    {
+      "id": "ChIJmcyoWa5ZpjsR-bvZWElHIKk",
+      "name": "Earth Veda Spa & Salon",
+      "category": "Spa",
+      "rating": 4.2,
+      "reviews": 80,
+      "photos": 7,
+      "website": "http://www.earthvedaspa.com/",
+      "mapsUri": "https://maps.google.com/?cid=12186818972013411321&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "distanceKm": 0.9,
+      "keywords": [
+        "spa in Mankave"
+      ]
+    }
+  ],
+  "cost": {
+    "calls": {
+      "search:pro": 1,
+      "details:atmosphere": 1,
+      "search:ids": 18,
+      "details:enterprise": 4,
+      "details:pro": 4
+    },
+    "estimateUsd": 0.205
+  },
+  "warnings": [
+    "The link has no location; the search was not limited to an area."
+  ],
+  "tookMs": 2939
+}
