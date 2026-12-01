@@ -260,7 +260,7 @@ const realSleep = (ms: number) => new Promise<void>((r) => setTimeout(r, ms))
  * AI switches, takeover/pause, the limit, and (with `inReplyTo`) that
  * the customer hasn't written again since the agent read the thread.
  */
-async function checkAgentMaySend(
+export async function checkAgentMaySend(
   db: SupabaseClient,
   accountId: string,
   conversationId: string,
@@ -282,7 +282,7 @@ async function checkAgentMaySend(
 
 /** Atomic cap check + increment (same RPC the built-in bot uses), so
  *  concurrent replies can never overshoot the limit. */
-async function claimReplySlot(
+export async function claimReplySlot(
   db: SupabaseClient,
   conversationId: string,
   config: AiConfig,

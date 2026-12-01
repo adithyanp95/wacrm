@@ -142,6 +142,17 @@ const LOOKS: Record<string, Look> = {
       `<path d="M23 48 Q23 20 50 20 Q77 20 77 48" stroke="#1f2937" stroke-width="3.2" fill="none"/><rect x="17" y="46" width="9" height="14" rx="4" fill="#1f2937"/>` +
       `<path d="M22 60 Q26 70 40 68" stroke="#1f2937" stroke-width="2.2" fill="none"/><circle cx="41" cy="68" r="2.6" fill="#1f2937"/>`,
   },
+  seo_researcher: {
+    skin: '#d9a37a',
+    shirt: '#0b6e4f',
+    hair: '#2b1d14',
+    hairShape: 'side',
+    // Round glasses and a magnifying glass held up beside the face.
+    extra:
+      `<g fill="none" stroke="#1f2937" stroke-width="2"><circle cx="40" cy="53" r="7"/><circle cx="60" cy="53" r="7"/><path d="M47 53 H53"/></g>` +
+      `<circle cx="80" cy="72" r="9" fill="#e0f2fe" stroke="#475569" stroke-width="3"/>` +
+      `<path d="M74 79 L66 90" stroke="#475569" stroke-width="4" stroke-linecap="round"/>`,
+  },
   watchman: {
     skin: '#bf8a5a',
     shirt: '#334155',

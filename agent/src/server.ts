@@ -1,6 +1,7 @@
 import { randomBytes } from 'node:crypto';
 import { createServer, type IncomingMessage, type Server } from 'node:http';
 import type { DashboardAuth } from './dashboard/auth.js';
+import type { FormTokens } from './dashboard/csrf.js';
 import { verifySignature } from './signature.js';
 
 const MAX_BODY_BYTES = 64 * 1024;
@@ -15,8 +16,20 @@ export interface ServerDeps {
   /** The password-protected /dashboard page; absent = page off (404). */
   dashboard?: {
     auth: DashboardAuth;
-    /** Full HTML; `nonce` must be put on its <style> and <script>. */
-    render: (nonce: string) => Promise<string>;
+    /** Full HTML; `nonce` must be put on its <style> and <script>.
+     *  `notice` is the result code of the last form post (or null). */
+    render: (nonce: string, notice: string | null) => Promise<string>;
+    /** Signed tokens every dashboard form must send back. */
+    forms?: FormTokens;
+    /** The SEO Researcher's dashboard actions; absent when it is off. */
+    seo?: {
+      /** Start "Research a link"; returns a notice code. */
+      research: (link: string, depth: 'quick' | 'deep') => string;
+      /** Approve / Discard a report waiting for review; returns a notice code. */
+      decide: (reportId: string, approve: boolean) => Promise<string>;
+      /** A dashboard research PDF, or null. */
+      pdf: (jobId: string) => Buffer | null;
+    };
   };
 }
 
@@ -54,6 +67,8 @@ function readBody(req: IncomingMessage): Promise<string | null> {
  *   GET  /health          → liveness for Hostinger
  *   POST /webhooks/wacrm  → CRM event deliveries (HMAC-verified)
  *   GET  /dashboard       → the team view (username + password)
+ *   POST /dashboard/seo/research, /dashboard/seo/decide → its buttons
+ *   GET  /dashboard/seo/pdf?id=… → a "Research a link" PDF
  */
 export function createAgentServer(deps: ServerDeps): Server {
   // Delivery ids already handled, so a re-sent event can't trigger a
@@ -76,9 +91,10 @@ export function createAgentServer(deps: ServerDeps): Server {
         return send(200, { ok: true, ...deps.health() });
       }
 
-      if (req.method === 'GET' && (path === '/dashboard' || path === '/dashboard/')) {
-        if (!deps.dashboard) return send(404, { error: 'not found' });
-        const auth = deps.dashboard.auth.check(clientAddress(req), req.headers.authorization);
+      const dash = deps.dashboard;
+      if (path === '/dashboard' || path === '/dashboard/' || path.startsWith('/dashboard/seo/')) {
+        if (!dash) return send(404, { error: 'not found' });
+        const auth = dash.auth.check(clientAddress(req), req.headers.authorization);
         if (auth === 'locked') {
           return send(429, { error: 'too many wrong passwords; try again in 15 minutes' });
         }
@@ -90,17 +106,56 @@ export function createAgentServer(deps: ServerDeps): Server {
           });
           return res.end('Sign in with the dashboard username and password.');
         }
+      }
+
+      if (dash && req.method === 'GET' && (path === '/dashboard' || path === '/dashboard/')) {
+        const notice = new URL(req.url ?? '/', 'http://x').searchParams.get('n');
         const nonce = randomBytes(16).toString('base64');
-        const html = await deps.dashboard.render(nonce);
+        const html = await dash.render(nonce, notice && /^[a-z_]{1,32}$/.test(notice) ? notice : null);
         res.writeHead(200, {
           'Content-Type': 'text/html; charset=utf-8',
           'Cache-Control': 'no-store',
-          'Content-Security-Policy': `default-src 'none'; style-src 'nonce-${nonce}'; script-src 'nonce-${nonce}'; img-src data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'`,
+          'Content-Security-Policy': `default-src 'none'; style-src 'nonce-${nonce}'; script-src 'nonce-${nonce}'; img-src data:; base-uri 'none'; form-action 'self'; frame-ancestors 'none'`,
           'X-Content-Type-Options': 'nosniff',
           'Referrer-Policy': 'no-referrer',
           'X-Robots-Tag': 'noindex, nofollow',
         });
         return res.end(html);
+      }
+
+      if (dash?.seo && req.method === 'GET' && path === '/dashboard/seo/pdf') {
+        const id = new URL(req.url ?? '/', 'http://x').searchParams.get('id') ?? '';
+        const pdf = /^m\d{1,6}$/.test(id) ? dash.seo.pdf(id) : null;
+        if (!pdf) return send(404, { error: 'not found' });
+        res.writeHead(200, {
+          'Content-Type': 'application/pdf',
+          'Content-Disposition': `attachment; filename="google-check-${id}.pdf"`,
+          'Cache-Control': 'no-store',
+          'X-Content-Type-Options': 'nosniff',
+        });
+        return res.end(pdf);
+      }
+
+      if (dash?.seo && req.method === 'POST' && (path === '/dashboard/seo/research' || path === '/dashboard/seo/decide')) {
+        const back = (code: string) => {
+          res.writeHead(303, { Location: `/dashboard?n=${code}#seo`, 'Cache-Control': 'no-store' });
+          res.end();
+        };
+        // Browser Basic auth is sent automatically, so refuse posts from
+        // other sites and require this page's own form token.
+        const site = req.headers['sec-fetch-site'];
+        if (site && site !== 'same-origin' && site !== 'none') return send(403, { error: 'cross-site form' });
+        const raw = await readBody(req);
+        if (raw === null) return send(413, { error: 'body too large' });
+        const form = new URLSearchParams(raw);
+        if (!dash.forms?.check(form.get('token'))) return back('bad_token');
+        if (path === '/dashboard/seo/research') {
+          const depth = form.get('depth') === 'deep' ? 'deep' : 'quick';
+          return back(dash.seo.research(form.get('link') ?? '', depth));
+        }
+        const id = form.get('id') ?? '';
+        if (!/^[0-9a-f-]{36}$/i.test(id)) return back('not_found');
+        return back(await dash.seo.decide(id, form.get('approve') === '1'));
       }
 
       if (req.method === 'POST' && path === '/webhooks/wacrm') {

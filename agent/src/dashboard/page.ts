@@ -14,6 +14,7 @@ import {
   type DashboardView,
   type RunsOn,
   type SettingPlace,
+  type SeoView,
 } from './characters.js';
 import { characterHead } from './heads.js';
 
@@ -64,6 +65,11 @@ const KIND_LABEL: Record<ActivityKind, string> = {
   silent_check: 'Silent check',
   silent_failed: 'Silent check failed',
   turn_failed: 'Turn failed',
+  seo_quick: 'Quick Google look',
+  seo_deep: 'Deep Google research',
+  seo_failed: 'Research problem',
+  seo_review: 'Report to the reviewer',
+  seo_decision: 'Reviewer decided',
 };
 
 function timeAgo(iso: string, now: Date): string {
@@ -84,6 +90,83 @@ function eventList(events: ActivityEvent[], now: Date): string {
         }${e.chat ? ` <span class="muted">(chat …${escapeHtml(e.chat)})</span>` : ''}</span></li>`,
     )
     .join('')}</ul>`;
+}
+
+const SEO_NOTICE: Record<string, string> = {
+  research_started: 'Research started. A quick look takes a few seconds, deep research 1–2 minutes. Refresh to see it.',
+  bad_link: 'That doesn’t look like a Google Maps link or a website address.',
+  credit_cap: 'Today’s Serper credit cap is reached. Raise SEO_DAILY_CREDITS on Hostinger or try tomorrow.',
+  busy: 'Another research is still running. Try again when it finishes.',
+  bad_token: 'This page was open too long. It has been refreshed; please try again.',
+  not_found: 'That report is no longer waiting for review.',
+  decide_failed: 'Could not reach the CRM. Please try again.',
+  off: 'The SEO Researcher is switched off.',
+};
+
+const REPORT_STATUS: Record<string, string> = {
+  ready: 'Ready (not sent)',
+  in_review: 'Waiting for review',
+  sent: 'Sent to the lead',
+  discarded: 'Discarded',
+  failed: 'Failed',
+};
+
+function manualJobs(seo: SeoView, now: Date): string {
+  if (seo.manual.length === 0) return '';
+  const item = (j: SeoView['manual'][number]) => {
+    const head = `<div><b>${escapeHtml(j.business ?? j.link)}</b> <span class="muted">· ${
+      j.depth === 'deep' ? 'Deep' : 'Quick'
+    } · ${escapeHtml(timeAgo(j.startedAt, now))}</span></div>`;
+    if (j.status === 'running') return `<li>${head}<p class="muted">Running… refresh in a moment.</p></li>`;
+    if (j.status === 'failed') return `<li>${head}<p class="bad">Failed: ${escapeHtml(j.error ?? 'unknown')}</p></li>`;
+    return `<li>${head}${
+      j.sure === false ? '<p class="bad">Match NOT sure: check this is the right business.</p>' : ''
+    }${j.headline ? `<p><b>${escapeHtml(j.headline)}</b></p>` : ''}<details><summary>Facts the Salesperson would use</summary><pre>${escapeHtml(
+      j.brief ?? '',
+    )}</pre></details>${
+      j.hasPdf ? `<p><a href="/dashboard/seo/pdf?id=${escapeHtml(j.id)}">Download the PDF</a></p>` : ''
+    }</li>`;
+  };
+  return `<ul class="jobs">${seo.manual.map(item).join('')}</ul>`;
+}
+
+function reportList(seo: SeoView, token: string, now: Date): string {
+  const rows = seo.reports;
+  if (rows === null) return '<p class="muted">Could not load reports from the CRM.</p>';
+  if (rows.length === 0) return '<p class="muted">No research for leads yet.</p>';
+  const item = (r: NonNullable<SeoView['reports']>[number]) => {
+    const buttons =
+      r.status === 'in_review'
+        ? `<form method="post" action="/dashboard/seo/decide" class="inline">${token}<input type="hidden" name="id" value="${escapeHtml(
+            r.id,
+          )}"><button name="approve" value="1" type="submit">Approve &amp; send to lead</button><button name="approve" value="0" type="submit" class="secondary">Discard</button></form>`
+        : '';
+    return `<li><div><b>${escapeHtml(r.business_name ?? r.link)}</b> <span class="muted">· ${
+      r.depth === 'deep' ? 'Deep' : 'Quick'
+    } · ${escapeHtml(timeAgo(r.created_at, now))}</span></div><p>${escapeHtml(REPORT_STATUS[r.status] ?? r.status)}${
+      r.review_code ? ` · code ${escapeHtml(r.review_code)}` : ''
+    }${r.match_sure ? '' : ' · <span class="bad">match not sure</span>'}</p>${buttons}</li>`;
+  };
+  return `<ul class="jobs">${rows.map(item).join('')}</ul><p class="muted small">Approve sends the PDF and voice note to the lead under the usual AI rules (no takeover, reply limit). Normally your reviewer does this by replying OK or NO on WhatsApp.</p>`;
+}
+
+/** The SEO Researcher's panel: Research a link, and reports for leads. */
+function seoSection(seo: SeoView | null | undefined, now: Date): string {
+  if (!seo) {
+    return '<section><h3>Reports</h3><p class="muted">Switched off. Set SEO_RESEARCH, GOOGLE_PLACES_API_KEY and SERPER_API_KEY on Hostinger to use it.</p></section>';
+  }
+  const noticeText = seo.notice === 'decided' ? seo.lastDecision : seo.notice ? SEO_NOTICE[seo.notice] : null;
+  const notice = noticeText ? `<p class="notice">${escapeHtml(noticeText)}</p>` : '';
+  const token = `<input type="hidden" name="token" value="${escapeHtml(seo.token)}">`;
+  return `<section><h3>Research a link</h3>${notice}
+    <p class="muted">For your team: paste a lead’s Google Maps link or website. Nothing is sent to anyone; the result stays on this page until the agent restarts.</p>
+    <form method="post" action="/dashboard/seo/research" class="seo-form">${token}
+      <input name="link" type="text" required maxlength="500" placeholder="https://maps.app.goo.gl/… or website.com" aria-label="Google Maps link or website">
+      <div class="row"><label><input type="radio" name="depth" value="quick" checked> Quick look (3 credits)</label>
+      <label><input type="radio" name="depth" value="deep"> Deep + PDF (~54 credits)</label>
+      <button type="submit">Research</button></div>
+    </form>${manualJobs(seo, now)}</section>
+    <section><h3>Reports for leads</h3>${reportList(seo, token, now)}</section>`;
 }
 
 function card(c: Character, v: DashboardView, step: number | null): string {
@@ -134,6 +217,8 @@ function panel(c: Character, v: DashboardView, now: Date): string {
       <div class="layer"><b>3. Facts from the Librarian and Memory, fresh every turn</b></div>
     </section>`);
   }
+
+  if (c.id === 'seo_researcher') parts.push(seoSection(v.seo, now));
 
   if (c.status === 'live') {
     parts.push(
@@ -192,10 +277,13 @@ export function renderDashboard(v: DashboardView, nonce: string, now = new Date(
     .filter(Boolean)
     .join('');
 
-  const route = LIVE_CHARACTERS.filter((c) => c.id !== 'watchman')
+  const route = LIVE_CHARACTERS.filter((c) => c.id !== 'watchman' && c.id !== 'seo_researcher')
     .map((c, i) => card(c, v, i + 1))
     .join('<span class="arrow" aria-hidden="true">→</span>');
   const watchman = LIVE_CHARACTERS.filter((c) => c.id === 'watchman')
+    .map((c) => card(c, v, null))
+    .join('');
+  const seoCard = LIVE_CHARACTERS.filter((c) => c.id === 'seo_researcher')
     .map((c) => card(c, v, null))
     .join('');
   const plannedCards = PLANNED_CHARACTERS.map((c) => card(c, v, null)).join('');
@@ -221,6 +309,8 @@ export function renderDashboard(v: DashboardView, nonce: string, now = new Date(
   </div>
   <h2 class="section">The message route</h2>
   <div class="route">${route}</div>
+  <h2 class="section" id="seo">Called by the Salesperson</h2>
+  <div class="grid">${seoCard}</div>
   <h2 class="section">On its own clock</h2>
   <div class="grid">${watchman}</div>
   <h2 class="section">Coming next (from the research)</h2>
@@ -250,6 +340,7 @@ document.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click'
 }));
 document.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', close));
 document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+if (location.hash === '#seo') { const b = document.querySelector('[data-open="seo_researcher"]'); if (b) b.click(); }
 `;
 
 const CSS = `
@@ -292,5 +383,14 @@ h1{margin:0 0 4px;font-size:26px}h2.section{font-size:13px;text-transform:upperc
 .layer{border:1px solid var(--border);border-radius:10px;padding:10px 12px;margin-bottom:8px;font-size:13px}
 pre{white-space:pre-wrap;font:12px/1.5 ui-monospace,Consolas,monospace;max-height:320px;overflow:auto;background:var(--bg);padding:8px;border-radius:8px}
 .note{border:1px dashed var(--border);border-radius:8px;padding:8px 10px;font-size:13px;color:var(--muted)}
+.notice{background:var(--ok-bg);color:var(--ok);border-radius:8px;padding:8px 10px;font-size:13px}
+.bad{color:#b91c1c}
+.seo-form input[type=text]{width:100%;padding:8px 10px;border:1px solid var(--border);border-radius:8px;background:var(--bg);color:var(--fg);font:inherit}
+.seo-form .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:8px;font-size:13px}
+button[type=submit]{font:inherit;font-size:13px;border:0;border-radius:8px;padding:6px 12px;background:var(--prompt);color:#fff;cursor:pointer}
+button.secondary{background:var(--code-bg);color:var(--fg)}
+form.inline{display:flex;gap:8px;margin-top:4px}
+.jobs{list-style:none;padding:0!important}.jobs li{border:1px solid var(--border);border-radius:10px;padding:8px 10px;margin:8px 0;font-size:13px}
+details summary{cursor:pointer;color:var(--muted)}
 @media (max-width:640px){.arrow{display:none}.card{width:calc(50% - 6px)}.route{gap:12px}.top{flex-direction:column}}
 `;

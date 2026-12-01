@@ -20,6 +20,8 @@ export const LEAD_FIELD_KEYS = [
   'budget',
   'plan',
   'main_doubt',
+  'website',
+  'maps_link',
   'summary',
 ] as const;
 export type LeadFieldKey = (typeof LEAD_FIELD_KEYS)[number];
@@ -106,6 +108,62 @@ export interface Crm {
   overview(): Promise<CrmOverview>;
 }
 
+/** A row of the CRM's seo_reports (GET /seo-reports). */
+export interface SeoReportRow {
+  id: string;
+  contact_id: string;
+  conversation_id: string | null;
+  depth: 'quick' | 'deep';
+  status: 'ready' | 'in_review' | 'sent' | 'discarded' | 'failed';
+  link: string;
+  business_name: string | null;
+  match_sure: boolean;
+  brief: string;
+  credits: number;
+  cost_usd: number;
+  review_code: string | null;
+  created_at: string;
+  /** Only when listed for one contact. */
+  data?: Record<string, unknown>;
+  report_text?: Record<string, unknown> | null;
+}
+
+export interface NewSeoReport {
+  contact_id: string;
+  conversation_id: string | null;
+  depth: 'quick' | 'deep';
+  link: string;
+  business_name: string | null;
+  match_sure: boolean;
+  brief: string;
+  data: unknown;
+  report_text: unknown;
+  credits: number;
+  cost_usd: number;
+}
+
+/** The SEO Researcher's report storage, review and approval in the CRM. */
+export interface SeoReportsApi {
+  seoReports(q: { contactId?: string; status?: string; limit?: number }): Promise<SeoReportRow[]>;
+  createSeoReport(report: NewSeoReport): Promise<{ id: string }>;
+  /** Send a deep report (PDF + optional voice note) to the team reviewer. */
+  reviewSeoReport(
+    id: string,
+    files: { pdf: Uint8Array; audio?: Uint8Array | null; transcript?: string | null },
+  ): Promise<{ status: 'in_review'; review_code: string; sent_to_reviewer: boolean; error?: string }>;
+  /** The reviewer's "OK 1234" / "NO 1234", from their own chat. */
+  decideSeoReport(
+    conversationId: string,
+    code: string,
+    approve: boolean,
+  ): Promise<{ result: 'sent' | 'discarded' | 'not_found' | 'refused'; message: string }>;
+  /** Approve / Discard from the dashboard, by report id. */
+  decideSeoReportById(
+    id: string,
+    approve: boolean,
+  ): Promise<{ result: 'sent' | 'discarded' | 'not_found' | 'refused'; message: string }>;
+}
+
 /** GET /overview: AI settings and CRM counts for the dashboard. */
 export interface CrmOverview {
   settings: {
@@ -143,7 +201,7 @@ export function createCrmClient(
   baseUrl: string,
   apiKey: string,
   fetchImpl: typeof fetch = fetch,
-): Crm {
+): Crm & SeoReportsApi {
   async function call<T>(method: string, path: string, body?: unknown): Promise<T> {
     let res: Response;
     try {
@@ -207,5 +265,25 @@ export function createCrmClient(
     silentSweep: (afterHours) =>
       call<{ checked: number; marked: number }>('POST', '/silent-sweep', { after_hours: afterHours }),
     overview: () => call<CrmOverview>('GET', '/overview'),
+    seoReports: async (q) => {
+      const params = new URLSearchParams();
+      if (q.contactId) params.set('contact_id', q.contactId);
+      if (q.status) params.set('status', q.status);
+      if (q.limit) params.set('limit', String(q.limit));
+      const data = await call<{ reports: SeoReportRow[] }>('GET', `/seo-reports?${params}`);
+      return data?.reports ?? [];
+    },
+    createSeoReport: (report) => call<{ id: string }>('POST', '/seo-reports', report),
+    reviewSeoReport: (id, files) =>
+      call('POST', `/seo-reports/${encodeURIComponent(id)}/review`, {
+        pdf_base64: Buffer.from(files.pdf).toString('base64'),
+        ...(files.audio && files.transcript
+          ? { audio_base64: Buffer.from(files.audio).toString('base64'), voice_transcript: files.transcript }
+          : {}),
+      }),
+    decideSeoReport: (conversationId, code, approve) =>
+      call('POST', '/seo-reports/decide', { conversation_id: conversationId, code, approve }),
+    decideSeoReportById: (id, approve) =>
+      call('POST', `/seo-reports/${encodeURIComponent(id)}/decide`, { approve }),
   };
 }

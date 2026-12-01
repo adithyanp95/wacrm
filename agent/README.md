@@ -120,6 +120,26 @@ Set it up:
 
 Use `eleven_v3` or `eleven_v4` (`ELEVENLABS_MODEL`): the cheaper `eleven_multilingual_v2` and `eleven_flash_v2_5` don't speak Malayalam. The dashboard's **Voice** character shows the mode, voice and how many notes were sent or fell back to text.
 
+## SEO Researcher
+
+Helps the lead understand how their business looks on Google, inside the sales talk. It's not a free-audit offer. The Salesperson decides when a chat needs it:
+
+- **Quick look** (a few seconds, 3 Serper credits): when the lead shares their Google Maps link or website while talking about Google or getting customers. It reads their Google profile (Places API) and does one real Google Maps search at their shop (Serper). Then the Salesperson replies with 1–2 real facts, such as "you show around 9th; the first 3 have more reviews".
+- **Deep research** (1–2 minutes in the background, about 54 credits): for warm leads asking about the plan, why they're behind or who is ahead. It searches from 9 spots around the shop for two keywords and checks the website. When it finishes, the Salesperson follows up on its own, but only if it hasn't spoken since and the lead wrote in the last 23 hours.
+- **Report** (English PDF + Malayalam voice note): only when it helps close, for example when the lead wants something to show a partner. It always goes to the team reviewer first. The reviewer replies `OK 1234` to send it to the lead (same rules as any AI reply: AI on, no takeover, reply limit) or `NO 1234` to discard it.
+
+Facts are only used in chat when the business was matched by its exact Google id or map pin; otherwise the Salesperson first asks the lead to confirm it's their shop. Results are saved in the CRM (`seo_reports`), so a redeploy loses nothing.
+
+Set it up:
+
+1. CRM: run migration `060_seo_reports.sql`. Set `SEO_REVIEW_PHONE` to the reviewer's number, which must also be in `TEST_PHONE_NUMBERS`. The reviewer must have messaged the business number in the last 24 hours to receive reports.
+2. Agent on Hostinger: `GOOGLE_PLACES_API_KEY`, `SERPER_API_KEY`, `SEO_RESEARCH=test`. Optional: `SEO_DAILY_CREDITS` (default 300), `SEO_GRID_KM`, `SEO_REPORT_BRAND`, `SEO_REPORT_CONTACT`. Voice notes for reports use the ElevenLabs settings above.
+3. Chat from a test number about getting customers from Google and share a Maps link. When it works, set `SEO_RESEARCH=on`.
+
+On the dashboard, the **SEO Researcher** character (under "Called by the Salesperson") shows today's Serper credits and the latest reports. Reports waiting for review have **Approve & send to lead** and **Discard** buttons, for when the reviewer couldn't get them on WhatsApp. Its **Research a link** box lets your team check any Maps link or website by hand: a quick look, or deep research with a downloadable PDF. These manual checks are sent to no one and kept only until the agent restarts.
+
+To try the research by itself on your laptop: `npm run build && node scripts/research.mjs "<maps link>" --depth quick|deep`. Keys come from repo-root `.txt` files kept out of git.
+
 ## Working with the agent day to day
 
 - **Replying by hand?** Click **Take over** first. Otherwise the agent may answer the lead's next message too.

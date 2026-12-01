@@ -96,6 +96,16 @@ describe('parseLeadUpdate', () => {
   it('rejects a non-object body', () => {
     expect(() => parseLeadUpdate(null)).toThrow()
   })
+
+  it('keeps website and Maps link only as web addresses', () => {
+    expect(
+      parseLeadUpdate({ fields: { website: 'lavishspa.in', maps_link: 'https://maps.app.goo.gl/Kg7t6sD6c3gTnZ1g7' } }),
+    ).toEqual({ fields: { website: 'https://lavishspa.in/', maps_link: 'https://maps.app.goo.gl/Kg7t6sD6c3gTnZ1g7' } })
+    expect(
+      parseLeadUpdate({ fields: { website: 'not a site', maps_link: 'javascript:alert(1)' } }),
+    ).toEqual({})
+    expect(parseLeadUpdate({ fields: { website: 'https://user:pw@x.com' } })).toEqual({})
+  })
 })
 
 describe('applyLeadUpdate', () => {

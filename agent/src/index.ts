@@ -6,7 +6,11 @@ import { createAgentServer } from './server.js';
 import { Activity } from './activity.js';
 import { DashboardAuth } from './dashboard/auth.js';
 import { renderDashboard } from './dashboard/page.js';
+import { FormTokens } from './dashboard/csrf.js';
+import type { SeoReportRow } from './crm.js';
 import { elevenLabsSpeaker } from './voice.js';
+import { callOpenAi } from './brain.js';
+import { CrmResearchStore, SeoResearcher } from './seo/service.js';
 
 /** What the dashboard shows as "since the agent started". */
 const activity = new Activity();
@@ -30,14 +34,42 @@ function main(): void {
   const voice = config.voice
     ? { mode: config.voice.mode, maxChars: config.voice.maxChars, speak: elevenLabsSpeaker(config.voice) }
     : null;
+  // Chats whose deep research just finished → when, for the follow-up turn.
+  const followUps = new Map<string, number>();
+  let scheduler: ConversationScheduler;
+  const seo = config.seo
+    ? new SeoResearcher({
+        ...config.seo,
+        // Same model as the sales agent (OPENAI_MODEL wins, else CRM Settings → AI).
+        llm: (model) => (system, user) =>
+          callOpenAi({
+            apiKey: config.openaiApiKey,
+            model: config.openaiModel ?? model,
+            system,
+            turns: [{ role: 'user', content: user }],
+            timeoutMs: config.llmTimeoutMs,
+          }),
+        pageSpeedKey: config.seo.placesKey,
+        store: new CrmResearchStore(crm),
+        reports: crm,
+        speak: config.voice ? elevenLabsSpeaker(config.voice) : null,
+        onDeepDone: (conversationId) => {
+          followUps.set(conversationId, Date.now());
+          scheduler.notify(conversationId);
+        },
+        log,
+      })
+    : null;
   let turns = 0;
 
-  const scheduler = new ConversationScheduler({
+  scheduler = new ConversationScheduler({
     debounceMs: config.debounceMs,
     maxWaitMs: config.maxWaitMs,
     runTurn: async (conversationId) => {
       turns++;
       activity.record('turn', conversationId.slice(-6));
+      const followUpAfter = followUps.get(conversationId);
+      followUps.delete(conversationId);
       await runTurn(
         {
           crm,
@@ -45,12 +77,20 @@ function main(): void {
           defaultModel: DEFAULT_MODEL,
           log,
           voice,
+          seo,
         },
         conversationId,
+        followUpAfter !== undefined ? { followUpAfter } : {},
       );
     },
     onError: (conversationId, err) => log('turn failed', { conversationId, error: String(err) }),
   });
+
+  // Dashboard buttons: signed form tokens, and the last Approve/Discard result.
+  const forms = new FormTokens();
+  let lastDecision: string | null = null;
+  const withTimeout = <T,>(p: Promise<T>): Promise<T | null> =>
+    Promise.race([p, new Promise<null>((r) => setTimeout(() => r(null), OVERVIEW_TIMEOUT_MS).unref())]);
 
   const server = createAgentServer({
     webhookSecret: config.webhookSecret,
@@ -63,14 +103,41 @@ function main(): void {
     dashboard: config.dashboard
       ? {
           auth: new DashboardAuth(config.dashboard),
-          render: async (nonce) => {
-            const overview = await Promise.race([
-              crm.overview(),
-              new Promise<null>((r) => setTimeout(() => r(null), OVERVIEW_TIMEOUT_MS).unref()),
-            ]).catch((err) => {
-              log('dashboard: CRM overview failed', { error: String(err) });
-              return null;
-            });
+          forms,
+          seo: seo
+            ? {
+                research: (link, depth) => {
+                  const res = seo.startManual(link, depth, config.openaiModel ?? DEFAULT_MODEL);
+                  return res.ok ? 'research_started' : res.error;
+                },
+                decide: async (reportId, approve) => {
+                  try {
+                    const res = await crm.decideSeoReportById(reportId, approve);
+                    log('seo review decision', { result: res.result, from: 'dashboard' });
+                    if (res.result === 'not_found') return 'not_found';
+                    lastDecision = res.message;
+                    return 'decided';
+                  } catch (err) {
+                    log('seo review decision failed', { error: String(err), from: 'dashboard' });
+                    return 'decide_failed';
+                  }
+                },
+                pdf: (id) => seo.manualPdf(id),
+              }
+            : undefined,
+          render: async (nonce, notice) => {
+            const [overview, reports] = await Promise.all([
+              withTimeout(crm.overview()).catch((err) => {
+                log('dashboard: CRM overview failed', { error: String(err) });
+                return null;
+              }),
+              seo
+                ? withTimeout(crm.seoReports({ limit: 15 })).catch((err): SeoReportRow[] | null => {
+                    log('dashboard: CRM reports failed', { error: String(err) });
+                    return null;
+                  })
+                : Promise.resolve(null),
+            ]);
             return renderDashboard(
               {
                 config: {
@@ -87,6 +154,21 @@ function main(): void {
                 overview,
                 activity,
                 pending: scheduler.pending,
+                seo:
+                  seo && config.seo
+                    ? {
+                        mode: config.seo.mode,
+                        dailyCredits: config.seo.dailyCredits,
+                        creditsToday: seo.creditsToday(),
+                        deepRunning: seo.deepRunning,
+                        gridKm: config.seo.gridKm,
+                        reports,
+                        manual: seo.manualList(),
+                        token: forms.issue(),
+                        notice,
+                        lastDecision,
+                      }
+                    : null,
               },
               nonce,
             );
@@ -100,6 +182,7 @@ function main(): void {
       port: config.port,
       dashboard: config.dashboard ? 'on' : 'off',
       voice: config.voice?.mode ?? 'off',
+      seo: config.seo?.mode ?? 'off',
     }),
   );
 

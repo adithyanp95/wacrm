@@ -10,7 +10,8 @@
 
 import type { Activity, ActivityKind } from '../activity.js';
 import { MAX_PARTS } from '../brain.js';
-import type { CrmOverview } from '../crm.js';
+import type { CrmOverview, SeoReportRow } from '../crm.js';
+import type { ManualJob } from '../seo/service.js';
 
 export type RunsOn = 'prompt' | 'code' | 'both';
 
@@ -32,6 +33,26 @@ export interface DashboardView {
   activity: Activity;
   /** Conversations waiting out their quiet time or mid-turn. */
   pending: number;
+  /** The SEO Researcher; null when SEO_RESEARCH is off or not set up. */
+  seo?: SeoView | null;
+}
+
+export interface SeoView {
+  mode: 'test' | 'on';
+  dailyCredits: number;
+  creditsToday: number;
+  deepRunning: number;
+  gridKm: number;
+  /** Latest reports from the CRM; null when the CRM could not be reached. */
+  reports: SeoReportRow[] | null;
+  /** "Research a link" runs, newest first. */
+  manual: ManualJob[];
+  /** Form token for the page's buttons. */
+  token: string;
+  /** Result code of the last button press (from the redirect). */
+  notice: string | null;
+  /** What the CRM said about the last Approve / Discard. */
+  lastDecision: string | null;
 }
 
 export type SettingPlace = 'crm' | 'hostinger' | 'code';
@@ -386,6 +407,42 @@ export const LIVE_CHARACTERS: Character[] = [
       ];
     },
     activity: ['lead_saved', 'lead_failed'],
+  },
+  {
+    id: 'seo_researcher',
+    name: 'SEO Researcher',
+    role: 'Checks how a lead’s business shows on Google',
+    status: 'live',
+    runsOn: 'both',
+    runsOnLabel: 'Code + Google data + AI wording',
+    home: 'This agent app + CRM (reports)',
+    duties: (v) => [
+      v.seo
+        ? v.seo.mode === 'test'
+          ? 'Trial mode: researches only for your test numbers (TEST_PHONE_NUMBERS in the CRM)'
+          : 'Researches for every lead the Salesperson asks about'
+        : 'Switched off (SEO_RESEARCH on Hostinger)',
+      'Quick look while chatting: the Google profile plus one real Google Maps search at the shop',
+      `Deep research for warm leads: Google Maps searches from 9 spots up to ${v.seo?.gridKm ?? 1.5} km around the shop, the competitors that keep showing first, and a website check`,
+      'Gives the Salesperson plain facts to talk about; never offers a "free audit"',
+      'Report (English PDF + Malayalam voice note) goes to your reviewer first; OK 1234 sends it, NO 1234 discards it',
+    ],
+    explain:
+      'The SEO Researcher helps the lead understand their own business on Google, inside the sales talk. The Salesperson decides when a chat needs it. Positions come from real Google Maps results (Serper); profile details from the Google Places API. Facts are only used when the business was matched by its exact Google id or map pin.',
+    settings: (v) => [
+      { label: 'Research', value: v.seo ? (v.seo.mode === 'test' ? 'Test numbers only' : 'On') : 'Off', place: 'hostinger' },
+      { label: 'Daily Serper credit cap', value: v.seo ? String(v.seo.dailyCredits) : '–', place: 'hostinger' },
+      { label: 'Spot spacing', value: v.seo ? `${v.seo.gridKm} km` : '–', place: 'hostinger' },
+      { label: 'Reviewer number', value: 'SEO_REVIEW_PHONE in the CRM', place: 'hostinger' },
+    ],
+    stats: (v) => [
+      { label: 'Serper credits used today', value: v.seo ? `${v.seo.creditsToday} of ${v.seo.dailyCredits}` : '–' },
+      { label: 'Quick looks since start', value: v.activity.count('seo_quick') },
+      { label: 'Deep research since start', value: v.activity.count('seo_deep') },
+      { label: 'Reports waiting for review', value: v.seo?.reports ? v.seo.reports.filter((r) => r.status === 'in_review').length : '–' },
+      { label: 'Research problems since start', value: v.activity.count('seo_failed') },
+    ],
+    activity: ['seo_quick', 'seo_deep', 'seo_failed', 'seo_review', 'seo_decision'],
   },
   {
     id: 'watchman',

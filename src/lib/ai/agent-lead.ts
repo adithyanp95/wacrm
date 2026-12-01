@@ -57,6 +57,24 @@ function cleanText(v: unknown, max: number): string | undefined {
   return t ? clip(t, max) : undefined
 }
 
+const MAX_URL_LENGTH = 500
+const URL_FIELDS = new Set<LeadFieldKey>(['website', 'maps_link'])
+
+/** An http(s) address (a bare domain gets https://), else undefined. */
+export function cleanUrl(v: unknown): string | undefined {
+  if (typeof v !== 'string') return undefined
+  const t = v.trim()
+  if (!t || t.length > MAX_URL_LENGTH || /\s/.test(t)) return undefined
+  try {
+    const url = new URL(/^https?:\/\//i.test(t) ? t : `https://${t}`)
+    if (url.protocol !== 'https:' && url.protocol !== 'http:') return undefined
+    if (!url.hostname.includes('.') || url.username || url.password) return undefined
+    return url.toString()
+  } catch {
+    return undefined
+  }
+}
+
 /**
  * Validate an agent-supplied update. Lenient by design: unknown keys and
  * invalid values are dropped rather than rejected, so one bad field from
@@ -72,7 +90,8 @@ export function parseLeadUpdate(input: unknown): LeadUpdate {
   if (raw.fields && typeof raw.fields === 'object') {
     const fields: Partial<Record<LeadFieldKey, string>> = {}
     for (const key of Object.keys(LEAD_FIELDS) as LeadFieldKey[]) {
-      const v = cleanText((raw.fields as Record<string, unknown>)[key], MAX_FIELD_LENGTH)
+      const value = (raw.fields as Record<string, unknown>)[key]
+      const v = URL_FIELDS.has(key) ? cleanUrl(value) : cleanText(value, MAX_FIELD_LENGTH)
       if (v) fields[key] = v
     }
     if (Object.keys(fields).length > 0) out.fields = fields

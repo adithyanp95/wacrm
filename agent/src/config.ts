@@ -18,6 +18,24 @@ export interface AgentConfig {
   dashboard: { user: string; password: string } | null;
   /** Voice replies (ElevenLabs). Null when off or not set up. */
   voice: VoiceConfig | null;
+  /** The SEO Researcher. Null when off or not set up. */
+  seo: SeoConfig | null;
+}
+
+/** `test`: only the CRM's TEST_PHONE_NUMBERS; `on`: every lead. */
+export type SeoMode = 'test' | 'on';
+
+export interface SeoConfig {
+  mode: SeoMode;
+  placesKey: string;
+  serperKey: string;
+  /** Most Serper credits per day (quick look = 3, deep research ≈ 54). */
+  dailyCredits: number;
+  /** Grid spacing around the business, in km. */
+  gridKm: number;
+  /** On the report PDF: "Prepared by <brand> - <contact>". */
+  brand: string;
+  contact: string | null;
 }
 
 /** `test`: only the CRM's TEST_PHONE_NUMBERS; `on`: every lead. */
@@ -74,6 +92,7 @@ export function loadConfig(env: NodeJS.ProcessEnv = process.env): AgentConfig {
     silentCheckMinutes: int(env.SILENT_CHECK_MINUTES, 60),
     dashboard: dashboardLogin(env),
     voice: voiceConfig(env),
+    seo: seoConfig(env),
   };
 }
 
@@ -115,5 +134,31 @@ function voiceConfig(env: NodeJS.ProcessEnv): VoiceConfig | null {
     outputFormat: env.ELEVENLABS_OUTPUT_FORMAT?.trim() || DEFAULT_VOICE_FORMAT,
     maxChars: Math.min(int(env.VOICE_MAX_CHARS, 400), 1000),
     timeoutMs: int(env.VOICE_TIMEOUT_MS, 30_000),
+  };
+}
+
+/** The SEO Researcher, or null when SEO_RESEARCH is off or keys are missing. */
+function seoConfig(env: NodeJS.ProcessEnv): SeoConfig | null {
+  const mode = (env.SEO_RESEARCH?.trim().toLowerCase() || 'off') as string;
+  if (mode === 'off') return null;
+  if (mode !== 'test' && mode !== 'on') {
+    console.warn(`[agent] SEO_RESEARCH must be off, test or on (got "${mode}"); SEO research stays off.`);
+    return null;
+  }
+  const placesKey = env.GOOGLE_PLACES_API_KEY?.trim();
+  const serperKey = env.SERPER_API_KEY?.trim();
+  if (!placesKey || !serperKey) {
+    console.warn('[agent] SEO_RESEARCH is on but GOOGLE_PLACES_API_KEY or SERPER_API_KEY is missing; SEO research stays off.');
+    return null;
+  }
+  const km = Number(env.SEO_GRID_KM);
+  return {
+    mode,
+    placesKey,
+    serperKey,
+    dailyCredits: int(env.SEO_DAILY_CREDITS, 300),
+    gridKm: Number.isFinite(km) && km > 0 && km <= 10 ? km : 1.5,
+    brand: env.SEO_REPORT_BRAND?.trim() || 'Cybersenda',
+    contact: env.SEO_REPORT_CONTACT?.trim() || null,
   };
 }

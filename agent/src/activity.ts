@@ -23,7 +23,12 @@ export type ActivityKind =
   | 'lead_failed'
   | 'silent_check'
   | 'silent_failed'
-  | 'turn_failed';
+  | 'turn_failed'
+  | 'seo_quick'
+  | 'seo_deep'
+  | 'seo_failed'
+  | 'seo_review'
+  | 'seo_decision';
 
 export interface ActivityEvent {
   at: string;
@@ -131,6 +136,22 @@ export class Activity {
         return this.record('silent_failed', null, 'Silent check failed');
       case 'turn failed':
         return this.record('turn_failed', chat, 'Turn failed (see logs)');
+      case 'seo quick look':
+        return this.record('seo_quick', chat, extra.sure === false ? 'Match not sure' : null);
+      case 'seo deep research':
+        return this.record('seo_deep', chat, typeof extra.credits === 'number' ? `${extra.credits} credits` : null);
+      case 'seo quick look failed':
+      case 'seo deep research failed':
+      case 'seo report review failed':
+      case 'seo review decision failed':
+      case 'seo save failed':
+        return this.record('seo_failed', chat, line.replace(/^seo /, ''));
+      case 'seo: daily credit cap reached':
+        return this.record('seo_failed', chat, 'Daily credit cap reached');
+      case 'seo report sent for review':
+        return this.record('seo_review', chat, extra.toReviewer === false ? 'Waiting; reviewer not reachable on WhatsApp' : 'Sent to the reviewer');
+      case 'seo review decision':
+        return this.record('seo_decision', chat, typeof extra.result === 'string' ? extra.result : null);
     }
   }
 

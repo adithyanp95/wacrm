@@ -1,4 +1,4 @@
-import { CrmError, type Crm, type LeadUpdate } from './crm.js';
+import { CrmError, type Crm, type LeadFieldKey, type LeadUpdate } from './crm.js';
 import {
   buildSystemPrompt,
   callOpenAi,
@@ -6,9 +6,11 @@ import {
   parseDecision,
   toChatTurns,
   type Decision,
+  type SeoPrompt,
 } from './brain.js';
 import { cleanVoiceScript, wantsVoice } from './voice.js';
 import type { VoiceMode } from './config.js';
+import type { TurnResearcher } from './seo/service.js';
 
 export interface TurnDeps {
   crm: Crm;
@@ -23,6 +25,8 @@ export interface TurnDeps {
     /** Text → OGG/Opus bytes (ElevenLabs in production). */
     speak: (text: string) => Promise<Uint8Array>;
   } | null;
+  /** The SEO Researcher; absent or null when SEO_RESEARCH is off. */
+  seo?: TurnResearcher | null;
 }
 
 export type TurnOutcome =
@@ -30,18 +34,58 @@ export type TurnOutcome =
   | 'skipped_answered'
   | 'replied'
   | 'handed_off'
-  | 'stale';
+  | 'stale'
+  | 'review_command';
+
+const FOLLOW_UP_WINDOW_MS = 23 * 3_600_000;
+
+/** True when the lead's last message is recent enough to message them first. */
+export function withinWindow(messages: { role: string; at: string }[], now: number): boolean {
+  for (let i = messages.length - 1; i >= 0; i--) {
+    if (messages[i].role !== 'user') continue;
+    const at = Date.parse(messages[i].at);
+    return Number.isFinite(at) && now - at < FOLLOW_UP_WINDOW_MS;
+  }
+  return false;
+}
 
 /**
  * One agent turn for one conversation: read → decide → act.
  * Logs ids and outcomes only — never message content.
  */
-export async function runTurn(deps: TurnDeps, conversationId: string): Promise<TurnOutcome> {
+export async function runTurn(
+  deps: TurnDeps,
+  conversationId: string,
+  /** followUpAfter: deep research for this chat finished at this time (ms). */
+  opts: { followUpAfter?: number } = {},
+): Promise<TurnOutcome> {
   const { crm, log } = deps;
   const ctx = await crm.getContext(conversationId);
 
   const last = ctx.messages[ctx.messages.length - 1];
   const leadWaiting = !!last && last.role === 'user';
+
+  // The team reviewer's "OK 1234" / "NO 1234" is a command, not a chat;
+  // it works even while the AI is paused on the reviewer's own chat.
+  if (leadWaiting && deps.seo && (await deps.seo.reviewCommand(ctx).catch(() => false))) {
+    log('seo review command', { conversationId });
+    return 'review_command';
+  }
+
+  // Deep research finished after we said we'd check: follow up on our
+  // own, but only if our last message came before it finished (so we
+  // haven't used it yet), the lead hasn't written since, and their last
+  // message is under 23 hours old (WhatsApp's 24-hour window).
+  const followUp =
+    opts.followUpAfter !== undefined &&
+    !leadWaiting &&
+    !!last &&
+    Date.parse(last.at) < opts.followUpAfter &&
+    withinWindow(ctx.messages, Date.now());
+  if (opts.followUpAfter !== undefined && !followUp && !leadWaiting) {
+    log('skip', { conversationId, reason: 'no research follow-up needed' });
+    return 'skipped_answered';
+  }
 
   if (ctx.conversation.blocked_reason === 'reply_limit' && leadWaiting) {
     // The lead wrote and the AI may not answer any more: put the thread
@@ -54,7 +98,7 @@ export async function runTurn(deps: TurnDeps, conversationId: string): Promise<T
     log('skip', { conversationId, reason: ctx.conversation.blocked_reason });
     return 'skipped_blocked';
   }
-  if (!leadWaiting) {
+  if (!leadWaiting && !followUp) {
     log('skip', { conversationId, reason: 'nothing new from the lead' });
     return 'skipped_answered';
   }
@@ -67,19 +111,34 @@ export async function runTurn(deps: TurnDeps, conversationId: string): Promise<T
   });
 
   const voice = deps.voice && wantsVoice(ctx, deps.voice.mode) ? deps.voice : null;
-  const system = buildSystemPrompt({
-    businessPrompt: ctx.business_prompt,
-    knowledge,
-    contactName: ctx.contact?.name ?? null,
-    lead: ctx.lead,
-    voice: !!voice,
-    voiceMaxChars: voice?.maxChars,
-  });
+  const seo = deps.seo && deps.seo.enabledFor(ctx) ? deps.seo : null;
+  const basePrompt = seo
+    ? await seo.promptFor(ctx).catch((err) => {
+        log('seo prompt failed', { conversationId, error: String(err) });
+        return null;
+      })
+    : null;
+  if (followUp && !basePrompt?.brief) {
+    log('skip', { conversationId, reason: 'research follow-up without findings' });
+    return 'skipped_answered';
+  }
+  const seoPrompt = basePrompt && followUp ? { ...basePrompt, followUp: true } : basePrompt;
+  const promptFor = (seoArg: SeoPrompt | null) =>
+    buildSystemPrompt({
+      businessPrompt: ctx.business_prompt,
+      knowledge,
+      contactName: ctx.contact?.name ?? null,
+      lead: ctx.lead,
+      voice: !!voice,
+      voiceMaxChars: voice?.maxChars,
+      seo: seoArg,
+    });
   const model = ctx.model || deps.defaultModel;
+  const turns = toChatTurns(ctx.messages);
 
   let decision: Decision;
   try {
-    decision = parseDecision(await deps.think(system, toChatTurns(ctx.messages), model));
+    decision = parseDecision(await deps.think(promptFor(seoPrompt), turns, model));
   } catch (err) {
     // The brain failed (timeout, quota, bad key). Don't leave the lead
     // hanging silently: put the thread in front of the team.
@@ -87,6 +146,11 @@ export async function runTurn(deps: TurnDeps, conversationId: string): Promise<T
     await crm.handoff(conversationId, 'The AI could not reply (model error). Please follow up.');
     return 'handed_off';
   }
+
+  if (seo && seoPrompt && decision.action === 'reply') {
+    decision = await withResearch(deps, seo, seoPrompt, decision, ctx, model, (s) => deps.think(promptFor(s), turns, model));
+  }
+  if (seo) decision = { ...decision, lead: withLinks(decision.lead, seo.links(ctx), ctx.lead?.fields ?? {}) };
 
   if (decision.action === 'handoff') {
     if (decision.messages.length > 0) {
@@ -128,6 +192,70 @@ export async function runTurn(deps: TurnDeps, conversationId: string): Promise<T
   log('replied', spoke ? { conversationId, parts: 1, voice: true } : { conversationId, parts: decision.messages.length });
   await saveLead(deps, conversationId, decision.lead);
   return 'replied';
+}
+
+/**
+ * Act on the agent's research asks. A quick look runs now and the brain
+ * replies again with the facts (keeping the first reply if anything
+ * fails); deep research is queued in the background.
+ */
+async function withResearch(
+  deps: TurnDeps,
+  seo: TurnResearcher,
+  seoPrompt: SeoPrompt,
+  first: Decision & { action: 'reply' },
+  ctx: Awaited<ReturnType<Crm['getContext']>>,
+  model: string,
+  thinkAgain: (seo: SeoPrompt) => Promise<string>,
+): Promise<Decision> {
+  const conversationId = ctx.conversation.id;
+  let decision: Decision = first;
+  // The lead just shared their link: that is the cue for a quick look,
+  // even if the model forgot to ask for one.
+  const wantsQuick = first.research === 'quick' || sharedLinkNow(ctx, seo);
+  if (wantsQuick && seoPrompt.canQuick) {
+    const done = await seo.quick(ctx, model).catch(() => null);
+    if (done) {
+      try {
+        const next = parseDecision(
+          await thinkAgain({ ...(await seo.promptFor(ctx)), canQuick: false, justResearched: true }),
+        );
+        if (next.action === 'reply') decision = { ...next, lead: next.lead ?? first.lead };
+      } catch (err) {
+        deps.log('seo second reply failed — sent the first', { conversationId, error: String(err) });
+      }
+    }
+  }
+  if (decision.action === 'reply' && decision.research === 'deep') {
+    const prompt = await seo.promptFor(ctx).catch(() => null);
+    if (prompt?.canDeep && seo.startDeep(ctx, model)) deps.log('seo deep research queued', { conversationId });
+  }
+  if (decision.action === 'reply' && decision.sendReport && seoPrompt.canReport) {
+    // Goes to the team reviewer first; the lead gets it after "OK 1234".
+    if (await seo.requestReport(ctx).catch(() => false)) deps.log('seo report requested', { conversationId });
+  }
+  return decision;
+}
+
+/** True when the lead's latest messages (since our last reply) contain their Maps link or website. */
+export function sharedLinkNow(ctx: Awaited<ReturnType<Crm['getContext']>>, seo: TurnResearcher): boolean {
+  const lastAgent = ctx.messages.map((m) => m.role).lastIndexOf('assistant');
+  const recent = ctx.messages.slice(lastAgent + 1);
+  const now = seo.links({ ...ctx, messages: recent, lead: null });
+  return !!(now.mapsLink || now.website);
+}
+
+/** Save links the lead shared into lead.fields when the CRM doesn't have them yet. */
+export function withLinks(
+  lead: LeadUpdate | null,
+  links: { mapsLink: string | null; website: string | null },
+  saved: Partial<Record<LeadFieldKey, string>>,
+): LeadUpdate | null {
+  const add: Partial<Record<LeadFieldKey, string>> = {};
+  if (links.mapsLink && saved.maps_link !== links.mapsLink) add.maps_link = links.mapsLink;
+  if (links.website && saved.website !== links.website) add.website = links.website;
+  if (!Object.keys(add).length) return lead;
+  return { ...(lead ?? {}), fields: { ...(lead?.fields ?? {}), ...add } };
 }
 
 /**
