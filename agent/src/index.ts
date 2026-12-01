@@ -89,6 +89,7 @@ function main(): void {
   // Dashboard buttons: signed form tokens, and the last Approve/Discard result.
   const forms = new FormTokens();
   let lastDecision: string | null = null;
+  let crmModel: string | null = null;
   const withTimeout = <T,>(p: Promise<T>): Promise<T | null> =>
     Promise.race([p, new Promise<null>((r) => setTimeout(() => r(null), OVERVIEW_TIMEOUT_MS).unref())]);
 
@@ -107,7 +108,9 @@ function main(): void {
           seo: seo
             ? {
                 research: (link, depth) => {
-                  const res = seo.startManual(link, depth, config.openaiModel ?? DEFAULT_MODEL);
+                  // Same model as the sales chats: OPENAI_MODEL, else the CRM's
+                  // (seen when the dashboard last loaded), else the default.
+                  const res = seo.startManual(link, depth, config.openaiModel ?? crmModel ?? DEFAULT_MODEL);
                   return res.ok ? 'research_started' : res.error;
                 },
                 decide: async (reportId, approve) => {
@@ -127,10 +130,15 @@ function main(): void {
             : undefined,
           render: async (nonce, notice) => {
             const [overview, reports] = await Promise.all([
-              withTimeout(crm.overview()).catch((err) => {
-                log('dashboard: CRM overview failed', { error: String(err) });
-                return null;
-              }),
+              withTimeout(crm.overview())
+                .then((o) => {
+                  if (o?.settings.model) crmModel = o.settings.model;
+                  return o;
+                })
+                .catch((err) => {
+                  log('dashboard: CRM overview failed', { error: String(err) });
+                  return null;
+                }),
               seo
                 ? withTimeout(crm.seoReports({ limit: 15 })).catch((err): SeoReportRow[] | null => {
                     log('dashboard: CRM reports failed', { error: String(err) });
