@@ -241,3 +241,16 @@ export function cidFromMapsUri(uri: string | null | undefined): string | null {
   const cid = url?.searchParams.get('cid');
   return cid && /^\d+$/.test(cid) ? cid : null;
 }
+
+// Hosts that are never the lead's own website. Social profiles:
+const SOCIAL = /(^|\.)(wa\.me|whatsapp\.com|instagram\.com|facebook\.com|fb\.com|youtube\.com|youtu\.be|x\.com|twitter\.com|linkedin\.com|t\.me)$/i;
+// Sites a lead mentions but doesn't own: booking, food and shopping
+// platforms, directories, link hubs, and email providers (an address
+// like name@gmail.com contains "gmail.com").
+const PLATFORM =
+  /(^|\.)(booking\.com|airbnb\.(com|co\.in)|makemytrip\.com|goibibo\.com|agoda\.com|tripadvisor\.(com|in)|expedia\.(com|co\.in)|trivago\.(com|in)|oyorooms\.com|zomato\.com|swiggy\.com|justdial\.com|sulekha\.com|indiamart\.com|tradeindia\.com|amazon\.(com|in)|flipkart\.com|meesho\.com|myntra\.com|practo\.com|urbancompany\.com|olx\.in|quikr\.com|magicbricks\.com|99acres\.com|housing\.com|nobroker\.in|linktr\.ee|gmail\.com|googlemail\.com|yahoo\.(com|co\.in)|outlook\.com|hotmail\.com|live\.com|icloud\.com|rediffmail\.com)$/i;
+
+/** Could this host be the lead's own website (not social, Google, or a platform)? */
+export function couldBeOwnSite(host: string): boolean {
+  return !SOCIAL.test(host) && !PLATFORM.test(host) && !/(^|\.)google\.[a-z.]+$|goo\.gl$|share\.google$/i.test(host);
+}

@@ -14,7 +14,7 @@
 
 import { CrmError, type AgentContext, type SeoReportsApi } from '../crm.js';
 import type { SeoPrompt } from '../brain.js';
-import { isMapsLink, normalizeWebsite } from './links.js';
+import { couldBeOwnSite, isMapsLink, normalizeWebsite } from './links.js';
 import { PlacesClient } from './places.js';
 import { SerperClient } from './serper.js';
 import { deepResearch, quickLook, type DeepResearch, type QuickLook, type ResearchDeps, type ResearchInput } from './research.js';
@@ -51,7 +51,6 @@ const MANUAL_KEEP = 10;
 
 export { MemoryResearchStore, CrmResearchStore, type StoredResearch, type ResearchStore } from './store.js';
 
-const SOCIAL = /(^|\.)(wa\.me|whatsapp\.com|instagram\.com|facebook\.com|fb\.com|youtube\.com|youtu\.be|x\.com|twitter\.com|linkedin\.com|t\.me)$/i;
 const URL_RE = /\b(?:https?:\/\/|www\.)[^\s<>"']+/gi;
 const BARE_DOMAIN_RE = /\b[a-z0-9][a-z0-9-]*(?:\.[a-z0-9-]+)*\.(?:com|in|co\.in|org|net|biz|info|store|shop|online|site|co)\b(?:\/[^\s<>"']*)?/gi;
 
@@ -70,8 +69,7 @@ export function extractLinks(messages: AgentContext['messages']): { mapsLink: st
       }
       const site = normalizeWebsite(url);
       if (!site) continue;
-      const host = new URL(site).hostname;
-      if (SOCIAL.test(host) || /(^|\.)google\.[a-z.]+$|goo\.gl$|share\.google$/i.test(host)) continue;
+      if (!couldBeOwnSite(new URL(site).hostname)) continue;
       website = site;
     }
   }
@@ -183,9 +181,10 @@ export class SeoResearcher implements TurnResearcher {
   links(ctx: AgentContext): { mapsLink: string | null; website: string | null } {
     const said = extractLinks(ctx.messages);
     const fields = ctx.lead?.fields ?? {};
+    const savedSite = fields.website ? normalizeWebsite(fields.website) : null;
     return {
       mapsLink: said.mapsLink ?? (fields.maps_link && isMapsLink(fields.maps_link) ? fields.maps_link : null),
-      website: said.website ?? (fields.website ? normalizeWebsite(fields.website) : null),
+      website: said.website ?? (savedSite && couldBeOwnSite(new URL(savedSite).hostname) ? savedSite : null),
     };
   }
 

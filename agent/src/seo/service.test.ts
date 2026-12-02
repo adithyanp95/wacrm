@@ -72,6 +72,18 @@ describe('extractLinks', () => {
     expect(extractLinks([{ role: 'user', sent_by: 'customer', content_type: 'text', content: 'no link here, ok.', at: '' }])).toEqual({ mapsLink: null, website: null });
   });
 
+  it('skips platforms and email providers the lead only mentions (live test, 2026-12-02)', () => {
+    const say = (content: string): AgentContext['messages'] => [{ role: 'user', sent_by: 'customer', content_type: 'text', content, at: '' }];
+    expect(extractLinks(say('bookings ellam Booking.com vazhiyanu, 18% commission')).website).toBeNull();
+    expect(extractLinks(say('mail me at anu.salon@gmail.com, we also sell on amazon.in')).website).toBeNull();
+    expect(extractLinks(say('https://www.zomato.com/kochi/our-cafe and justdial.com')).website).toBeNull();
+    expect(extractLinks(say('Booking.com il und, website mistyhills.in')).website).toBe('https://mistyhills.in/');
+    // A platform saved earlier as the website isn't used for research.
+    const { r } = researcher();
+    const ctx = context({ lead: { fields: { website: 'https://booking.com/' }, temperature: 'warm', stage: 'talking', outcome: null } }, 'hi');
+    expect(r.links(ctx)).toEqual({ mapsLink: null, website: null });
+  });
+
   it('adds new links to the lead update only when the CRM lacks them', () => {
     expect(withLinks(null, { mapsLink: MAPS, website: null }, {})).toEqual({ fields: { maps_link: MAPS } });
     expect(withLinks({ stage: 'talking' }, { mapsLink: MAPS, website: null }, { maps_link: MAPS })).toEqual({ stage: 'talking' });

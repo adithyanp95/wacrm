@@ -398,6 +398,31 @@ describe('lead tracking', () => {
     });
   });
 
+  it('records a clear no without messaging or handing off (live test, 2026-12-02)', async () => {
+    // "too costly. not interested. dont message again" → the model sends
+    // nothing but marks the lead Lost. That used to look like a failure.
+    const lead = { outcome: 'lost', outcome_reason: 'Too costly', temperature: 'cold' };
+    const out = JSON.stringify({ action: 'reply', messages: [], lead });
+    expect(parseDecision(out)).toEqual({ action: 'close', messages: [], lead });
+    const crm = fakeCrm(context());
+    expect(await runTurn(deps(crm, out), 'c1')).toBe('closed');
+    expect(crm.updateLead).toHaveBeenCalledWith('c1', lead);
+    expect(crm.reply).not.toHaveBeenCalled();
+    expect(crm.handoff).not.toHaveBeenCalled();
+    // No outcome: an empty reply is still a failure for the team.
+    expect(parseDecision('{"action":"reply","messages":[],"lead":{"temperature":"cold"}}').action).toBe('handoff');
+  });
+
+  it('drops a platform the lead only mentioned from the website field (live test, 2026-12-02)', () => {
+    const fields = (website: string) =>
+      parseDecision(withLead('reply', { fields: { business_type: 'Resort', website } })).lead?.fields;
+    expect(fields('https://booking.com/')).toEqual({ business_type: 'Resort' });
+    expect(fields('Zomato.com')).toEqual({ business_type: 'Resort' });
+    expect(fields('mistyhills.in')).toEqual({ business_type: 'Resort', website: 'mistyhills.in' });
+    // Not an address at all: keep it, it still tells the team something.
+    expect(fields('no website')).toEqual({ business_type: 'Resort', website: 'no website' });
+  });
+
   it('still counts the turn as replied when the CRM update fails', async () => {
     const crm = fakeCrm(context());
     crm.updateLead.mockRejectedValue(new Error('CRM down'));

@@ -34,6 +34,7 @@ export type TurnOutcome =
   | 'skipped_answered'
   | 'replied'
   | 'handed_off'
+  | 'closed'
   | 'stale'
   | 'review_command';
 
@@ -178,6 +179,13 @@ export async function runTurn(
     decision = await withResearch(deps, seo, seoPrompt, decision, ctx, model, (s) => deps.think(promptFor(s), turns, model));
   }
   if (seo) decision = { ...decision, lead: withLinks(decision.lead, seo.links(ctx), ctx.lead?.fields ?? {}) };
+
+  if (decision.action === 'close') {
+    // A clear no with nothing to say: record it, don't message them.
+    log('closed quietly', { conversationId, outcome: decision.lead?.outcome });
+    await saveLead(deps, conversationId, decision.lead);
+    return 'closed';
+  }
 
   if (decision.action === 'handoff') {
     if (decision.messages.length > 0) {
